@@ -1,0 +1,4993 @@
+{
+  "pairs": [
+    {
+      "pairId": "ecoli-3gc",
+      "africa": [
+        {
+          "area": "Burkina Faso",
+          "kind": "country",
+          "years": [
+            2018
+          ],
+          "tested": 2397,
+          "resistant": 1162,
+          "labs": 16,
+          "pct": 48.48,
+          "low": 36.71,
+          "high": 60.41,
+          "method": "clustered",
+          "wilsonLow": 46.48,
+          "wilsonHigh": 50.48,
+          "nsPct": 50.56,
+          "nsLow": 38.21,
+          "nsHigh": 62.85
+        },
+        {
+          "area": "Cameroon",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 2521,
+          "resistant": 1150,
+          "labs": 16,
+          "pct": 45.62,
+          "low": 41.1,
+          "high": 50.21,
+          "method": "clustered",
+          "wilsonLow": 43.68,
+          "wilsonHigh": 47.57,
+          "nsPct": 52.32,
+          "nsLow": 43.67,
+          "nsHigh": 60.84
+        },
+        {
+          "area": "Gabon",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 1139,
+          "resistant": 327,
+          "labs": 15,
+          "pct": 28.71,
+          "low": 19.29,
+          "high": 40.42,
+          "method": "clustered",
+          "wilsonLow": 26.16,
+          "wilsonHigh": 31.4,
+          "nsPct": 32.66,
+          "nsLow": 21.96,
+          "nsHigh": 45.53
+        },
+        {
+          "area": "Ghana",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 469,
+          "resistant": 320,
+          "labs": 15,
+          "pct": 68.23,
+          "low": 57.76,
+          "high": 77.13,
+          "method": "clustered",
+          "wilsonLow": 63.88,
+          "wilsonHigh": 72.28,
+          "nsPct": 68.87,
+          "nsLow": 58.21,
+          "nsHigh": 77.84
+        },
+        {
+          "area": "Kenya",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 1889,
+          "resistant": 1122,
+          "labs": 15,
+          "pct": 59.4,
+          "low": 31.46,
+          "high": 82.34,
+          "method": "clustered",
+          "wilsonLow": 57.16,
+          "wilsonHigh": 61.59,
+          "nsPct": 63.1,
+          "nsLow": 30.56,
+          "nsHigh": 86.92
+        },
+        {
+          "area": "Malawi",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 766,
+          "resistant": 379,
+          "labs": 7,
+          "pct": 49.48,
+          "low": 16.09,
+          "high": 83.34,
+          "method": "clustered",
+          "wilsonLow": 45.95,
+          "wilsonHigh": 53.01,
+          "nsPct": 50.78,
+          "nsLow": 15.97,
+          "nsHigh": 84.85
+        },
+        {
+          "area": "Nigeria",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 3561,
+          "resistant": 1963,
+          "labs": 24,
+          "pct": 55.12,
+          "low": 42.87,
+          "high": 66.79,
+          "method": "clustered",
+          "wilsonLow": 53.49,
+          "wilsonHigh": 56.75,
+          "nsPct": 70.88,
+          "nsLow": 58.64,
+          "nsHigh": 80.69
+        },
+        {
+          "area": "Senegal",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 3324,
+          "resistant": 1117,
+          "labs": 16,
+          "pct": 33.6,
+          "low": 25.86,
+          "high": 42.34,
+          "method": "clustered",
+          "wilsonLow": 32.02,
+          "wilsonHigh": 35.23,
+          "nsPct": 35.23,
+          "nsLow": 27.51,
+          "nsHigh": 43.8
+        },
+        {
+          "area": "Sierra Leone",
+          "kind": "country",
+          "years": [
+            2017,
+            2018
+          ],
+          "tested": 8,
+          "resistant": 5,
+          "labs": 4,
+          "pct": null,
+          "low": null,
+          "high": null,
+          "method": null,
+          "wilsonLow": null,
+          "wilsonHigh": null,
+          "nsPct": null,
+          "nsLow": null,
+          "nsHigh": null
+        },
+        {
+          "area": "Tanzania",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 1046,
+          "resistant": 556,
+          "labs": 15,
+          "pct": 53.15,
+          "low": 46.53,
+          "high": 59.67,
+          "method": "clustered",
+          "wilsonLow": 50.12,
+          "wilsonHigh": 56.16,
+          "nsPct": 56.69,
+          "nsLow": 49.81,
+          "nsHigh": 63.33
+        },
+        {
+          "area": "Uganda",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 5450,
+          "resistant": 2686,
+          "labs": 16,
+          "pct": 49.28,
+          "low": 45.56,
+          "high": 53.02,
+          "method": "clustered",
+          "wilsonLow": 47.96,
+          "wilsonHigh": 50.61,
+          "nsPct": 50.66,
+          "nsLow": 45.9,
+          "nsHigh": 55.41
+        },
+        {
+          "area": "Zambia",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 1479,
+          "resistant": 851,
+          "labs": 14,
+          "pct": 57.54,
+          "low": 52.38,
+          "high": 62.54,
+          "method": "clustered",
+          "wilsonLow": 55.0,
+          "wilsonHigh": 60.04,
+          "nsPct": 63.76,
+          "nsLow": 58.01,
+          "nsHigh": 69.14
+        },
+        {
+          "area": "Zimbabwe",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 275,
+          "resistant": 142,
+          "labs": 11,
+          "pct": 51.64,
+          "low": 39.28,
+          "high": 63.8,
+          "method": "clustered",
+          "wilsonLow": 45.75,
+          "wilsonHigh": 57.48,
+          "nsPct": 54.18,
+          "nsLow": 42.08,
+          "nsHigh": 65.81
+        },
+        {
+          "area": "eSwatini",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 1278,
+          "resistant": 322,
+          "labs": 3,
+          "pct": 25.2,
+          "low": 3.86,
+          "high": 73.86,
+          "method": "clustered",
+          "wilsonLow": 22.89,
+          "wilsonHigh": 27.65,
+          "nsPct": 27.39,
+          "nsLow": 3.12,
+          "nsHigh": 81.56
+        },
+        {
+          "area": "Other Western Africa",
+          "kind": "region",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 8719,
+          "resistant": 3754,
+          "labs": 67,
+          "pct": 43.06,
+          "low": 38.51,
+          "high": 47.72,
+          "method": "clustered",
+          "wilsonLow": 42.02,
+          "wilsonHigh": 44.1,
+          "nsPct": 46.22,
+          "nsLow": 40.99,
+          "nsHigh": 51.54
+        },
+        {
+          "area": "All other MAAP countries",
+          "kind": "region",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 22041,
+          "resistant": 10139,
+          "labs": 163,
+          "pct": 46.0,
+          "low": 41.71,
+          "high": 50.36,
+          "method": "clustered",
+          "wilsonLow": 45.34,
+          "wilsonHigh": 46.66,
+          "nsPct": 48.9,
+          "nsLow": 44.17,
+          "nsHigh": 53.66
+        }
+      ],
+      "europe": [
+        {
+          "period": "2016",
+          "nigeria": {
+            "tested": 137,
+            "resistant": 93,
+            "labs": 14,
+            "pct": 67.88,
+            "low": 39.66,
+            "high": 87.17,
+            "method": "clustered",
+            "wilsonLow": 59.67,
+            "wilsonHigh": 75.12,
+            "nsPct": 75.18,
+            "nsLow": 35.48,
+            "nsHigh": 94.35
+          },
+          "eu": {
+            "tested": 123944,
+            "resistant": 14627,
+            "pct": 11.8,
+            "countries": 30,
+            "min": 4.17,
+            "minCountry": "Iceland",
+            "median": 13.68,
+            "max": 41.6,
+            "maxCountry": "Bulgaria"
+          }
+        },
+        {
+          "period": "2017",
+          "nigeria": {
+            "tested": 224,
+            "resistant": 141,
+            "labs": 14,
+            "pct": 62.95,
+            "low": 46.46,
+            "high": 76.88,
+            "method": "clustered",
+            "wilsonLow": 56.45,
+            "wilsonHigh": 69.0,
+            "nsPct": 69.2,
+            "nsLow": 50.58,
+            "nsHigh": 83.14
+          },
+          "eu": {
+            "tested": 140584,
+            "resistant": 16910,
+            "pct": 12.03,
+            "countries": 30,
+            "min": 5.87,
+            "minCountry": "Norway",
+            "median": 12.64,
+            "max": 41.3,
+            "maxCountry": "Bulgaria"
+          }
+        },
+        {
+          "period": "2018",
+          "nigeria": {
+            "tested": 159,
+            "resistant": 113,
+            "labs": 11,
+            "pct": 71.07,
+            "low": 42.89,
+            "high": 88.93,
+            "method": "clustered",
+            "wilsonLow": 63.59,
+            "wilsonHigh": 77.55,
+            "nsPct": 77.36,
+            "nsLow": 42.75,
+            "nsHigh": 93.99
+          },
+          "eu": {
+            "tested": 152720,
+            "resistant": 20407,
+            "pct": 13.36,
+            "countries": 30,
+            "min": 6.75,
+            "minCountry": "Norway",
+            "median": 13.32,
+            "max": 38.7,
+            "maxCountry": "Bulgaria"
+          }
+        },
+        {
+          "period": "2016-2018",
+          "nigeria": {
+            "tested": 520,
+            "resistant": 347,
+            "labs": 17,
+            "pct": 66.73,
+            "low": 46.82,
+            "high": 82.04,
+            "method": "clustered",
+            "wilsonLow": 62.57,
+            "wilsonHigh": 70.64,
+            "nsPct": 73.27,
+            "nsLow": 46.89,
+            "nsHigh": 89.49
+          },
+          "eu": {
+            "tested": 417248,
+            "resistant": 51944,
+            "pct": 12.45,
+            "countries": 30,
+            "min": 6.07,
+            "minCountry": "Norway",
+            "median": 12.99,
+            "max": 40.41,
+            "maxCountry": "Bulgaria"
+          }
+        }
+      ],
+      "euCountries": [
+        {
+          "country": "Austria",
+          "tested": 16068,
+          "resistant": 1600,
+          "pct": 9.96
+        },
+        {
+          "country": "Belgium",
+          "tested": 13053,
+          "resistant": 1266,
+          "pct": 9.7
+        },
+        {
+          "country": "Bulgaria",
+          "tested": 777,
+          "resistant": 314,
+          "pct": 40.41
+        },
+        {
+          "country": "Croatia",
+          "tested": 3361,
+          "resistant": 516,
+          "pct": 15.35
+        },
+        {
+          "country": "Cyprus",
+          "tested": 456,
+          "resistant": 149,
+          "pct": 32.68
+        },
+        {
+          "country": "Czechia",
+          "tested": 9901,
+          "resistant": 1470,
+          "pct": 14.85
+        },
+        {
+          "country": "Denmark",
+          "tested": 14375,
+          "resistant": 1013,
+          "pct": 7.05
+        },
+        {
+          "country": "Estonia",
+          "tested": 2339,
+          "resistant": 215,
+          "pct": 9.19
+        },
+        {
+          "country": "Finland",
+          "tested": 14985,
+          "resistant": 1067,
+          "pct": 7.12
+        },
+        {
+          "country": "France",
+          "tested": 37279,
+          "resistant": 3845,
+          "pct": 10.31
+        },
+        {
+          "country": "Germany",
+          "tested": 62108,
+          "resistant": 7406,
+          "pct": 11.92
+        },
+        {
+          "country": "Greece",
+          "tested": 4414,
+          "resistant": 816,
+          "pct": 18.49
+        },
+        {
+          "country": "Hungary",
+          "tested": 6421,
+          "resistant": 1283,
+          "pct": 19.98
+        },
+        {
+          "country": "Iceland",
+          "tested": 603,
+          "resistant": 37,
+          "pct": 6.14
+        },
+        {
+          "country": "Ireland",
+          "tested": 9343,
+          "resistant": 1131,
+          "pct": 12.11
+        },
+        {
+          "country": "Italy",
+          "tested": 29268,
+          "resistant": 8519,
+          "pct": 29.11
+        },
+        {
+          "country": "Latvia",
+          "tested": 806,
+          "resistant": 177,
+          "pct": 21.96
+        },
+        {
+          "country": "Lithuania",
+          "tested": 2756,
+          "resistant": 430,
+          "pct": 15.6
+        },
+        {
+          "country": "Luxembourg",
+          "tested": 1275,
+          "resistant": 152,
+          "pct": 11.92
+        },
+        {
+          "country": "Malta",
+          "tested": 974,
+          "resistant": 148,
+          "pct": 15.2
+        },
+        {
+          "country": "Netherlands",
+          "tested": 23029,
+          "resistant": 1561,
+          "pct": 6.78
+        },
+        {
+          "country": "Norway",
+          "tested": 11230,
+          "resistant": 682,
+          "pct": 6.07
+        },
+        {
+          "country": "Poland",
+          "tested": 8205,
+          "resistant": 1312,
+          "pct": 15.99
+        },
+        {
+          "country": "Portugal",
+          "tested": 18106,
+          "resistant": 2798,
+          "pct": 15.45
+        },
+        {
+          "country": "Romania",
+          "tested": 1590,
+          "resistant": 327,
+          "pct": 20.57
+        },
+        {
+          "country": "Slovakia",
+          "tested": 2667,
+          "resistant": 807,
+          "pct": 30.26
+        },
+        {
+          "country": "Slovenia",
+          "tested": 4523,
+          "resistant": 546,
+          "pct": 12.07
+        },
+        {
+          "country": "Spain",
+          "tested": 20750,
+          "resistant": 2880,
+          "pct": 13.88
+        },
+        {
+          "country": "Sweden",
+          "tested": 18138,
+          "resistant": 1450,
+          "pct": 7.99
+        },
+        {
+          "country": "United Kingdom",
+          "tested": 78448,
+          "resistant": 8027,
+          "pct": 10.23
+        }
+      ]
+    },
+    {
+      "pairId": "ecoli-carb",
+      "africa": [
+        {
+          "area": "Burkina Faso",
+          "kind": "country",
+          "years": [
+            2018
+          ],
+          "tested": 1485,
+          "resistant": 65,
+          "labs": 15,
+          "pct": 4.38,
+          "low": 1.91,
+          "high": 9.7,
+          "method": "clustered",
+          "wilsonLow": 3.45,
+          "wilsonHigh": 5.54,
+          "nsPct": 36.09,
+          "nsLow": 10.07,
+          "nsHigh": 74.02
+        },
+        {
+          "area": "Cameroon",
+          "kind": "country",
+          "years": [
+            2017,
+            2018
+          ],
+          "tested": 1075,
+          "resistant": 85,
+          "labs": 15,
+          "pct": 7.91,
+          "low": 4.8,
+          "high": 12.76,
+          "method": "clustered",
+          "wilsonLow": 6.44,
+          "wilsonHigh": 9.67,
+          "nsPct": 12.0,
+          "nsLow": 7.38,
+          "nsHigh": 18.93
+        },
+        {
+          "area": "Gabon",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 1067,
+          "resistant": 81,
+          "labs": 15,
+          "pct": 7.59,
+          "low": 2.51,
+          "high": 20.77,
+          "method": "clustered",
+          "wilsonLow": 6.15,
+          "wilsonHigh": 9.34,
+          "nsPct": 9.0,
+          "nsLow": 3.34,
+          "nsHigh": 22.05
+        },
+        {
+          "area": "Ghana",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 108,
+          "resistant": 77,
+          "labs": 10,
+          "pct": 71.3,
+          "low": 25.42,
+          "high": 94.77,
+          "method": "clustered",
+          "wilsonLow": 62.15,
+          "wilsonHigh": 78.98,
+          "nsPct": 74.07,
+          "nsLow": 24.18,
+          "nsHigh": 96.24
+        },
+        {
+          "area": "Kenya",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 718,
+          "resistant": 139,
+          "labs": 9,
+          "pct": 19.36,
+          "low": 4.93,
+          "high": 52.62,
+          "method": "clustered",
+          "wilsonLow": 16.64,
+          "wilsonHigh": 22.41,
+          "nsPct": 21.87,
+          "nsLow": 6.34,
+          "nsHigh": 53.63
+        },
+        {
+          "area": "Malawi",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 417,
+          "resistant": 95,
+          "labs": 7,
+          "pct": 22.78,
+          "low": 6.07,
+          "high": 57.37,
+          "method": "clustered",
+          "wilsonLow": 19.02,
+          "wilsonHigh": 27.05,
+          "nsPct": 25.9,
+          "nsLow": 7.7,
+          "nsHigh": 59.42
+        },
+        {
+          "area": "Nigeria",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 944,
+          "resistant": 107,
+          "labs": 17,
+          "pct": 11.33,
+          "low": 6.54,
+          "high": 18.94,
+          "method": "clustered",
+          "wilsonLow": 9.47,
+          "wilsonHigh": 13.52,
+          "nsPct": 13.35,
+          "nsLow": 7.11,
+          "nsHigh": 23.66
+        },
+        {
+          "area": "Senegal",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 2491,
+          "resistant": 44,
+          "labs": 15,
+          "pct": 1.77,
+          "low": 0.66,
+          "high": 4.66,
+          "method": "clustered",
+          "wilsonLow": 1.32,
+          "wilsonHigh": 2.36,
+          "nsPct": 2.69,
+          "nsLow": 0.85,
+          "nsHigh": 8.16
+        },
+        {
+          "area": "Sierra Leone",
+          "kind": "country",
+          "years": [
+            2018
+          ],
+          "tested": 2,
+          "resistant": 0,
+          "labs": 1,
+          "pct": null,
+          "low": null,
+          "high": null,
+          "method": null,
+          "wilsonLow": null,
+          "wilsonHigh": null,
+          "nsPct": null,
+          "nsLow": null,
+          "nsHigh": null
+        },
+        {
+          "area": "Tanzania",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 572,
+          "resistant": 59,
+          "labs": 8,
+          "pct": 10.31,
+          "low": 3.49,
+          "high": 26.79,
+          "method": "clustered",
+          "wilsonLow": 8.08,
+          "wilsonHigh": 13.08,
+          "nsPct": 12.94,
+          "nsLow": 5.35,
+          "nsHigh": 28.1
+        },
+        {
+          "area": "Uganda",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 3475,
+          "resistant": 76,
+          "labs": 14,
+          "pct": 2.19,
+          "low": 0.8,
+          "high": 5.83,
+          "method": "clustered",
+          "wilsonLow": 1.75,
+          "wilsonHigh": 2.73,
+          "nsPct": 2.94,
+          "nsLow": 0.99,
+          "nsHigh": 8.34
+        },
+        {
+          "area": "Zambia",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 520,
+          "resistant": 9,
+          "labs": 2,
+          "pct": 1.73,
+          "low": 0.0,
+          "high": 98.82,
+          "method": "clustered",
+          "wilsonLow": 0.91,
+          "wilsonHigh": 3.26,
+          "nsPct": 3.85,
+          "nsLow": 0.09,
+          "nsHigh": 64.41
+        },
+        {
+          "area": "Zimbabwe",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 130,
+          "resistant": 8,
+          "labs": 5,
+          "pct": 6.15,
+          "low": 2.93,
+          "high": 12.47,
+          "method": "clustered",
+          "wilsonLow": 3.15,
+          "wilsonHigh": 11.67,
+          "nsPct": 7.69,
+          "nsLow": 4.23,
+          "nsHigh": 13.58
+        },
+        {
+          "area": "eSwatini",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 259,
+          "resistant": 8,
+          "labs": 3,
+          "pct": 3.09,
+          "low": 0.02,
+          "high": 82.86,
+          "method": "clustered",
+          "wilsonLow": 1.57,
+          "wilsonHigh": 5.98,
+          "nsPct": 3.86,
+          "nsLow": 0.02,
+          "nsHigh": 88.58
+        },
+        {
+          "area": "Other Western Africa",
+          "kind": "region",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 5161,
+          "resistant": 271,
+          "labs": 56,
+          "pct": 5.25,
+          "low": 3.31,
+          "high": 8.23,
+          "method": "clustered",
+          "wilsonLow": 4.67,
+          "wilsonHigh": 5.89,
+          "nsPct": 15.73,
+          "nsLow": 6.73,
+          "nsHigh": 32.56
+        },
+        {
+          "area": "All other MAAP countries",
+          "kind": "region",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 12319,
+          "resistant": 746,
+          "labs": 119,
+          "pct": 6.06,
+          "low": 3.81,
+          "high": 9.5,
+          "method": "clustered",
+          "wilsonLow": 5.65,
+          "wilsonHigh": 6.49,
+          "nsPct": 11.28,
+          "nsLow": 6.24,
+          "nsHigh": 19.52
+        }
+      ],
+      "europe": [
+        {
+          "period": "2016",
+          "nigeria": {
+            "tested": 13,
+            "resistant": 2,
+            "labs": 7,
+            "pct": null,
+            "low": null,
+            "high": null,
+            "method": null,
+            "wilsonLow": null,
+            "wilsonHigh": null,
+            "nsPct": null,
+            "nsLow": null,
+            "nsHigh": null
+          },
+          "eu": {
+            "tested": 122443,
+            "resistant": 63,
+            "pct": 0.05,
+            "countries": 29,
+            "min": 0.0,
+            "minCountry": null,
+            "median": 0.01,
+            "max": 0.97,
+            "maxCountry": "Romania"
+          }
+        },
+        {
+          "period": "2017",
+          "nigeria": {
+            "tested": 77,
+            "resistant": 12,
+            "labs": 9,
+            "pct": 15.58,
+            "low": 6.7,
+            "high": 32.18,
+            "method": "clustered",
+            "wilsonLow": 9.15,
+            "wilsonHigh": 25.29,
+            "nsPct": 16.88,
+            "nsLow": 7.13,
+            "nsHigh": 34.95
+          },
+          "eu": {
+            "tested": 140446,
+            "resistant": 93,
+            "pct": 0.07,
+            "countries": 29,
+            "min": 0.0,
+            "minCountry": null,
+            "median": 0.02,
+            "max": 1.57,
+            "maxCountry": "Greece"
+          }
+        },
+        {
+          "period": "2018",
+          "nigeria": {
+            "tested": 66,
+            "resistant": 5,
+            "labs": 7,
+            "pct": 7.58,
+            "low": 1.39,
+            "high": 32.27,
+            "method": "clustered",
+            "wilsonLow": 3.28,
+            "wilsonHigh": 16.54,
+            "nsPct": 15.15,
+            "nsLow": 3.66,
+            "nsHigh": 45.67
+          },
+          "eu": {
+            "tested": 151457,
+            "resistant": 153,
+            "pct": 0.1,
+            "countries": 29,
+            "min": 0.0,
+            "minCountry": null,
+            "median": 0.02,
+            "max": 2.0,
+            "maxCountry": "Cyprus"
+          }
+        },
+        {
+          "period": "2016-2018",
+          "nigeria": {
+            "tested": 156,
+            "resistant": 19,
+            "labs": 11,
+            "pct": 12.18,
+            "low": 6.37,
+            "high": 22.05,
+            "method": "clustered",
+            "wilsonLow": 7.94,
+            "wilsonHigh": 18.24,
+            "nsPct": 16.03,
+            "nsLow": 7.39,
+            "nsHigh": 31.34
+          },
+          "eu": {
+            "tested": 414346,
+            "resistant": 309,
+            "pct": 0.07,
+            "countries": 29,
+            "min": 0.0,
+            "minCountry": null,
+            "median": 0.02,
+            "max": 1.18,
+            "maxCountry": "Greece"
+          }
+        }
+      ],
+      "euCountries": [
+        {
+          "country": "Austria",
+          "tested": 15925,
+          "resistant": 6,
+          "pct": 0.04
+        },
+        {
+          "country": "Belgium",
+          "tested": 13158,
+          "resistant": 6,
+          "pct": 0.05
+        },
+        {
+          "country": "Bulgaria",
+          "tested": 763,
+          "resistant": 6,
+          "pct": 0.79
+        },
+        {
+          "country": "Croatia",
+          "tested": 3367,
+          "resistant": 0,
+          "pct": 0.0
+        },
+        {
+          "country": "Cyprus",
+          "tested": 455,
+          "resistant": 5,
+          "pct": 1.1
+        },
+        {
+          "country": "Czechia",
+          "tested": 4666,
+          "resistant": 1,
+          "pct": 0.02
+        },
+        {
+          "country": "Denmark",
+          "tested": 14428,
+          "resistant": 1,
+          "pct": 0.01
+        },
+        {
+          "country": "Estonia",
+          "tested": 2047,
+          "resistant": 0,
+          "pct": 0.0
+        },
+        {
+          "country": "Finland",
+          "tested": 15204,
+          "resistant": 2,
+          "pct": 0.01
+        },
+        {
+          "country": "France",
+          "tested": 36171,
+          "resistant": 9,
+          "pct": 0.02
+        },
+        {
+          "country": "Germany",
+          "tested": 62093,
+          "resistant": 8,
+          "pct": 0.01
+        },
+        {
+          "country": "Greece",
+          "tested": 4410,
+          "resistant": 52,
+          "pct": 1.18
+        },
+        {
+          "country": "Hungary",
+          "tested": 6171,
+          "resistant": 1,
+          "pct": 0.02
+        },
+        {
+          "country": "Ireland",
+          "tested": 9342,
+          "resistant": 2,
+          "pct": 0.02
+        },
+        {
+          "country": "Italy",
+          "tested": 28838,
+          "resistant": 94,
+          "pct": 0.33
+        },
+        {
+          "country": "Latvia",
+          "tested": 795,
+          "resistant": 0,
+          "pct": 0.0
+        },
+        {
+          "country": "Lithuania",
+          "tested": 2742,
+          "resistant": 0,
+          "pct": 0.0
+        },
+        {
+          "country": "Luxembourg",
+          "tested": 1275,
+          "resistant": 0,
+          "pct": 0.0
+        },
+        {
+          "country": "Malta",
+          "tested": 974,
+          "resistant": 0,
+          "pct": 0.0
+        },
+        {
+          "country": "Netherlands",
+          "tested": 23023,
+          "resistant": 3,
+          "pct": 0.01
+        },
+        {
+          "country": "Norway",
+          "tested": 11228,
+          "resistant": 6,
+          "pct": 0.05
+        },
+        {
+          "country": "Poland",
+          "tested": 7794,
+          "resistant": 5,
+          "pct": 0.06
+        },
+        {
+          "country": "Portugal",
+          "tested": 17941,
+          "resistant": 53,
+          "pct": 0.3
+        },
+        {
+          "country": "Romania",
+          "tested": 1574,
+          "resistant": 6,
+          "pct": 0.38
+        },
+        {
+          "country": "Slovakia",
+          "tested": 2519,
+          "resistant": 0,
+          "pct": 0.0
+        },
+        {
+          "country": "Slovenia",
+          "tested": 4523,
+          "resistant": 0,
+          "pct": 0.0
+        },
+        {
+          "country": "Spain",
+          "tested": 20744,
+          "resistant": 8,
+          "pct": 0.04
+        },
+        {
+          "country": "Sweden",
+          "tested": 18084,
+          "resistant": 8,
+          "pct": 0.04
+        },
+        {
+          "country": "United Kingdom",
+          "tested": 84065,
+          "resistant": 27,
+          "pct": 0.03
+        }
+      ]
+    },
+    {
+      "pairId": "ecoli-fq",
+      "africa": [
+        {
+          "area": "Burkina Faso",
+          "kind": "country",
+          "years": [
+            2018
+          ],
+          "tested": 1601,
+          "resistant": 1025,
+          "labs": 16,
+          "pct": 64.02,
+          "low": 55.73,
+          "high": 71.56,
+          "method": "clustered",
+          "wilsonLow": 61.64,
+          "wilsonHigh": 66.34,
+          "nsPct": 66.33,
+          "nsLow": 57.73,
+          "nsHigh": 73.98
+        },
+        {
+          "area": "Cameroon",
+          "kind": "country",
+          "years": [
+            2017,
+            2018
+          ],
+          "tested": 1808,
+          "resistant": 853,
+          "labs": 16,
+          "pct": 47.18,
+          "low": 36.74,
+          "high": 57.87,
+          "method": "clustered",
+          "wilsonLow": 44.89,
+          "wilsonHigh": 49.48,
+          "nsPct": 50.94,
+          "nsLow": 40.56,
+          "nsHigh": 61.24
+        },
+        {
+          "area": "Gabon",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 1180,
+          "resistant": 514,
+          "labs": 16,
+          "pct": 43.56,
+          "low": 32.95,
+          "high": 54.8,
+          "method": "clustered",
+          "wilsonLow": 40.76,
+          "wilsonHigh": 46.4,
+          "nsPct": 45.76,
+          "nsLow": 35.15,
+          "nsHigh": 56.77
+        },
+        {
+          "area": "Ghana",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 606,
+          "resistant": 371,
+          "labs": 15,
+          "pct": 61.22,
+          "low": 54.64,
+          "high": 67.42,
+          "method": "clustered",
+          "wilsonLow": 57.28,
+          "wilsonHigh": 65.02,
+          "nsPct": 61.88,
+          "nsLow": 55.3,
+          "nsHigh": 68.06
+        },
+        {
+          "area": "Kenya",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 1349,
+          "resistant": 560,
+          "labs": 15,
+          "pct": 41.51,
+          "low": 35.4,
+          "high": 47.9,
+          "method": "clustered",
+          "wilsonLow": 38.91,
+          "wilsonHigh": 44.16,
+          "nsPct": 42.92,
+          "nsLow": 34.59,
+          "nsHigh": 51.68
+        },
+        {
+          "area": "Malawi",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 1249,
+          "resistant": 519,
+          "labs": 9,
+          "pct": 41.55,
+          "low": 27.3,
+          "high": 57.37,
+          "method": "clustered",
+          "wilsonLow": 38.85,
+          "wilsonHigh": 44.31,
+          "nsPct": 43.55,
+          "nsLow": 27.4,
+          "nsHigh": 61.2
+        },
+        {
+          "area": "Nigeria",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 4101,
+          "resistant": 1433,
+          "labs": 25,
+          "pct": 34.94,
+          "low": 26.93,
+          "high": 43.9,
+          "method": "clustered",
+          "wilsonLow": 33.5,
+          "wilsonHigh": 36.42,
+          "nsPct": 59.64,
+          "nsLow": 53.58,
+          "nsHigh": 65.43
+        },
+        {
+          "area": "Senegal",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 2563,
+          "resistant": 1240,
+          "labs": 15,
+          "pct": 48.38,
+          "low": 37.94,
+          "high": 58.96,
+          "method": "clustered",
+          "wilsonLow": 46.45,
+          "wilsonHigh": 50.32,
+          "nsPct": 51.31,
+          "nsLow": 39.28,
+          "nsHigh": 63.19
+        },
+        {
+          "area": "Sierra Leone",
+          "kind": "country",
+          "years": [
+            2017,
+            2018
+          ],
+          "tested": 9,
+          "resistant": 6,
+          "labs": 4,
+          "pct": null,
+          "low": null,
+          "high": null,
+          "method": null,
+          "wilsonLow": null,
+          "wilsonHigh": null,
+          "nsPct": null,
+          "nsLow": null,
+          "nsHigh": null
+        },
+        {
+          "area": "Tanzania",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 1297,
+          "resistant": 664,
+          "labs": 16,
+          "pct": 51.2,
+          "low": 44.28,
+          "high": 58.07,
+          "method": "clustered",
+          "wilsonLow": 48.48,
+          "wilsonHigh": 53.91,
+          "nsPct": 53.82,
+          "nsLow": 46.83,
+          "nsHigh": 60.65
+        },
+        {
+          "area": "Uganda",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 5451,
+          "resistant": 3123,
+          "labs": 16,
+          "pct": 57.29,
+          "low": 50.08,
+          "high": 64.2,
+          "method": "clustered",
+          "wilsonLow": 55.97,
+          "wilsonHigh": 58.6,
+          "nsPct": 58.76,
+          "nsLow": 53.36,
+          "nsHigh": 63.96
+        },
+        {
+          "area": "Zambia",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 1233,
+          "resistant": 750,
+          "labs": 13,
+          "pct": 60.83,
+          "low": 53.54,
+          "high": 67.66,
+          "method": "clustered",
+          "wilsonLow": 58.07,
+          "wilsonHigh": 63.51,
+          "nsPct": 65.53,
+          "nsLow": 56.35,
+          "nsHigh": 73.68
+        },
+        {
+          "area": "Zimbabwe",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 377,
+          "resistant": 125,
+          "labs": 13,
+          "pct": 33.16,
+          "low": 23.34,
+          "high": 44.7,
+          "method": "clustered",
+          "wilsonLow": 28.6,
+          "wilsonHigh": 38.06,
+          "nsPct": 33.95,
+          "nsLow": 23.51,
+          "nsHigh": 46.24
+        },
+        {
+          "area": "eSwatini",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 1234,
+          "resistant": 387,
+          "labs": 3,
+          "pct": 31.36,
+          "low": 15.66,
+          "high": 52.93,
+          "method": "clustered",
+          "wilsonLow": 28.83,
+          "wilsonHigh": 34.0,
+          "nsPct": 33.06,
+          "nsLow": 14.22,
+          "nsHigh": 59.54
+        },
+        {
+          "area": "Other Western Africa",
+          "kind": "region",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 6587,
+          "resistant": 3495,
+          "labs": 66,
+          "pct": 53.06,
+          "low": 47.81,
+          "high": 58.24,
+          "method": "clustered",
+          "wilsonLow": 51.85,
+          "wilsonHigh": 54.26,
+          "nsPct": 55.87,
+          "nsLow": 50.32,
+          "nsHigh": 61.28
+        },
+        {
+          "area": "All other MAAP countries",
+          "kind": "region",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 19957,
+          "resistant": 10137,
+          "labs": 167,
+          "pct": 50.79,
+          "low": 45.79,
+          "high": 55.78,
+          "method": "clustered",
+          "wilsonLow": 50.1,
+          "wilsonHigh": 51.49,
+          "nsPct": 53.05,
+          "nsLow": 48.32,
+          "nsHigh": 57.73
+        }
+      ],
+      "europe": [
+        {
+          "period": "2016",
+          "nigeria": {
+            "tested": 224,
+            "resistant": 56,
+            "labs": 14,
+            "pct": 25.0,
+            "low": 16.05,
+            "high": 36.76,
+            "method": "clustered",
+            "wilsonLow": 19.78,
+            "wilsonHigh": 31.06,
+            "nsPct": 62.05,
+            "nsLow": 45.53,
+            "nsHigh": 76.18
+          },
+          "eu": {
+            "tested": 125161,
+            "resistant": 26024,
+            "pct": 20.79,
+            "countries": 30,
+            "min": 9.55,
+            "minCountry": "Iceland",
+            "median": 26.18,
+            "max": 46.98,
+            "maxCountry": "Cyprus"
+          }
+        },
+        {
+          "period": "2017",
+          "nigeria": {
+            "tested": 294,
+            "resistant": 93,
+            "labs": 15,
+            "pct": 31.63,
+            "low": 11.31,
+            "high": 62.66,
+            "method": "clustered",
+            "wilsonLow": 26.58,
+            "wilsonHigh": 37.16,
+            "nsPct": 56.8,
+            "nsLow": 45.83,
+            "nsHigh": 67.14
+          },
+          "eu": {
+            "tested": 141562,
+            "resistant": 30031,
+            "pct": 21.21,
+            "countries": 30,
+            "min": 11.56,
+            "minCountry": "Iceland",
+            "median": 24.67,
+            "max": 44.94,
+            "maxCountry": "Italy"
+          }
+        },
+        {
+          "period": "2018",
+          "nigeria": {
+            "tested": 158,
+            "resistant": 58,
+            "labs": 13,
+            "pct": 36.71,
+            "low": 21.63,
+            "high": 54.93,
+            "method": "clustered",
+            "wilsonLow": 29.59,
+            "wilsonHigh": 44.46,
+            "nsPct": 50.0,
+            "nsLow": 35.23,
+            "nsHigh": 64.77
+          },
+          "eu": {
+            "tested": 154698,
+            "resistant": 34765,
+            "pct": 22.47,
+            "countries": 30,
+            "min": 11.48,
+            "minCountry": "Finland",
+            "median": 23.34,
+            "max": 42.38,
+            "maxCountry": "Cyprus"
+          }
+        },
+        {
+          "period": "2016-2018",
+          "nigeria": {
+            "tested": 676,
+            "resistant": 207,
+            "labs": 19,
+            "pct": 30.62,
+            "low": 16.15,
+            "high": 50.28,
+            "method": "clustered",
+            "wilsonLow": 27.26,
+            "wilsonHigh": 34.2,
+            "nsPct": 56.95,
+            "nsLow": 49.44,
+            "nsHigh": 64.16
+          },
+          "eu": {
+            "tested": 421421,
+            "resistant": 90820,
+            "pct": 21.55,
+            "countries": 30,
+            "min": 11.66,
+            "minCountry": "Finland",
+            "median": 24.41,
+            "max": 44.08,
+            "maxCountry": "Cyprus"
+          }
+        }
+      ],
+      "euCountries": [
+        {
+          "country": "Austria",
+          "tested": 16324,
+          "resistant": 3386,
+          "pct": 20.74
+        },
+        {
+          "country": "Belgium",
+          "tested": 12447,
+          "resistant": 2907,
+          "pct": 23.36
+        },
+        {
+          "country": "Bulgaria",
+          "tested": 776,
+          "resistant": 326,
+          "pct": 42.01
+        },
+        {
+          "country": "Croatia",
+          "tested": 3390,
+          "resistant": 974,
+          "pct": 28.73
+        },
+        {
+          "country": "Cyprus",
+          "tested": 456,
+          "resistant": 201,
+          "pct": 44.08
+        },
+        {
+          "country": "Czechia",
+          "tested": 9898,
+          "resistant": 2512,
+          "pct": 25.38
+        },
+        {
+          "country": "Denmark",
+          "tested": 15336,
+          "resistant": 1902,
+          "pct": 12.4
+        },
+        {
+          "country": "Estonia",
+          "tested": 2309,
+          "resistant": 379,
+          "pct": 16.41
+        },
+        {
+          "country": "Finland",
+          "tested": 15156,
+          "resistant": 1767,
+          "pct": 11.66
+        },
+        {
+          "country": "France",
+          "tested": 37022,
+          "resistant": 5907,
+          "pct": 15.96
+        },
+        {
+          "country": "Germany",
+          "tested": 62094,
+          "resistant": 12458,
+          "pct": 20.06
+        },
+        {
+          "country": "Greece",
+          "tested": 4399,
+          "resistant": 1403,
+          "pct": 31.89
+        },
+        {
+          "country": "Hungary",
+          "tested": 6401,
+          "resistant": 1946,
+          "pct": 30.4
+        },
+        {
+          "country": "Iceland",
+          "tested": 569,
+          "resistant": 73,
+          "pct": 12.83
+        },
+        {
+          "country": "Ireland",
+          "tested": 9347,
+          "resistant": 2195,
+          "pct": 23.48
+        },
+        {
+          "country": "Italy",
+          "tested": 28938,
+          "resistant": 12379,
+          "pct": 42.78
+        },
+        {
+          "country": "Latvia",
+          "tested": 790,
+          "resistant": 212,
+          "pct": 26.84
+        },
+        {
+          "country": "Lithuania",
+          "tested": 2743,
+          "resistant": 587,
+          "pct": 21.4
+        },
+        {
+          "country": "Luxembourg",
+          "tested": 1269,
+          "resistant": 311,
+          "pct": 24.51
+        },
+        {
+          "country": "Malta",
+          "tested": 974,
+          "resistant": 411,
+          "pct": 42.2
+        },
+        {
+          "country": "Netherlands",
+          "tested": 23034,
+          "resistant": 3235,
+          "pct": 14.04
+        },
+        {
+          "country": "Norway",
+          "tested": 11219,
+          "resistant": 1400,
+          "pct": 12.48
+        },
+        {
+          "country": "Poland",
+          "tested": 7036,
+          "resistant": 2419,
+          "pct": 34.38
+        },
+        {
+          "country": "Portugal",
+          "tested": 18075,
+          "resistant": 4920,
+          "pct": 27.22
+        },
+        {
+          "country": "Romania",
+          "tested": 1582,
+          "resistant": 453,
+          "pct": 28.63
+        },
+        {
+          "country": "Slovakia",
+          "tested": 2677,
+          "resistant": 1123,
+          "pct": 41.95
+        },
+        {
+          "country": "Slovenia",
+          "tested": 4471,
+          "resistant": 1087,
+          "pct": 24.31
+        },
+        {
+          "country": "Spain",
+          "tested": 20194,
+          "resistant": 6556,
+          "pct": 32.47
+        },
+        {
+          "country": "Sweden",
+          "tested": 18087,
+          "resistant": 2830,
+          "pct": 15.65
+        },
+        {
+          "country": "United Kingdom",
+          "tested": 84408,
+          "resistant": 14561,
+          "pct": 17.25
+        }
+      ]
+    },
+    {
+      "pairId": "kpneu-3gc",
+      "africa": [
+        {
+          "area": "Burkina Faso",
+          "kind": "country",
+          "years": [
+            2018
+          ],
+          "tested": 552,
+          "resistant": 338,
+          "labs": 16,
+          "pct": 61.23,
+          "low": 51.81,
+          "high": 69.88,
+          "method": "clustered",
+          "wilsonLow": 57.1,
+          "wilsonHigh": 65.21,
+          "nsPct": 63.22,
+          "nsLow": 54.37,
+          "nsHigh": 71.27
+        },
+        {
+          "area": "Cameroon",
+          "kind": "country",
+          "years": [
+            2017,
+            2018
+          ],
+          "tested": 1297,
+          "resistant": 797,
+          "labs": 14,
+          "pct": 61.45,
+          "low": 49.76,
+          "high": 71.95,
+          "method": "clustered",
+          "wilsonLow": 58.77,
+          "wilsonHigh": 64.06,
+          "nsPct": 65.3,
+          "nsLow": 51.58,
+          "nsHigh": 76.88
+        },
+        {
+          "area": "Gabon",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 359,
+          "resistant": 159,
+          "labs": 14,
+          "pct": 44.29,
+          "low": 30.5,
+          "high": 59.01,
+          "method": "clustered",
+          "wilsonLow": 39.24,
+          "wilsonHigh": 49.46,
+          "nsPct": 48.75,
+          "nsLow": 34.2,
+          "nsHigh": 63.51
+        },
+        {
+          "area": "Ghana",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 196,
+          "resistant": 151,
+          "labs": 9,
+          "pct": 77.04,
+          "low": 68.6,
+          "high": 83.75,
+          "method": "clustered",
+          "wilsonLow": 70.67,
+          "wilsonHigh": 82.38,
+          "nsPct": 80.1,
+          "nsLow": 68.9,
+          "nsHigh": 87.98
+        },
+        {
+          "area": "Kenya",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 608,
+          "resistant": 457,
+          "labs": 9,
+          "pct": 75.16,
+          "low": 46.14,
+          "high": 91.45,
+          "method": "clustered",
+          "wilsonLow": 71.58,
+          "wilsonHigh": 78.43,
+          "nsPct": 84.7,
+          "nsLow": 30.55,
+          "nsHigh": 98.59
+        },
+        {
+          "area": "Malawi",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 96,
+          "resistant": 79,
+          "labs": 4,
+          "pct": 82.29,
+          "low": 50.22,
+          "high": 95.54,
+          "method": "clustered",
+          "wilsonLow": 73.46,
+          "wilsonHigh": 88.64,
+          "nsPct": 83.33,
+          "nsLow": 47.73,
+          "nsHigh": 96.48
+        },
+        {
+          "area": "Nigeria",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 1235,
+          "resistant": 756,
+          "labs": 16,
+          "pct": 61.21,
+          "low": 55.97,
+          "high": 66.21,
+          "method": "clustered",
+          "wilsonLow": 58.47,
+          "wilsonHigh": 63.89,
+          "nsPct": 63.4,
+          "nsLow": 58.19,
+          "nsHigh": 68.31
+        },
+        {
+          "area": "Senegal",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 1418,
+          "resistant": 705,
+          "labs": 16,
+          "pct": 49.72,
+          "low": 43.1,
+          "high": 56.35,
+          "method": "clustered",
+          "wilsonLow": 47.12,
+          "wilsonHigh": 52.32,
+          "nsPct": 50.78,
+          "nsLow": 44.18,
+          "nsHigh": 57.35
+        },
+        {
+          "area": "Tanzania",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 417,
+          "resistant": 289,
+          "labs": 5,
+          "pct": 69.3,
+          "low": 53.92,
+          "high": 81.33,
+          "method": "clustered",
+          "wilsonLow": 64.72,
+          "wilsonHigh": 73.54,
+          "nsPct": 72.9,
+          "nsLow": 58.99,
+          "nsHigh": 83.42
+        },
+        {
+          "area": "Uganda",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 1004,
+          "resistant": 666,
+          "labs": 15,
+          "pct": 66.33,
+          "low": 51.46,
+          "high": 78.55,
+          "method": "clustered",
+          "wilsonLow": 63.35,
+          "wilsonHigh": 69.19,
+          "nsPct": 67.43,
+          "nsLow": 52.02,
+          "nsHigh": 79.81
+        },
+        {
+          "area": "Zambia",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 1253,
+          "resistant": 961,
+          "labs": 4,
+          "pct": 76.7,
+          "low": 74.28,
+          "high": 78.95,
+          "method": "wilson",
+          "wilsonLow": 74.28,
+          "wilsonHigh": 78.95,
+          "nsPct": 80.85,
+          "nsLow": 78.57,
+          "nsHigh": 82.93
+        },
+        {
+          "area": "Zimbabwe",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 50,
+          "resistant": 32,
+          "labs": 4,
+          "pct": 64.0,
+          "low": 44.98,
+          "high": 79.45,
+          "method": "clustered",
+          "wilsonLow": 50.14,
+          "wilsonHigh": 75.86,
+          "nsPct": 66.0,
+          "nsLow": 44.03,
+          "nsHigh": 82.73
+        },
+        {
+          "area": "eSwatini",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 152,
+          "resistant": 86,
+          "labs": 3,
+          "pct": 56.58,
+          "low": 15.09,
+          "high": 90.52,
+          "method": "clustered",
+          "wilsonLow": 48.63,
+          "wilsonHigh": 64.2,
+          "nsPct": 59.87,
+          "nsLow": 14.92,
+          "nsHigh": 92.69
+        },
+        {
+          "area": "Other Western Africa",
+          "kind": "region",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 3463,
+          "resistant": 1991,
+          "labs": 55,
+          "pct": 57.49,
+          "low": 52.42,
+          "high": 62.41,
+          "method": "clustered",
+          "wilsonLow": 55.84,
+          "wilsonHigh": 59.13,
+          "nsPct": 59.86,
+          "nsLow": 54.26,
+          "nsHigh": 65.22
+        },
+        {
+          "area": "All other MAAP countries",
+          "kind": "region",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 7402,
+          "resistant": 4720,
+          "labs": 113,
+          "pct": 63.77,
+          "low": 57.3,
+          "high": 69.77,
+          "method": "clustered",
+          "wilsonLow": 62.66,
+          "wilsonHigh": 64.85,
+          "nsPct": 67.02,
+          "nsLow": 59.46,
+          "nsHigh": 73.79
+        }
+      ],
+      "europe": [
+        {
+          "period": "2016",
+          "nigeria": {
+            "tested": 58,
+            "resistant": 48,
+            "labs": 7,
+            "pct": 82.76,
+            "low": 53.61,
+            "high": 95.22,
+            "method": "clustered",
+            "wilsonLow": 71.09,
+            "wilsonHigh": 90.36,
+            "nsPct": 84.48,
+            "nsLow": 60.79,
+            "nsHigh": 95.03
+          },
+          "eu": {
+            "tested": 30633,
+            "resistant": 8745,
+            "pct": 28.55,
+            "countries": 29,
+            "min": 4.08,
+            "minCountry": "Finland",
+            "median": 30.67,
+            "max": 72.5,
+            "maxCountry": "Bulgaria"
+          }
+        },
+        {
+          "period": "2017",
+          "nigeria": {
+            "tested": 282,
+            "resistant": 214,
+            "labs": 9,
+            "pct": 75.89,
+            "low": 67.8,
+            "high": 82.47,
+            "method": "clustered",
+            "wilsonLow": 70.57,
+            "wilsonHigh": 80.51,
+            "nsPct": 80.14,
+            "nsLow": 73.02,
+            "nsHigh": 85.75
+          },
+          "eu": {
+            "tested": 32969,
+            "resistant": 9494,
+            "pct": 28.8,
+            "countries": 29,
+            "min": 4.57,
+            "minCountry": "Finland",
+            "median": 28.84,
+            "max": 76.33,
+            "maxCountry": "Bulgaria"
+          }
+        },
+        {
+          "period": "2018",
+          "nigeria": {
+            "tested": 40,
+            "resistant": 32,
+            "labs": 6,
+            "pct": 80.0,
+            "low": 64.55,
+            "high": 89.78,
+            "method": "clustered",
+            "wilsonLow": 65.24,
+            "wilsonHigh": 89.5,
+            "nsPct": 85.0,
+            "nsLow": 70.93,
+            "nsHigh": 92.94
+          },
+          "eu": {
+            "tested": 38436,
+            "resistant": 12071,
+            "pct": 31.41,
+            "countries": 29,
+            "min": 4.47,
+            "minCountry": "Finland",
+            "median": 30.76,
+            "max": 77.72,
+            "maxCountry": "Bulgaria"
+          }
+        },
+        {
+          "period": "2016-2018",
+          "nigeria": {
+            "tested": 380,
+            "resistant": 294,
+            "labs": 12,
+            "pct": 77.37,
+            "low": 68.3,
+            "high": 84.44,
+            "method": "clustered",
+            "wilsonLow": 72.9,
+            "wilsonHigh": 81.29,
+            "nsPct": 81.32,
+            "nsLow": 74.37,
+            "nsHigh": 86.71
+          },
+          "eu": {
+            "tested": 102038,
+            "resistant": 30310,
+            "pct": 29.7,
+            "countries": 30,
+            "min": 1.72,
+            "minCountry": "Iceland",
+            "median": 30.03,
+            "max": 75.67,
+            "maxCountry": "Bulgaria"
+          }
+        }
+      ],
+      "euCountries": [
+        {
+          "country": "Austria",
+          "tested": 3538,
+          "resistant": 313,
+          "pct": 8.85
+        },
+        {
+          "country": "Belgium",
+          "tested": 2407,
+          "resistant": 508,
+          "pct": 21.11
+        },
+        {
+          "country": "Bulgaria",
+          "tested": 522,
+          "resistant": 395,
+          "pct": 75.67
+        },
+        {
+          "country": "Croatia",
+          "tested": 948,
+          "resistant": 426,
+          "pct": 44.94
+        },
+        {
+          "country": "Cyprus",
+          "tested": 233,
+          "resistant": 98,
+          "pct": 42.06
+        },
+        {
+          "country": "Czechia",
+          "tested": 4195,
+          "resistant": 2166,
+          "pct": 51.63
+        },
+        {
+          "country": "Denmark",
+          "tested": 3402,
+          "resistant": 241,
+          "pct": 7.08
+        },
+        {
+          "country": "Estonia",
+          "tested": 550,
+          "resistant": 122,
+          "pct": 22.18
+        },
+        {
+          "country": "Finland",
+          "tested": 2309,
+          "resistant": 101,
+          "pct": 4.37
+        },
+        {
+          "country": "France",
+          "tested": 8522,
+          "resistant": 2517,
+          "pct": 29.54
+        },
+        {
+          "country": "Germany",
+          "tested": 10895,
+          "resistant": 1495,
+          "pct": 13.72
+        },
+        {
+          "country": "Greece",
+          "tested": 4043,
+          "resistant": 2859,
+          "pct": 70.71
+        },
+        {
+          "country": "Hungary",
+          "tested": 2263,
+          "resistant": 897,
+          "pct": 39.64
+        },
+        {
+          "country": "Iceland",
+          "tested": 58,
+          "resistant": 1,
+          "pct": 1.72
+        },
+        {
+          "country": "Ireland",
+          "tested": 1413,
+          "resistant": 201,
+          "pct": 14.23
+        },
+        {
+          "country": "Italy",
+          "tested": 10624,
+          "resistant": 5769,
+          "pct": 54.3
+        },
+        {
+          "country": "Latvia",
+          "tested": 415,
+          "resistant": 161,
+          "pct": 38.8
+        },
+        {
+          "country": "Lithuania",
+          "tested": 1023,
+          "resistant": 598,
+          "pct": 58.46
+        },
+        {
+          "country": "Luxembourg",
+          "tested": 262,
+          "resistant": 80,
+          "pct": 30.53
+        },
+        {
+          "country": "Malta",
+          "tested": 356,
+          "resistant": 136,
+          "pct": 38.2
+        },
+        {
+          "country": "Netherlands",
+          "tested": 4169,
+          "resistant": 447,
+          "pct": 10.72
+        },
+        {
+          "country": "Norway",
+          "tested": 2329,
+          "resistant": 147,
+          "pct": 6.31
+        },
+        {
+          "country": "Poland",
+          "tested": 3564,
+          "resistant": 2282,
+          "pct": 64.03
+        },
+        {
+          "country": "Portugal",
+          "tested": 7671,
+          "resistant": 3618,
+          "pct": 47.16
+        },
+        {
+          "country": "Romania",
+          "tested": 1126,
+          "resistant": 718,
+          "pct": 63.77
+        },
+        {
+          "country": "Slovakia",
+          "tested": 1421,
+          "resistant": 853,
+          "pct": 60.03
+        },
+        {
+          "country": "Slovenia",
+          "tested": 868,
+          "resistant": 178,
+          "pct": 20.51
+        },
+        {
+          "country": "Spain",
+          "tested": 5184,
+          "resistant": 1205,
+          "pct": 23.24
+        },
+        {
+          "country": "Sweden",
+          "tested": 3660,
+          "resistant": 193,
+          "pct": 5.27
+        },
+        {
+          "country": "United Kingdom",
+          "tested": 14068,
+          "resistant": 1585,
+          "pct": 11.27
+        }
+      ]
+    },
+    {
+      "pairId": "kpneu-carb",
+      "africa": [
+        {
+          "area": "Burkina Faso",
+          "kind": "country",
+          "years": [
+            2018
+          ],
+          "tested": 382,
+          "resistant": 26,
+          "labs": 14,
+          "pct": 6.81,
+          "low": 2.89,
+          "high": 15.18,
+          "method": "clustered",
+          "wilsonLow": 4.69,
+          "wilsonHigh": 9.79,
+          "nsPct": 37.17,
+          "nsLow": 10.76,
+          "nsHigh": 74.38
+        },
+        {
+          "area": "Cameroon",
+          "kind": "country",
+          "years": [
+            2017,
+            2018
+          ],
+          "tested": 656,
+          "resistant": 92,
+          "labs": 13,
+          "pct": 14.02,
+          "low": 9.2,
+          "high": 20.8,
+          "method": "clustered",
+          "wilsonLow": 11.58,
+          "wilsonHigh": 16.89,
+          "nsPct": 18.9,
+          "nsLow": 11.15,
+          "nsHigh": 30.22
+        },
+        {
+          "area": "Gabon",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 327,
+          "resistant": 18,
+          "labs": 15,
+          "pct": 5.5,
+          "low": 1.46,
+          "high": 18.64,
+          "method": "clustered",
+          "wilsonLow": 3.51,
+          "wilsonHigh": 8.53,
+          "nsPct": 7.95,
+          "nsLow": 2.84,
+          "nsHigh": 20.33
+        },
+        {
+          "area": "Ghana",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 83,
+          "resistant": 28,
+          "labs": 4,
+          "pct": 33.73,
+          "low": 8.96,
+          "high": 72.47,
+          "method": "clustered",
+          "wilsonLow": 24.48,
+          "wilsonHigh": 44.42,
+          "nsPct": 40.96,
+          "nsLow": 13.13,
+          "nsHigh": 76.11
+        },
+        {
+          "area": "Kenya",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 278,
+          "resistant": 119,
+          "labs": 8,
+          "pct": 42.81,
+          "low": 5.5,
+          "high": 90.6,
+          "method": "clustered",
+          "wilsonLow": 37.13,
+          "wilsonHigh": 48.68,
+          "nsPct": 43.17,
+          "nsLow": 5.59,
+          "nsHigh": 90.7
+        },
+        {
+          "area": "Malawi",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 75,
+          "resistant": 16,
+          "labs": 3,
+          "pct": 21.33,
+          "low": 8.11,
+          "high": 45.46,
+          "method": "clustered",
+          "wilsonLow": 13.58,
+          "wilsonHigh": 31.88,
+          "nsPct": 25.33,
+          "nsLow": 9.42,
+          "nsHigh": 52.55
+        },
+        {
+          "area": "Nigeria",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 833,
+          "resistant": 118,
+          "labs": 11,
+          "pct": 14.17,
+          "low": 8.2,
+          "high": 23.38,
+          "method": "clustered",
+          "wilsonLow": 11.96,
+          "wilsonHigh": 16.7,
+          "nsPct": 16.21,
+          "nsLow": 9.47,
+          "nsHigh": 26.34
+        },
+        {
+          "area": "Senegal",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 952,
+          "resistant": 18,
+          "labs": 15,
+          "pct": 1.89,
+          "low": 0.84,
+          "high": 4.18,
+          "method": "clustered",
+          "wilsonLow": 1.2,
+          "wilsonHigh": 2.97,
+          "nsPct": 2.84,
+          "nsLow": 1.32,
+          "nsHigh": 5.99
+        },
+        {
+          "area": "Tanzania",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 283,
+          "resistant": 21,
+          "labs": 5,
+          "pct": 7.42,
+          "low": 0.41,
+          "high": 61.13,
+          "method": "clustered",
+          "wilsonLow": 4.9,
+          "wilsonHigh": 11.08,
+          "nsPct": 10.25,
+          "nsLow": 1.39,
+          "nsHigh": 48.08
+        },
+        {
+          "area": "Uganda",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 753,
+          "resistant": 36,
+          "labs": 14,
+          "pct": 4.78,
+          "low": 2.17,
+          "high": 10.22,
+          "method": "clustered",
+          "wilsonLow": 3.47,
+          "wilsonHigh": 6.55,
+          "nsPct": 6.37,
+          "nsLow": 2.67,
+          "nsHigh": 14.43
+        },
+        {
+          "area": "Zambia",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 786,
+          "resistant": 7,
+          "labs": 1,
+          "pct": 0.89,
+          "low": 0.43,
+          "high": 1.83,
+          "method": "wilson",
+          "wilsonLow": 0.43,
+          "wilsonHigh": 1.83,
+          "nsPct": 3.69,
+          "nsLow": 2.58,
+          "nsHigh": 5.25
+        },
+        {
+          "area": "Zimbabwe",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 39,
+          "resistant": 0,
+          "labs": 3,
+          "pct": 0.0,
+          "low": 0.0,
+          "high": 8.97,
+          "method": "wilson",
+          "wilsonLow": 0.0,
+          "wilsonHigh": 8.97,
+          "nsPct": 5.13,
+          "nsLow": 1.42,
+          "nsHigh": 16.89
+        },
+        {
+          "area": "eSwatini",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 48,
+          "resistant": 0,
+          "labs": 3,
+          "pct": 0.0,
+          "low": 0.0,
+          "high": 7.41,
+          "method": "wilson",
+          "wilsonLow": 0.0,
+          "wilsonHigh": 7.41,
+          "nsPct": 0.0,
+          "nsLow": 0.0,
+          "nsHigh": 7.41
+        },
+        {
+          "area": "Other Western Africa",
+          "kind": "region",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 2073,
+          "resistant": 164,
+          "labs": 46,
+          "pct": 7.91,
+          "low": 4.78,
+          "high": 12.82,
+          "method": "clustered",
+          "wilsonLow": 6.83,
+          "wilsonHigh": 9.15,
+          "nsPct": 15.77,
+          "nsLow": 8.26,
+          "nsHigh": 28.03
+        },
+        {
+          "area": "All other MAAP countries",
+          "kind": "region",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 4662,
+          "resistant": 381,
+          "labs": 98,
+          "pct": 8.17,
+          "low": 4.41,
+          "high": 14.66,
+          "method": "clustered",
+          "wilsonLow": 7.42,
+          "wilsonHigh": 8.99,
+          "nsPct": 12.87,
+          "nsLow": 7.66,
+          "nsHigh": 20.82
+        }
+      ],
+      "europe": [
+        {
+          "period": "2016",
+          "nigeria": {
+            "tested": 28,
+            "resistant": 8,
+            "labs": 5,
+            "pct": null,
+            "low": null,
+            "high": null,
+            "method": null,
+            "wilsonLow": null,
+            "wilsonHigh": null,
+            "nsPct": null,
+            "nsLow": null,
+            "nsHigh": null
+          },
+          "eu": {
+            "tested": 30314,
+            "resistant": 1965,
+            "pct": 6.48,
+            "countries": 29,
+            "min": 0.0,
+            "minCountry": null,
+            "median": 0.49,
+            "max": 66.86,
+            "maxCountry": "Greece"
+          }
+        },
+        {
+          "period": "2017",
+          "nigeria": {
+            "tested": 168,
+            "resistant": 43,
+            "labs": 7,
+            "pct": 25.6,
+            "low": 13.35,
+            "high": 43.44,
+            "method": "clustered",
+            "wilsonLow": 19.59,
+            "wilsonHigh": 32.69,
+            "nsPct": 29.17,
+            "nsLow": 14.84,
+            "nsHigh": 49.32
+          },
+          "eu": {
+            "tested": 32961,
+            "resistant": 2265,
+            "pct": 6.87,
+            "countries": 29,
+            "min": 0.0,
+            "minCountry": null,
+            "median": 0.62,
+            "max": 64.71,
+            "maxCountry": "Greece"
+          }
+        },
+        {
+          "period": "2018",
+          "nigeria": {
+            "tested": 31,
+            "resistant": 3,
+            "labs": 4,
+            "pct": 9.68,
+            "low": 3.35,
+            "high": 24.9,
+            "method": "wilson",
+            "wilsonLow": 3.35,
+            "wilsonHigh": 24.9,
+            "nsPct": 12.9,
+            "nsLow": 4.32,
+            "nsHigh": 32.69
+          },
+          "eu": {
+            "tested": 38141,
+            "resistant": 3310,
+            "pct": 8.68,
+            "countries": 29,
+            "min": 0.0,
+            "minCountry": "Luxembourg",
+            "median": 0.69,
+            "max": 63.89,
+            "maxCountry": "Greece"
+          }
+        },
+        {
+          "period": "2016-2018",
+          "nigeria": {
+            "tested": 227,
+            "resistant": 54,
+            "labs": 9,
+            "pct": 23.79,
+            "low": 12.58,
+            "high": 40.37,
+            "method": "clustered",
+            "wilsonLow": 18.71,
+            "wilsonHigh": 29.73,
+            "nsPct": 28.19,
+            "nsLow": 15.29,
+            "nsHigh": 46.07
+          },
+          "eu": {
+            "tested": 101416,
+            "resistant": 7540,
+            "pct": 7.43,
+            "countries": 29,
+            "min": 0.0,
+            "minCountry": "Luxembourg",
+            "median": 0.54,
+            "max": 65.03,
+            "maxCountry": "Greece"
+          }
+        }
+      ],
+      "euCountries": [
+        {
+          "country": "Austria",
+          "tested": 3491,
+          "resistant": 31,
+          "pct": 0.89
+        },
+        {
+          "country": "Belgium",
+          "tested": 2395,
+          "resistant": 38,
+          "pct": 1.59
+        },
+        {
+          "country": "Bulgaria",
+          "tested": 521,
+          "resistant": 69,
+          "pct": 13.24
+        },
+        {
+          "country": "Croatia",
+          "tested": 950,
+          "resistant": 7,
+          "pct": 0.74
+        },
+        {
+          "country": "Cyprus",
+          "tested": 233,
+          "resistant": 38,
+          "pct": 16.31
+        },
+        {
+          "country": "Czechia",
+          "tested": 3341,
+          "resistant": 7,
+          "pct": 0.21
+        },
+        {
+          "country": "Denmark",
+          "tested": 3413,
+          "resistant": 12,
+          "pct": 0.35
+        },
+        {
+          "country": "Estonia",
+          "tested": 490,
+          "resistant": 1,
+          "pct": 0.2
+        },
+        {
+          "country": "Finland",
+          "tested": 2338,
+          "resistant": 9,
+          "pct": 0.38
+        },
+        {
+          "country": "France",
+          "tested": 8333,
+          "resistant": 44,
+          "pct": 0.53
+        },
+        {
+          "country": "Germany",
+          "tested": 10893,
+          "resistant": 50,
+          "pct": 0.46
+        },
+        {
+          "country": "Greece",
+          "tested": 4041,
+          "resistant": 2628,
+          "pct": 65.03
+        },
+        {
+          "country": "Hungary",
+          "tested": 2211,
+          "resistant": 7,
+          "pct": 0.32
+        },
+        {
+          "country": "Ireland",
+          "tested": 1413,
+          "resistant": 7,
+          "pct": 0.5
+        },
+        {
+          "country": "Italy",
+          "tested": 10601,
+          "resistant": 3081,
+          "pct": 29.06
+        },
+        {
+          "country": "Latvia",
+          "tested": 410,
+          "resistant": 5,
+          "pct": 1.22
+        },
+        {
+          "country": "Lithuania",
+          "tested": 1021,
+          "resistant": 3,
+          "pct": 0.29
+        },
+        {
+          "country": "Luxembourg",
+          "tested": 262,
+          "resistant": 0,
+          "pct": 0.0
+        },
+        {
+          "country": "Malta",
+          "tested": 355,
+          "resistant": 39,
+          "pct": 10.99
+        },
+        {
+          "country": "Netherlands",
+          "tested": 4167,
+          "resistant": 14,
+          "pct": 0.34
+        },
+        {
+          "country": "Norway",
+          "tested": 2327,
+          "resistant": 1,
+          "pct": 0.04
+        },
+        {
+          "country": "Poland",
+          "tested": 3467,
+          "resistant": 194,
+          "pct": 5.6
+        },
+        {
+          "country": "Portugal",
+          "tested": 7623,
+          "resistant": 656,
+          "pct": 8.61
+        },
+        {
+          "country": "Romania",
+          "tested": 1109,
+          "resistant": 310,
+          "pct": 27.95
+        },
+        {
+          "country": "Slovakia",
+          "tested": 1373,
+          "resistant": 48,
+          "pct": 3.5
+        },
+        {
+          "country": "Slovenia",
+          "tested": 868,
+          "resistant": 2,
+          "pct": 0.23
+        },
+        {
+          "country": "Spain",
+          "tested": 5182,
+          "resistant": 153,
+          "pct": 2.95
+        },
+        {
+          "country": "Sweden",
+          "tested": 3652,
+          "resistant": 5,
+          "pct": 0.14
+        },
+        {
+          "country": "United Kingdom",
+          "tested": 14934,
+          "resistant": 81,
+          "pct": 0.54
+        }
+      ]
+    },
+    {
+      "pairId": "kpneu-fq",
+      "africa": [
+        {
+          "area": "Burkina Faso",
+          "kind": "country",
+          "years": [
+            2018
+          ],
+          "tested": 414,
+          "resistant": 173,
+          "labs": 14,
+          "pct": 41.79,
+          "low": 32.77,
+          "high": 51.39,
+          "method": "clustered",
+          "wilsonLow": 37.13,
+          "wilsonHigh": 46.59,
+          "nsPct": 46.86,
+          "nsLow": 36.87,
+          "nsHigh": 57.11
+        },
+        {
+          "area": "Cameroon",
+          "kind": "country",
+          "years": [
+            2017,
+            2018
+          ],
+          "tested": 915,
+          "resistant": 378,
+          "labs": 14,
+          "pct": 41.31,
+          "low": 25.74,
+          "high": 58.84,
+          "method": "clustered",
+          "wilsonLow": 38.16,
+          "wilsonHigh": 44.53,
+          "nsPct": 45.57,
+          "nsLow": 28.92,
+          "nsHigh": 63.28
+        },
+        {
+          "area": "Gabon",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 381,
+          "resistant": 133,
+          "labs": 16,
+          "pct": 34.91,
+          "low": 23.39,
+          "high": 48.51,
+          "method": "clustered",
+          "wilsonLow": 30.29,
+          "wilsonHigh": 39.82,
+          "nsPct": 37.53,
+          "nsLow": 25.92,
+          "nsHigh": 50.78
+        },
+        {
+          "area": "Ghana",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 226,
+          "resistant": 85,
+          "labs": 9,
+          "pct": 37.61,
+          "low": 31.4,
+          "high": 44.26,
+          "method": "clustered",
+          "wilsonLow": 31.55,
+          "wilsonHigh": 44.08,
+          "nsPct": 44.25,
+          "nsLow": 37.92,
+          "nsHigh": 50.77
+        },
+        {
+          "area": "Kenya",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 263,
+          "resistant": 87,
+          "labs": 8,
+          "pct": 33.08,
+          "low": 21.21,
+          "high": 47.58,
+          "method": "clustered",
+          "wilsonLow": 27.67,
+          "wilsonHigh": 38.97,
+          "nsPct": 33.84,
+          "nsLow": 20.59,
+          "nsHigh": 50.22
+        },
+        {
+          "area": "Malawi",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 521,
+          "resistant": 216,
+          "labs": 7,
+          "pct": 41.46,
+          "low": 29.0,
+          "high": 55.11,
+          "method": "clustered",
+          "wilsonLow": 37.31,
+          "wilsonHigh": 45.74,
+          "nsPct": 44.91,
+          "nsLow": 32.47,
+          "nsHigh": 58.03
+        },
+        {
+          "area": "Nigeria",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 1123,
+          "resistant": 486,
+          "labs": 16,
+          "pct": 43.28,
+          "low": 38.54,
+          "high": 48.14,
+          "method": "clustered",
+          "wilsonLow": 40.41,
+          "wilsonHigh": 46.19,
+          "nsPct": 47.73,
+          "nsLow": 44.2,
+          "nsHigh": 51.28
+        },
+        {
+          "area": "Senegal",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 1110,
+          "resistant": 512,
+          "labs": 14,
+          "pct": 46.13,
+          "low": 35.61,
+          "high": 57.0,
+          "method": "clustered",
+          "wilsonLow": 43.21,
+          "wilsonHigh": 49.07,
+          "nsPct": 51.08,
+          "nsLow": 37.49,
+          "nsHigh": 64.51
+        },
+        {
+          "area": "Tanzania",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 437,
+          "resistant": 124,
+          "labs": 5,
+          "pct": 28.38,
+          "low": 16.3,
+          "high": 44.62,
+          "method": "clustered",
+          "wilsonLow": 24.35,
+          "wilsonHigh": 32.78,
+          "nsPct": 35.24,
+          "nsLow": 23.04,
+          "nsHigh": 49.73
+        },
+        {
+          "area": "Uganda",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 968,
+          "resistant": 531,
+          "labs": 15,
+          "pct": 54.86,
+          "low": 36.65,
+          "high": 71.85,
+          "method": "clustered",
+          "wilsonLow": 51.71,
+          "wilsonHigh": 57.96,
+          "nsPct": 59.61,
+          "nsLow": 42.35,
+          "nsHigh": 74.78
+        },
+        {
+          "area": "Zambia",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 1077,
+          "resistant": 609,
+          "labs": 5,
+          "pct": 56.55,
+          "low": 53.57,
+          "high": 59.48,
+          "method": "wilson",
+          "wilsonLow": 53.57,
+          "wilsonHigh": 59.48,
+          "nsPct": 60.26,
+          "nsLow": 57.31,
+          "nsHigh": 63.14
+        },
+        {
+          "area": "Zimbabwe",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 49,
+          "resistant": 23,
+          "labs": 3,
+          "pct": 46.94,
+          "low": 33.7,
+          "high": 60.62,
+          "method": "wilson",
+          "wilsonLow": 33.7,
+          "wilsonHigh": 60.62,
+          "nsPct": 51.02,
+          "nsLow": 37.47,
+          "nsHigh": 64.42
+        },
+        {
+          "area": "eSwatini",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 146,
+          "resistant": 47,
+          "labs": 3,
+          "pct": 32.19,
+          "low": 24.11,
+          "high": 41.5,
+          "method": "clustered",
+          "wilsonLow": 25.15,
+          "wilsonHigh": 40.14,
+          "nsPct": 41.1,
+          "nsLow": 21.25,
+          "nsHigh": 64.34
+        },
+        {
+          "area": "Other Western Africa",
+          "kind": "region",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 2665,
+          "resistant": 1148,
+          "labs": 51,
+          "pct": 43.08,
+          "low": 35.81,
+          "high": 50.66,
+          "method": "clustered",
+          "wilsonLow": 41.21,
+          "wilsonHigh": 44.97,
+          "nsPct": 47.95,
+          "nsLow": 39.62,
+          "nsHigh": 56.4
+        },
+        {
+          "area": "All other MAAP countries",
+          "kind": "region",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 6507,
+          "resistant": 2918,
+          "labs": 113,
+          "pct": 44.84,
+          "low": 38.77,
+          "high": 51.07,
+          "method": "clustered",
+          "wilsonLow": 43.64,
+          "wilsonHigh": 46.06,
+          "nsPct": 49.32,
+          "nsLow": 43.25,
+          "nsHigh": 55.41
+        }
+      ],
+      "europe": [
+        {
+          "period": "2016",
+          "nigeria": {
+            "tested": 63,
+            "resistant": 20,
+            "labs": 6,
+            "pct": 31.75,
+            "low": 18.15,
+            "high": 49.37,
+            "method": "clustered",
+            "wilsonLow": 21.59,
+            "wilsonHigh": 44.0,
+            "nsPct": 38.1,
+            "nsLow": 24.07,
+            "nsHigh": 54.43
+          },
+          "eu": {
+            "tested": 30769,
+            "resistant": 8340,
+            "pct": 27.11,
+            "countries": 29,
+            "min": 2.73,
+            "minCountry": "Finland",
+            "median": 32.0,
+            "max": 68.64,
+            "maxCountry": "Greece"
+          }
+        },
+        {
+          "period": "2017",
+          "nigeria": {
+            "tested": 271,
+            "resistant": 137,
+            "labs": 9,
+            "pct": 50.55,
+            "low": 38.89,
+            "high": 62.15,
+            "method": "clustered",
+            "wilsonLow": 44.63,
+            "wilsonHigh": 56.46,
+            "nsPct": 57.56,
+            "nsLow": 43.54,
+            "nsHigh": 70.47
+          },
+          "eu": {
+            "tested": 32924,
+            "resistant": 9362,
+            "pct": 28.44,
+            "countries": 29,
+            "min": 7.94,
+            "minCountry": "Finland",
+            "median": 30.39,
+            "max": 66.94,
+            "maxCountry": "Greece"
+          }
+        },
+        {
+          "period": "2018",
+          "nigeria": {
+            "tested": 37,
+            "resistant": 19,
+            "labs": 6,
+            "pct": 51.35,
+            "low": 34.01,
+            "high": 68.37,
+            "method": "clustered",
+            "wilsonLow": 35.89,
+            "wilsonHigh": 66.55,
+            "nsPct": 56.76,
+            "nsLow": 40.91,
+            "nsHigh": 71.33
+          },
+          "eu": {
+            "tested": 38770,
+            "resistant": 12041,
+            "pct": 31.06,
+            "countries": 29,
+            "min": 6.31,
+            "minCountry": "Finland",
+            "median": 30.43,
+            "max": 68.19,
+            "maxCountry": "Poland"
+          }
+        },
+        {
+          "period": "2016-2018",
+          "nigeria": {
+            "tested": 371,
+            "resistant": 176,
+            "labs": 11,
+            "pct": 47.44,
+            "low": 34.58,
+            "high": 60.64,
+            "method": "clustered",
+            "wilsonLow": 42.41,
+            "wilsonHigh": 52.52,
+            "nsPct": 54.18,
+            "nsLow": 39.65,
+            "nsHigh": 68.03
+          },
+          "eu": {
+            "tested": 102463,
+            "resistant": 29743,
+            "pct": 29.03,
+            "countries": 30,
+            "min": 1.89,
+            "minCountry": "Iceland",
+            "median": 29.25,
+            "max": 67.86,
+            "maxCountry": "Greece"
+          }
+        }
+      ],
+      "euCountries": [
+        {
+          "country": "Austria",
+          "tested": 3614,
+          "resistant": 446,
+          "pct": 12.34
+        },
+        {
+          "country": "Belgium",
+          "tested": 2404,
+          "resistant": 559,
+          "pct": 23.25
+        },
+        {
+          "country": "Bulgaria",
+          "tested": 522,
+          "resistant": 311,
+          "pct": 59.58
+        },
+        {
+          "country": "Croatia",
+          "tested": 954,
+          "resistant": 423,
+          "pct": 44.34
+        },
+        {
+          "country": "Cyprus",
+          "tested": 233,
+          "resistant": 92,
+          "pct": 39.48
+        },
+        {
+          "country": "Czechia",
+          "tested": 4195,
+          "resistant": 2053,
+          "pct": 48.94
+        },
+        {
+          "country": "Denmark",
+          "tested": 3614,
+          "resistant": 278,
+          "pct": 7.69
+        },
+        {
+          "country": "Estonia",
+          "tested": 549,
+          "resistant": 137,
+          "pct": 24.95
+        },
+        {
+          "country": "Finland",
+          "tested": 2333,
+          "resistant": 132,
+          "pct": 5.66
+        },
+        {
+          "country": "France",
+          "tested": 8472,
+          "resistant": 2401,
+          "pct": 28.34
+        },
+        {
+          "country": "Germany",
+          "tested": 10895,
+          "resistant": 1509,
+          "pct": 13.85
+        },
+        {
+          "country": "Greece",
+          "tested": 4014,
+          "resistant": 2724,
+          "pct": 67.86
+        },
+        {
+          "country": "Hungary",
+          "tested": 2240,
+          "resistant": 855,
+          "pct": 38.17
+        },
+        {
+          "country": "Iceland",
+          "tested": 53,
+          "resistant": 1,
+          "pct": 1.89
+        },
+        {
+          "country": "Ireland",
+          "tested": 1414,
+          "resistant": 209,
+          "pct": 14.78
+        },
+        {
+          "country": "Italy",
+          "tested": 10562,
+          "resistant": 5718,
+          "pct": 54.14
+        },
+        {
+          "country": "Latvia",
+          "tested": 407,
+          "resistant": 153,
+          "pct": 37.59
+        },
+        {
+          "country": "Lithuania",
+          "tested": 1020,
+          "resistant": 598,
+          "pct": 58.63
+        },
+        {
+          "country": "Luxembourg",
+          "tested": 262,
+          "resistant": 77,
+          "pct": 29.39
+        },
+        {
+          "country": "Malta",
+          "tested": 356,
+          "resistant": 156,
+          "pct": 43.82
+        },
+        {
+          "country": "Netherlands",
+          "tested": 4171,
+          "resistant": 427,
+          "pct": 10.24
+        },
+        {
+          "country": "Norway",
+          "tested": 2324,
+          "resistant": 211,
+          "pct": 9.08
+        },
+        {
+          "country": "Poland",
+          "tested": 3065,
+          "resistant": 2061,
+          "pct": 67.24
+        },
+        {
+          "country": "Portugal",
+          "tested": 7678,
+          "resistant": 3365,
+          "pct": 43.83
+        },
+        {
+          "country": "Romania",
+          "tested": 1120,
+          "resistant": 677,
+          "pct": 60.45
+        },
+        {
+          "country": "Slovakia",
+          "tested": 1429,
+          "resistant": 923,
+          "pct": 64.59
+        },
+        {
+          "country": "Slovenia",
+          "tested": 862,
+          "resistant": 251,
+          "pct": 29.12
+        },
+        {
+          "country": "Spain",
+          "tested": 5089,
+          "resistant": 1174,
+          "pct": 23.07
+        },
+        {
+          "country": "Sweden",
+          "tested": 3654,
+          "resistant": 294,
+          "pct": 8.05
+        },
+        {
+          "country": "United Kingdom",
+          "tested": 14958,
+          "resistant": 1528,
+          "pct": 10.22
+        }
+      ]
+    },
+    {
+      "pairId": "saureus-mrsa",
+      "africa": [
+        {
+          "area": "Burkina Faso",
+          "kind": "country",
+          "years": [
+            2018
+          ],
+          "tested": 589,
+          "resistant": 115,
+          "labs": 12,
+          "pct": 19.52,
+          "low": 14.55,
+          "high": 25.69,
+          "method": "clustered",
+          "wilsonLow": 16.53,
+          "wilsonHigh": 22.92,
+          "nsPct": 20.71,
+          "nsLow": 15.2,
+          "nsHigh": 27.58
+        },
+        {
+          "area": "Cameroon",
+          "kind": "country",
+          "years": [
+            2017,
+            2018
+          ],
+          "tested": 805,
+          "resistant": 458,
+          "labs": 16,
+          "pct": 56.89,
+          "low": 38.49,
+          "high": 73.57,
+          "method": "clustered",
+          "wilsonLow": 53.45,
+          "wilsonHigh": 60.27,
+          "nsPct": 67.7,
+          "nsLow": 45.68,
+          "nsHigh": 83.93
+        },
+        {
+          "area": "Gabon",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 429,
+          "resistant": 303,
+          "labs": 7,
+          "pct": 70.63,
+          "low": 56.87,
+          "high": 81.43,
+          "method": "clustered",
+          "wilsonLow": 66.15,
+          "wilsonHigh": 74.74,
+          "nsPct": 71.33,
+          "nsLow": 57.92,
+          "nsHigh": 81.81
+        },
+        {
+          "area": "Ghana",
+          "kind": "country",
+          "years": [
+            2017,
+            2018
+          ],
+          "tested": 7,
+          "resistant": 4,
+          "labs": 2,
+          "pct": null,
+          "low": null,
+          "high": null,
+          "method": null,
+          "wilsonLow": null,
+          "wilsonHigh": null,
+          "nsPct": null,
+          "nsLow": null,
+          "nsHigh": null
+        },
+        {
+          "area": "Kenya",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 159,
+          "resistant": 54,
+          "labs": 10,
+          "pct": 33.96,
+          "low": 23.21,
+          "high": 46.67,
+          "method": "clustered",
+          "wilsonLow": 27.06,
+          "wilsonHigh": 41.62,
+          "nsPct": 37.11,
+          "nsLow": 25.42,
+          "nsHigh": 50.52
+        },
+        {
+          "area": "Malawi",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 455,
+          "resistant": 113,
+          "labs": 7,
+          "pct": 24.84,
+          "low": 12.48,
+          "high": 43.35,
+          "method": "clustered",
+          "wilsonLow": 21.09,
+          "wilsonHigh": 29.0,
+          "nsPct": 24.84,
+          "nsLow": 12.48,
+          "nsHigh": 43.35
+        },
+        {
+          "area": "Nigeria",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 1086,
+          "resistant": 484,
+          "labs": 12,
+          "pct": 44.57,
+          "low": 31.37,
+          "high": 58.57,
+          "method": "clustered",
+          "wilsonLow": 41.64,
+          "wilsonHigh": 47.54,
+          "nsPct": 47.33,
+          "nsLow": 35.52,
+          "nsHigh": 59.44
+        },
+        {
+          "area": "Senegal",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 819,
+          "resistant": 242,
+          "labs": 16,
+          "pct": 29.55,
+          "low": 20.48,
+          "high": 40.58,
+          "method": "clustered",
+          "wilsonLow": 26.52,
+          "wilsonHigh": 32.76,
+          "nsPct": 30.89,
+          "nsLow": 20.83,
+          "nsHigh": 43.16
+        },
+        {
+          "area": "Sierra Leone",
+          "kind": "country",
+          "years": [
+            2018
+          ],
+          "tested": 3,
+          "resistant": 2,
+          "labs": 1,
+          "pct": null,
+          "low": null,
+          "high": null,
+          "method": null,
+          "wilsonLow": null,
+          "wilsonHigh": null,
+          "nsPct": null,
+          "nsLow": null,
+          "nsHigh": null
+        },
+        {
+          "area": "Tanzania",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 561,
+          "resistant": 176,
+          "labs": 12,
+          "pct": 31.37,
+          "low": 11.77,
+          "high": 61.03,
+          "method": "clustered",
+          "wilsonLow": 27.67,
+          "wilsonHigh": 35.33,
+          "nsPct": 32.98,
+          "nsLow": 12.08,
+          "nsHigh": 63.79
+        },
+        {
+          "area": "Uganda",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 1572,
+          "resistant": 568,
+          "labs": 14,
+          "pct": 36.13,
+          "low": 8.62,
+          "high": 77.23,
+          "method": "clustered",
+          "wilsonLow": 33.79,
+          "wilsonHigh": 38.54,
+          "nsPct": 37.15,
+          "nsLow": 8.74,
+          "nsHigh": 78.49
+        },
+        {
+          "area": "Zambia",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 1283,
+          "resistant": 548,
+          "labs": 9,
+          "pct": 42.71,
+          "low": 38.54,
+          "high": 46.99,
+          "method": "clustered",
+          "wilsonLow": 40.03,
+          "wilsonHigh": 45.44,
+          "nsPct": 43.49,
+          "nsLow": 38.95,
+          "nsHigh": 48.14
+        },
+        {
+          "area": "Zimbabwe",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 110,
+          "resistant": 33,
+          "labs": 6,
+          "pct": 30.0,
+          "low": 22.23,
+          "high": 39.12,
+          "method": "wilson",
+          "wilsonLow": 22.23,
+          "wilsonHigh": 39.12,
+          "nsPct": 40.0,
+          "nsLow": 31.33,
+          "nsHigh": 49.34
+        },
+        {
+          "area": "eSwatini",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 590,
+          "resistant": 217,
+          "labs": 3,
+          "pct": 36.78,
+          "low": 0.51,
+          "high": 98.5,
+          "method": "clustered",
+          "wilsonLow": 32.99,
+          "wilsonHigh": 40.74,
+          "nsPct": 39.15,
+          "nsLow": 0.54,
+          "nsHigh": 98.72
+        },
+        {
+          "area": "Other Western Africa",
+          "kind": "region",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 2223,
+          "resistant": 821,
+          "labs": 47,
+          "pct": 36.93,
+          "low": 28.17,
+          "high": 46.64,
+          "method": "clustered",
+          "wilsonLow": 34.95,
+          "wilsonHigh": 38.96,
+          "nsPct": 41.66,
+          "nsLow": 30.84,
+          "nsHigh": 53.33
+        },
+        {
+          "area": "All other MAAP countries",
+          "kind": "region",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 7382,
+          "resistant": 2833,
+          "labs": 115,
+          "pct": 38.38,
+          "low": 29.11,
+          "high": 48.57,
+          "method": "clustered",
+          "wilsonLow": 37.27,
+          "wilsonHigh": 39.49,
+          "nsPct": 40.72,
+          "nsLow": 30.85,
+          "nsHigh": 51.41
+        }
+      ],
+      "europe": [
+        {
+          "period": "2016",
+          "nigeria": {
+            "tested": 53,
+            "resistant": 22,
+            "labs": 6,
+            "pct": 41.51,
+            "low": 10.18,
+            "high": 81.63,
+            "method": "clustered",
+            "wilsonLow": 29.26,
+            "wilsonHigh": 54.91,
+            "nsPct": 43.4,
+            "nsLow": 10.46,
+            "nsHigh": 83.41
+          },
+          "eu": {
+            "tested": 57730,
+            "resistant": 8007,
+            "pct": 13.87,
+            "countries": 30,
+            "min": 1.17,
+            "minCountry": "Norway",
+            "median": 12.95,
+            "max": 50.73,
+            "maxCountry": "Romania"
+          }
+        },
+        {
+          "period": "2017",
+          "nigeria": {
+            "tested": 572,
+            "resistant": 258,
+            "labs": 7,
+            "pct": 45.1,
+            "low": 33.68,
+            "high": 57.07,
+            "method": "clustered",
+            "wilsonLow": 41.07,
+            "wilsonHigh": 49.2,
+            "nsPct": 49.83,
+            "nsLow": 40.22,
+            "nsHigh": 59.45
+          },
+          "eu": {
+            "tested": 66279,
+            "resistant": 8532,
+            "pct": 12.87,
+            "countries": 30,
+            "min": 0.96,
+            "minCountry": "Norway",
+            "median": 11.21,
+            "max": 45.36,
+            "maxCountry": "Romania"
+          }
+        },
+        {
+          "period": "2018",
+          "nigeria": {
+            "tested": 114,
+            "resistant": 56,
+            "labs": 7,
+            "pct": 49.12,
+            "low": 30.63,
+            "high": 67.86,
+            "method": "clustered",
+            "wilsonLow": 40.13,
+            "wilsonHigh": 58.18,
+            "nsPct": 50.0,
+            "nsLow": 32.71,
+            "nsHigh": 67.29
+          },
+          "eu": {
+            "tested": 72882,
+            "resistant": 10175,
+            "pct": 13.96,
+            "countries": 30,
+            "min": 0.0,
+            "minCountry": "Iceland",
+            "median": 11.91,
+            "max": 43.0,
+            "maxCountry": "Romania"
+          }
+        },
+        {
+          "period": "2016-2018",
+          "nigeria": {
+            "tested": 739,
+            "resistant": 336,
+            "labs": 10,
+            "pct": 45.47,
+            "low": 33.87,
+            "high": 57.58,
+            "method": "clustered",
+            "wilsonLow": 41.91,
+            "wilsonHigh": 49.07,
+            "nsPct": 49.39,
+            "nsLow": 39.62,
+            "nsHigh": 59.21
+          },
+          "eu": {
+            "tested": 196891,
+            "resistant": 26714,
+            "pct": 13.57,
+            "countries": 30,
+            "min": 0.88,
+            "minCountry": "Iceland",
+            "median": 11.74,
+            "max": 46.09,
+            "maxCountry": "Romania"
+          }
+        }
+      ],
+      "euCountries": [
+        {
+          "country": "Austria",
+          "tested": 9518,
+          "resistant": 618,
+          "pct": 6.49
+        },
+        {
+          "country": "Belgium",
+          "tested": 4610,
+          "resistant": 452,
+          "pct": 9.8
+        },
+        {
+          "country": "Bulgaria",
+          "tested": 771,
+          "resistant": 119,
+          "pct": 15.43
+        },
+        {
+          "country": "Croatia",
+          "tested": 1436,
+          "resistant": 385,
+          "pct": 26.81
+        },
+        {
+          "country": "Cyprus",
+          "tested": 381,
+          "resistant": 140,
+          "pct": 36.75
+        },
+        {
+          "country": "Czechia",
+          "tested": 6074,
+          "resistant": 840,
+          "pct": 13.83
+        },
+        {
+          "country": "Denmark",
+          "tested": 6140,
+          "resistant": 125,
+          "pct": 2.04
+        },
+        {
+          "country": "Estonia",
+          "tested": 963,
+          "resistant": 29,
+          "pct": 3.01
+        },
+        {
+          "country": "Finland",
+          "tested": 6434,
+          "resistant": 139,
+          "pct": 2.16
+        },
+        {
+          "country": "France",
+          "tested": 18953,
+          "resistant": 2440,
+          "pct": 12.87
+        },
+        {
+          "country": "Germany",
+          "tested": 34912,
+          "resistant": 3106,
+          "pct": 8.9
+        },
+        {
+          "country": "Greece",
+          "tested": 2349,
+          "resistant": 887,
+          "pct": 37.76
+        },
+        {
+          "country": "Hungary",
+          "tested": 4955,
+          "resistant": 1188,
+          "pct": 23.98
+        },
+        {
+          "country": "Iceland",
+          "tested": 227,
+          "resistant": 2,
+          "pct": 0.88
+        },
+        {
+          "country": "Ireland",
+          "tested": 3471,
+          "resistant": 497,
+          "pct": 14.32
+        },
+        {
+          "country": "Italy",
+          "tested": 14835,
+          "resistant": 5026,
+          "pct": 33.88
+        },
+        {
+          "country": "Latvia",
+          "tested": 809,
+          "resistant": 42,
+          "pct": 5.19
+        },
+        {
+          "country": "Lithuania",
+          "tested": 1708,
+          "resistant": 161,
+          "pct": 9.43
+        },
+        {
+          "country": "Luxembourg",
+          "tested": 568,
+          "resistant": 51,
+          "pct": 8.98
+        },
+        {
+          "country": "Malta",
+          "tested": 280,
+          "resistant": 108,
+          "pct": 38.57
+        },
+        {
+          "country": "Netherlands",
+          "tested": 9652,
+          "resistant": 127,
+          "pct": 1.32
+        },
+        {
+          "country": "Norway",
+          "tested": 4457,
+          "resistant": 45,
+          "pct": 1.01
+        },
+        {
+          "country": "Poland",
+          "tested": 5536,
+          "resistant": 875,
+          "pct": 15.81
+        },
+        {
+          "country": "Portugal",
+          "tested": 10992,
+          "resistant": 4416,
+          "pct": 40.17
+        },
+        {
+          "country": "Romania",
+          "tested": 1584,
+          "resistant": 730,
+          "pct": 46.09
+        },
+        {
+          "country": "Slovakia",
+          "tested": 1794,
+          "resistant": 496,
+          "pct": 27.65
+        },
+        {
+          "country": "Slovenia",
+          "tested": 1716,
+          "resistant": 182,
+          "pct": 10.61
+        },
+        {
+          "country": "Spain",
+          "tested": 6245,
+          "resistant": 1573,
+          "pct": 25.19
+        },
+        {
+          "country": "Sweden",
+          "tested": 10876,
+          "resistant": 192,
+          "pct": 1.77
+        },
+        {
+          "country": "United Kingdom",
+          "tested": 24645,
+          "resistant": 1723,
+          "pct": 6.99
+        }
+      ]
+    },
+    {
+      "pairId": "paeru-carb",
+      "africa": [
+        {
+          "area": "Burkina Faso",
+          "kind": "country",
+          "years": [
+            2018
+          ],
+          "tested": 121,
+          "resistant": 27,
+          "labs": 13,
+          "pct": 22.31,
+          "low": 7.16,
+          "high": 51.67,
+          "method": "clustered",
+          "wilsonLow": 15.81,
+          "wilsonHigh": 30.52,
+          "nsPct": 62.81,
+          "nsLow": 34.78,
+          "nsHigh": 84.25
+        },
+        {
+          "area": "Cameroon",
+          "kind": "country",
+          "years": [
+            2017,
+            2018
+          ],
+          "tested": 237,
+          "resistant": 45,
+          "labs": 13,
+          "pct": 18.99,
+          "low": 14.5,
+          "high": 24.46,
+          "method": "wilson",
+          "wilsonLow": 14.5,
+          "wilsonHigh": 24.46,
+          "nsPct": 25.32,
+          "nsLow": 20.2,
+          "nsHigh": 31.22
+        },
+        {
+          "area": "Gabon",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 78,
+          "resistant": 28,
+          "labs": 10,
+          "pct": 35.9,
+          "low": 15.01,
+          "high": 63.97,
+          "method": "clustered",
+          "wilsonLow": 26.15,
+          "wilsonHigh": 46.97,
+          "nsPct": 38.46,
+          "nsLow": 17.49,
+          "nsHigh": 64.83
+        },
+        {
+          "area": "Ghana",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 40,
+          "resistant": 22,
+          "labs": 5,
+          "pct": 55.0,
+          "low": 13.61,
+          "high": 90.46,
+          "method": "clustered",
+          "wilsonLow": 39.83,
+          "wilsonHigh": 69.29,
+          "nsPct": 57.5,
+          "nsLow": 12.61,
+          "nsHigh": 92.7
+        },
+        {
+          "area": "Kenya",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 167,
+          "resistant": 62,
+          "labs": 8,
+          "pct": 37.13,
+          "low": 14.66,
+          "high": 67.0,
+          "method": "clustered",
+          "wilsonLow": 30.16,
+          "wilsonHigh": 44.67,
+          "nsPct": 39.52,
+          "nsLow": 17.22,
+          "nsHigh": 67.25
+        },
+        {
+          "area": "Malawi",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 62,
+          "resistant": 17,
+          "labs": 3,
+          "pct": 27.42,
+          "low": 9.39,
+          "high": 57.93,
+          "method": "clustered",
+          "wilsonLow": 17.88,
+          "wilsonHigh": 39.59,
+          "nsPct": 46.77,
+          "nsLow": 18.58,
+          "nsHigh": 77.19
+        },
+        {
+          "area": "Nigeria",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 545,
+          "resistant": 174,
+          "labs": 13,
+          "pct": 31.93,
+          "low": 22.46,
+          "high": 43.17,
+          "method": "clustered",
+          "wilsonLow": 28.15,
+          "wilsonHigh": 35.96,
+          "nsPct": 33.21,
+          "nsLow": 23.69,
+          "nsHigh": 44.34
+        },
+        {
+          "area": "Senegal",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 278,
+          "resistant": 10,
+          "labs": 13,
+          "pct": 3.6,
+          "low": 1.6,
+          "high": 7.87,
+          "method": "clustered",
+          "wilsonLow": 1.97,
+          "wilsonHigh": 6.49,
+          "nsPct": 6.47,
+          "nsLow": 2.29,
+          "nsHigh": 16.96
+        },
+        {
+          "area": "Sierra Leone",
+          "kind": "country",
+          "years": [
+            2018
+          ],
+          "tested": 1,
+          "resistant": 0,
+          "labs": 1,
+          "pct": null,
+          "low": null,
+          "high": null,
+          "method": null,
+          "wilsonLow": null,
+          "wilsonHigh": null,
+          "nsPct": null,
+          "nsLow": null,
+          "nsHigh": null
+        },
+        {
+          "area": "Tanzania",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 226,
+          "resistant": 57,
+          "labs": 9,
+          "pct": 25.22,
+          "low": 13.25,
+          "high": 42.69,
+          "method": "clustered",
+          "wilsonLow": 20.01,
+          "wilsonHigh": 31.27,
+          "nsPct": 29.65,
+          "nsLow": 15.29,
+          "nsHigh": 49.6
+        },
+        {
+          "area": "Uganda",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 454,
+          "resistant": 70,
+          "labs": 13,
+          "pct": 15.42,
+          "low": 8.09,
+          "high": 27.42,
+          "method": "clustered",
+          "wilsonLow": 12.39,
+          "wilsonHigh": 19.03,
+          "nsPct": 16.52,
+          "nsLow": 9.34,
+          "nsHigh": 27.54
+        },
+        {
+          "area": "Zambia",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 198,
+          "resistant": 14,
+          "labs": 2,
+          "pct": 7.07,
+          "low": 1.22,
+          "high": 31.85,
+          "method": "clustered",
+          "wilsonLow": 4.26,
+          "wilsonHigh": 11.52,
+          "nsPct": 10.1,
+          "nsLow": 3.06,
+          "nsHigh": 28.59
+        },
+        {
+          "area": "Zimbabwe",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 58,
+          "resistant": 19,
+          "labs": 5,
+          "pct": 32.76,
+          "low": 8.06,
+          "high": 73.02,
+          "method": "clustered",
+          "wilsonLow": 22.08,
+          "wilsonHigh": 45.58,
+          "nsPct": 32.76,
+          "nsLow": 8.06,
+          "nsHigh": 73.02
+        },
+        {
+          "area": "eSwatini",
+          "kind": "country",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 54,
+          "resistant": 2,
+          "labs": 3,
+          "pct": 3.7,
+          "low": 0.02,
+          "high": 89.26,
+          "method": "clustered",
+          "wilsonLow": 1.02,
+          "wilsonHigh": 12.54,
+          "nsPct": 5.56,
+          "nsLow": 0.02,
+          "nsHigh": 93.39
+        },
+        {
+          "area": "Other Western Africa",
+          "kind": "region",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 677,
+          "resistant": 104,
+          "labs": 45,
+          "pct": 15.36,
+          "low": 9.03,
+          "high": 24.91,
+          "method": "clustered",
+          "wilsonLow": 12.84,
+          "wilsonHigh": 18.27,
+          "nsPct": 26.14,
+          "nsLow": 15.44,
+          "nsHigh": 40.7
+        },
+        {
+          "area": "All other MAAP countries",
+          "kind": "region",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "tested": 1974,
+          "resistant": 373,
+          "labs": 98,
+          "pct": 18.9,
+          "low": 14.36,
+          "high": 24.46,
+          "method": "clustered",
+          "wilsonLow": 17.23,
+          "wilsonHigh": 20.68,
+          "nsPct": 24.62,
+          "nsLow": 18.83,
+          "nsHigh": 31.5
+        }
+      ],
+      "europe": [
+        {
+          "period": "2016",
+          "nigeria": {
+            "tested": 10,
+            "resistant": 2,
+            "labs": 4,
+            "pct": null,
+            "low": null,
+            "high": null,
+            "method": null,
+            "wilsonLow": null,
+            "wilsonHigh": null,
+            "nsPct": null,
+            "nsLow": null,
+            "nsHigh": null
+          },
+          "eu": {
+            "tested": 15573,
+            "resistant": 2600,
+            "pct": 16.7,
+            "countries": 28,
+            "min": 2.4,
+            "minCountry": "Denmark",
+            "median": 15.91,
+            "max": 51.61,
+            "maxCountry": "Romania"
+          }
+        },
+        {
+          "period": "2017",
+          "nigeria": {
+            "tested": 57,
+            "resistant": 23,
+            "labs": 5,
+            "pct": 40.35,
+            "low": 21.91,
+            "high": 62.0,
+            "method": "clustered",
+            "wilsonLow": 28.62,
+            "wilsonHigh": 53.3,
+            "nsPct": 43.86,
+            "nsLow": 25.88,
+            "nsHigh": 63.61
+          },
+          "eu": {
+            "tested": 17110,
+            "resistant": 2676,
+            "pct": 15.64,
+            "countries": 28,
+            "min": 2.48,
+            "minCountry": "Denmark",
+            "median": 14.39,
+            "max": 63.36,
+            "maxCountry": "Romania"
+          }
+        },
+        {
+          "period": "2018",
+          "nigeria": {
+            "tested": 17,
+            "resistant": 8,
+            "labs": 6,
+            "pct": null,
+            "low": null,
+            "high": null,
+            "method": null,
+            "wilsonLow": null,
+            "wilsonHigh": null,
+            "nsPct": null,
+            "nsLow": null,
+            "nsHigh": null
+          },
+          "eu": {
+            "tested": 19233,
+            "resistant": 2998,
+            "pct": 15.59,
+            "countries": 28,
+            "min": 4.37,
+            "minCountry": "Sweden",
+            "median": 15.75,
+            "max": 55.13,
+            "maxCountry": "Romania"
+          }
+        },
+        {
+          "period": "2016-2018",
+          "nigeria": {
+            "tested": 84,
+            "resistant": 33,
+            "labs": 9,
+            "pct": 39.29,
+            "low": 22.42,
+            "high": 59.16,
+            "method": "clustered",
+            "wilsonLow": 29.53,
+            "wilsonHigh": 49.98,
+            "nsPct": 44.05,
+            "nsLow": 27.41,
+            "nsHigh": 62.13
+          },
+          "eu": {
+            "tested": 51916,
+            "resistant": 8274,
+            "pct": 15.94,
+            "countries": 30,
+            "min": 2.17,
+            "minCountry": "Iceland",
+            "median": 15.25,
+            "max": 57.11,
+            "maxCountry": "Romania"
+          }
+        }
+      ],
+      "euCountries": [
+        {
+          "country": "Austria",
+          "tested": 2157,
+          "resistant": 285,
+          "pct": 13.21
+        },
+        {
+          "country": "Belgium",
+          "tested": 1326,
+          "resistant": 110,
+          "pct": 8.3
+        },
+        {
+          "country": "Bulgaria",
+          "tested": 217,
+          "resistant": 58,
+          "pct": 26.73
+        },
+        {
+          "country": "Croatia",
+          "tested": 697,
+          "resistant": 238,
+          "pct": 34.15
+        },
+        {
+          "country": "Cyprus",
+          "tested": 172,
+          "resistant": 28,
+          "pct": 16.28
+        },
+        {
+          "country": "Czechia",
+          "tested": 1414,
+          "resistant": 199,
+          "pct": 14.07
+        },
+        {
+          "country": "Denmark",
+          "tested": 1364,
+          "resistant": 45,
+          "pct": 3.3
+        },
+        {
+          "country": "Estonia",
+          "tested": 157,
+          "resistant": 24,
+          "pct": 15.29
+        },
+        {
+          "country": "Finland",
+          "tested": 1120,
+          "resistant": 63,
+          "pct": 5.62
+        },
+        {
+          "country": "France",
+          "tested": 5574,
+          "resistant": 848,
+          "pct": 15.21
+        },
+        {
+          "country": "Germany",
+          "tested": 5104,
+          "resistant": 660,
+          "pct": 12.93
+        },
+        {
+          "country": "Greece",
+          "tested": 2376,
+          "resistant": 938,
+          "pct": 39.48
+        },
+        {
+          "country": "Hungary",
+          "tested": 2279,
+          "resistant": 815,
+          "pct": 35.76
+        },
+        {
+          "country": "Iceland",
+          "tested": 46,
+          "resistant": 1,
+          "pct": 2.17
+        },
+        {
+          "country": "Ireland",
+          "tested": 804,
+          "resistant": 59,
+          "pct": 7.34
+        },
+        {
+          "country": "Italy",
+          "tested": 5654,
+          "resistant": 1044,
+          "pct": 18.46
+        },
+        {
+          "country": "Latvia",
+          "tested": 69,
+          "resistant": 24,
+          "pct": 34.78
+        },
+        {
+          "country": "Lithuania",
+          "tested": 264,
+          "resistant": 56,
+          "pct": 21.21
+        },
+        {
+          "country": "Luxembourg",
+          "tested": 141,
+          "resistant": 14,
+          "pct": 9.93
+        },
+        {
+          "country": "Malta",
+          "tested": 106,
+          "resistant": 10,
+          "pct": 9.43
+        },
+        {
+          "country": "Netherlands",
+          "tested": 2201,
+          "resistant": 103,
+          "pct": 4.68
+        },
+        {
+          "country": "Norway",
+          "tested": 680,
+          "resistant": 34,
+          "pct": 5.0
+        },
+        {
+          "country": "Poland",
+          "tested": 1164,
+          "resistant": 323,
+          "pct": 27.75
+        },
+        {
+          "country": "Portugal",
+          "tested": 3550,
+          "resistant": 631,
+          "pct": 17.77
+        },
+        {
+          "country": "Romania",
+          "tested": 380,
+          "resistant": 217,
+          "pct": 57.11
+        },
+        {
+          "country": "Slovakia",
+          "tested": 632,
+          "resistant": 281,
+          "pct": 44.46
+        },
+        {
+          "country": "Slovenia",
+          "tested": 455,
+          "resistant": 78,
+          "pct": 17.14
+        },
+        {
+          "country": "Spain",
+          "tested": 2823,
+          "resistant": 546,
+          "pct": 19.34
+        },
+        {
+          "country": "Sweden",
+          "tested": 1330,
+          "resistant": 110,
+          "pct": 8.27
+        },
+        {
+          "country": "United Kingdom",
+          "tested": 7660,
+          "resistant": 432,
+          "pct": 5.64
+        }
+      ]
+    }
+  ]
+}

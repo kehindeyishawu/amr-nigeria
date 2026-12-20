@@ -1,0 +1,119 @@
+{
+  "years": [
+    2016,
+    2017,
+    2018
+  ],
+  "pooledPeriod": "2016-2018",
+  "minIsolates": 30,
+  "pairs": [
+    {
+      "id": "ecoli-3gc",
+      "organism": "Escherichia coli",
+      "shortOrganism": "E. coli",
+      "group": "3rd-generation cephalosporins",
+      "agents": [
+        "Cefotaxime",
+        "Ceftriaxone",
+        "Ceftazidime"
+      ]
+    },
+    {
+      "id": "ecoli-carb",
+      "organism": "Escherichia coli",
+      "shortOrganism": "E. coli",
+      "group": "Carbapenems",
+      "agents": [
+        "Imipenem",
+        "Meropenem"
+      ]
+    },
+    {
+      "id": "ecoli-fq",
+      "organism": "Escherichia coli",
+      "shortOrganism": "E. coli",
+      "group": "Fluoroquinolones",
+      "agents": [
+        "Ciprofloxacin",
+        "Levofloxacin",
+        "Ofloxacin"
+      ]
+    },
+    {
+      "id": "kpneu-3gc",
+      "organism": "Klebsiella pneumoniae",
+      "shortOrganism": "K. pneumoniae",
+      "group": "3rd-generation cephalosporins",
+      "agents": [
+        "Cefotaxime",
+        "Ceftriaxone",
+        "Ceftazidime"
+      ]
+    },
+    {
+      "id": "kpneu-carb",
+      "organism": "Klebsiella pneumoniae",
+      "shortOrganism": "K. pneumoniae",
+      "group": "Carbapenems",
+      "agents": [
+        "Imipenem",
+        "Meropenem"
+      ]
+    },
+    {
+      "id": "kpneu-fq",
+      "organism": "Klebsiella pneumoniae",
+      "shortOrganism": "K. pneumoniae",
+      "group": "Fluoroquinolones",
+      "agents": [
+        "Ciprofloxacin",
+        "Levofloxacin",
+        "Ofloxacin"
+      ]
+    },
+    {
+      "id": "saureus-mrsa",
+      "organism": "Staphylococcus aureus",
+      "shortOrganism": "S. aureus",
+      "group": "Methicillin (MRSA)",
+      "agents": [
+        "Oxacillin",
+        "Cefoxitin"
+      ]
+    },
+    {
+      "id": "paeru-carb",
+      "organism": "Pseudomonas aeruginosa",
+      "shortOrganism": "P. aeruginosa",
+      "group": "Carbapenems",
+      "agents": [
+        "Imipenem",
+        "Meropenem"
+      ]
+    }
+  ],
+  "mrsaBroadAgents": [
+    "Oxacillin",
+    "Cefoxitin",
+    "Cloxacillin",
+    "Flucloxacillin",
+    "Dicloxacillin",
+    "Methicillin"
+  ],
+  "maap": {
+    "doi": "10.5281/zenodo.15256005",
+    "paperDoi": "10.1371/journal.pmed.1004638",
+    "licence": "CC BY 4.0",
+    "testResults": 60928,
+    "cultures": 17196,
+    "labs": 25,
+    "countries": 14
+  },
+  "ecdc": {
+    "source": "ECDC Surveillance Atlas, Antimicrobial resistance (EARS-Net)",
+    "url": "https://atlas.ecdc.europa.eu/public/index.aspx",
+    "credit": "Data provided by ECDC based on data reported by EU/EEA Member States.",
+    "retrieved": "2026-12-20"
+  },
+  "generated": "2026-12-20"
+}

@@ -1,0 +1,385 @@
+{
+  "minIsolates": 30,
+  "pairs": [
+    {
+      "pathogen": "Acinetobacter baumannii",
+      "antibiotic": "Carbapenems",
+      "years": [
+        {
+          "year": 2016,
+          "tested": 6,
+          "belowMinimum": true
+        },
+        {
+          "year": 2017,
+          "tested": 19,
+          "belowMinimum": true
+        },
+        {
+          "year": 2018,
+          "tested": 24,
+          "belowMinimum": true
+        }
+      ],
+      "yearsBelow": 3
+    },
+    {
+      "pathogen": "Campylobacter species",
+      "antibiotic": "Fluoroquinolones",
+      "years": [
+        {
+          "year": 2016,
+          "tested": 0,
+          "belowMinimum": true
+        },
+        {
+          "year": 2017,
+          "tested": 0,
+          "belowMinimum": true
+        },
+        {
+          "year": 2018,
+          "tested": 0,
+          "belowMinimum": true
+        }
+      ],
+      "yearsBelow": 3
+    },
+    {
+      "pathogen": "Enterobacterales",
+      "antibiotic": "Carbapenems",
+      "years": [
+        {
+          "year": 2016,
+          "tested": 458,
+          "belowMinimum": false
+        },
+        {
+          "year": 2017,
+          "tested": 1342,
+          "belowMinimum": false
+        },
+        {
+          "year": 2018,
+          "tested": 927,
+          "belowMinimum": false
+        }
+      ],
+      "yearsBelow": 0
+    },
+    {
+      "pathogen": "Enterobacterales",
+      "antibiotic": "Cephalosporins (3rd generation)",
+      "years": [
+        {
+          "year": 2016,
+          "tested": 2341,
+          "belowMinimum": false
+        },
+        {
+          "year": 2017,
+          "tested": 3028,
+          "belowMinimum": false
+        },
+        {
+          "year": 2018,
+          "tested": 2528,
+          "belowMinimum": false
+        }
+      ],
+      "yearsBelow": 0
+    },
+    {
+      "pathogen": "Enterococcus faecium",
+      "antibiotic": "Vancomycin",
+      "years": [
+        {
+          "year": 2016,
+          "tested": 0,
+          "belowMinimum": true
+        },
+        {
+          "year": 2017,
+          "tested": 0,
+          "belowMinimum": true
+        },
+        {
+          "year": 2018,
+          "tested": 0,
+          "belowMinimum": true
+        }
+      ],
+      "yearsBelow": 3
+    },
+    {
+      "pathogen": "Haemophilus influenzae",
+      "antibiotic": "Ampicillin",
+      "years": [
+        {
+          "year": 2016,
+          "tested": 0,
+          "belowMinimum": true
+        },
+        {
+          "year": 2017,
+          "tested": 0,
+          "belowMinimum": true
+        },
+        {
+          "year": 2018,
+          "tested": 1,
+          "belowMinimum": true
+        }
+      ],
+      "yearsBelow": 3
+    },
+    {
+      "pathogen": "Helicobacter pylori",
+      "antibiotic": "Clarithromycin",
+      "years": [
+        {
+          "year": 2016,
+          "tested": 0,
+          "belowMinimum": true
+        },
+        {
+          "year": 2017,
+          "tested": 0,
+          "belowMinimum": true
+        },
+        {
+          "year": 2018,
+          "tested": 0,
+          "belowMinimum": true
+        }
+      ],
+      "yearsBelow": 3
+    },
+    {
+      "pathogen": "Neisseria gonorrhoeae",
+      "antibiotic": "Cephalosporins (3rd generation)",
+      "years": [
+        {
+          "year": 2016,
+          "tested": 3,
+          "belowMinimum": true
+        },
+        {
+          "year": 2017,
+          "tested": 2,
+          "belowMinimum": true
+        },
+        {
+          "year": 2018,
+          "tested": 1,
+          "belowMinimum": true
+        }
+      ],
+      "yearsBelow": 3
+    },
+    {
+      "pathogen": "Neisseria gonorrhoeae",
+      "antibiotic": "Fluoroquinolones",
+      "years": [
+        {
+          "year": 2016,
+          "tested": 3,
+          "belowMinimum": true
+        },
+        {
+          "year": 2017,
+          "tested": 2,
+          "belowMinimum": true
+        },
+        {
+          "year": 2018,
+          "tested": 1,
+          "belowMinimum": true
+        }
+      ],
+      "yearsBelow": 3
+    },
+    {
+      "pathogen": "Pseudomonas aeruginosa",
+      "antibiotic": "Carbapenems",
+      "years": [
+        {
+          "year": 2016,
+          "tested": 55,
+          "belowMinimum": false
+        },
+        {
+          "year": 2017,
+          "tested": 361,
+          "belowMinimum": false
+        },
+        {
+          "year": 2018,
+          "tested": 129,
+          "belowMinimum": false
+        }
+      ],
+      "yearsBelow": 0
+    },
+    {
+      "pathogen": "Salmonella species",
+      "antibiotic": "Fluoroquinolones",
+      "years": [
+        {
+          "year": 2016,
+          "tested": 100,
+          "belowMinimum": false
+        },
+        {
+          "year": 2017,
+          "tested": 130,
+          "belowMinimum": false
+        },
+        {
+          "year": 2018,
+          "tested": 100,
+          "belowMinimum": false
+        }
+      ],
+      "yearsBelow": 0
+    },
+    {
+      "pathogen": "Shigella species",
+      "antibiotic": "Fluoroquinolones",
+      "years": [
+        {
+          "year": 2016,
+          "tested": 14,
+          "belowMinimum": true
+        },
+        {
+          "year": 2017,
+          "tested": 5,
+          "belowMinimum": true
+        },
+        {
+          "year": 2018,
+          "tested": 5,
+          "belowMinimum": true
+        }
+      ],
+      "yearsBelow": 3
+    },
+    {
+      "pathogen": "Staphylococcus aureus",
+      "antibiotic": "Methicillin",
+      "years": [
+        {
+          "year": 2016,
+          "tested": 458,
+          "belowMinimum": false
+        },
+        {
+          "year": 2017,
+          "tested": 1152,
+          "belowMinimum": false
+        },
+        {
+          "year": 2018,
+          "tested": 646,
+          "belowMinimum": false
+        }
+      ],
+      "yearsBelow": 0
+    },
+    {
+      "pathogen": "Streptococcus pneumoniae",
+      "antibiotic": "Beta-lactam combinations",
+      "years": [
+        {
+          "year": 2016,
+          "tested": 18,
+          "belowMinimum": true
+        },
+        {
+          "year": 2017,
+          "tested": 59,
+          "belowMinimum": false
+        },
+        {
+          "year": 2018,
+          "tested": 7,
+          "belowMinimum": true
+        }
+      ],
+      "yearsBelow": 2
+    },
+    {
+      "pathogen": "Streptococcus pneumoniae",
+      "antibiotic": "Penicillins",
+      "years": [
+        {
+          "year": 2016,
+          "tested": 3,
+          "belowMinimum": true
+        },
+        {
+          "year": 2017,
+          "tested": 12,
+          "belowMinimum": true
+        },
+        {
+          "year": 2018,
+          "tested": 1,
+          "belowMinimum": true
+        }
+      ],
+      "yearsBelow": 3
+    }
+  ],
+  "testShare": [
+    {
+      "pairId": "ecoli-3gc",
+      "isolates": 5075,
+      "tested": 3561,
+      "share": 70.17
+    },
+    {
+      "pairId": "ecoli-carb",
+      "isolates": 5075,
+      "tested": 944,
+      "share": 18.6
+    },
+    {
+      "pairId": "ecoli-fq",
+      "isolates": 5075,
+      "tested": 4101,
+      "share": 80.81
+    },
+    {
+      "pairId": "kpneu-3gc",
+      "isolates": 1432,
+      "tested": 1235,
+      "share": 86.24
+    },
+    {
+      "pairId": "kpneu-carb",
+      "isolates": 1432,
+      "tested": 833,
+      "share": 58.17
+    },
+    {
+      "pairId": "kpneu-fq",
+      "isolates": 1432,
+      "tested": 1123,
+      "share": 78.42
+    },
+    {
+      "pairId": "saureus-mrsa",
+      "isolates": 5486,
+      "tested": 1086,
+      "share": 19.8
+    },
+    {
+      "pairId": "paeru-carb",
+      "isolates": 909,
+      "tested": 545,
+      "share": 59.96
+    }
+  ]
+}

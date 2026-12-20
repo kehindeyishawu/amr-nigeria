@@ -1,0 +1,605 @@
+{
+  "baseline": 2016,
+  "pairs": [
+    {
+      "pairId": "ecoli-3gc",
+      "unadjusted": [
+        {
+          "year": 2017,
+          "oddsRatio": 0.81,
+          "low": 0.49,
+          "high": 1.34,
+          "isolates": 3561,
+          "labs": 24,
+          "labsBothYears": 21,
+          "fewLabs": false,
+          "excludesOne": false
+        },
+        {
+          "year": 2018,
+          "oddsRatio": 0.78,
+          "low": 0.48,
+          "high": 1.26,
+          "isolates": 3561,
+          "labs": 24,
+          "labsBothYears": 20,
+          "fewLabs": false,
+          "excludesOne": false
+        }
+      ],
+      "adjusted": [
+        {
+          "year": 2017,
+          "oddsRatio": 0.81,
+          "low": 0.56,
+          "high": 1.17,
+          "isolates": 3559,
+          "labs": 23,
+          "labsBothYears": 21,
+          "fewLabs": false,
+          "excludesOne": false
+        },
+        {
+          "year": 2018,
+          "oddsRatio": 0.97,
+          "low": 0.63,
+          "high": 1.48,
+          "isolates": 3559,
+          "labs": 23,
+          "labsBothYears": 20,
+          "fewLabs": false,
+          "excludesOne": false
+        }
+      ],
+      "adjustedNonsusceptible": [
+        {
+          "year": 2017,
+          "oddsRatio": 0.88,
+          "low": 0.55,
+          "high": 1.41,
+          "isolates": 3559,
+          "labs": 23,
+          "labsBothYears": 21,
+          "fewLabs": false,
+          "excludesOne": false
+        },
+        {
+          "year": 2018,
+          "oddsRatio": 0.92,
+          "low": 0.6,
+          "high": 1.4,
+          "isolates": 3559,
+          "labs": 23,
+          "labsBothYears": 20,
+          "fewLabs": false,
+          "excludesOne": false
+        }
+      ]
+    },
+    {
+      "pairId": "ecoli-carb",
+      "unadjusted": [
+        {
+          "year": 2017,
+          "oddsRatio": 1.13,
+          "low": 0.32,
+          "high": 4.02,
+          "isolates": 944,
+          "labs": 17,
+          "labsBothYears": 11,
+          "fewLabs": false,
+          "excludesOne": false
+        },
+        {
+          "year": 2018,
+          "oddsRatio": 0.64,
+          "low": 0.18,
+          "high": 2.27,
+          "isolates": 944,
+          "labs": 17,
+          "labsBothYears": 10,
+          "fewLabs": false,
+          "excludesOne": false
+        }
+      ],
+      "adjusted": [
+        {
+          "year": 2017,
+          "oddsRatio": 1.83,
+          "low": 0.41,
+          "high": 8.19,
+          "isolates": 940,
+          "labs": 14,
+          "labsBothYears": 11,
+          "fewLabs": false,
+          "excludesOne": false
+        },
+        {
+          "year": 2018,
+          "oddsRatio": 0.98,
+          "low": 0.23,
+          "high": 4.17,
+          "isolates": 940,
+          "labs": 14,
+          "labsBothYears": 10,
+          "fewLabs": false,
+          "excludesOne": false
+        }
+      ],
+      "adjustedNonsusceptible": [
+        {
+          "year": 2017,
+          "oddsRatio": 1.54,
+          "low": 0.35,
+          "high": 6.85,
+          "isolates": 942,
+          "labs": 15,
+          "labsBothYears": 11,
+          "fewLabs": false,
+          "excludesOne": false
+        },
+        {
+          "year": 2018,
+          "oddsRatio": 1.03,
+          "low": 0.29,
+          "high": 3.65,
+          "isolates": 942,
+          "labs": 15,
+          "labsBothYears": 10,
+          "fewLabs": false,
+          "excludesOne": false
+        }
+      ]
+    },
+    {
+      "pairId": "ecoli-fq",
+      "unadjusted": [
+        {
+          "year": 2017,
+          "oddsRatio": 1.05,
+          "low": 0.73,
+          "high": 1.52,
+          "isolates": 4101,
+          "labs": 25,
+          "labsBothYears": 22,
+          "fewLabs": false,
+          "excludesOne": false
+        },
+        {
+          "year": 2018,
+          "oddsRatio": 0.84,
+          "low": 0.57,
+          "high": 1.22,
+          "isolates": 4101,
+          "labs": 25,
+          "labsBothYears": 21,
+          "fewLabs": false,
+          "excludesOne": false
+        }
+      ],
+      "adjusted": [
+        {
+          "year": 2017,
+          "oddsRatio": 0.97,
+          "low": 0.76,
+          "high": 1.23,
+          "isolates": 4097,
+          "labs": 24,
+          "labsBothYears": 22,
+          "fewLabs": false,
+          "excludesOne": false
+        },
+        {
+          "year": 2018,
+          "oddsRatio": 0.95,
+          "low": 0.75,
+          "high": 1.2,
+          "isolates": 4097,
+          "labs": 24,
+          "labsBothYears": 21,
+          "fewLabs": false,
+          "excludesOne": false
+        }
+      ],
+      "adjustedNonsusceptible": [
+        {
+          "year": 2017,
+          "oddsRatio": 0.89,
+          "low": 0.66,
+          "high": 1.2,
+          "isolates": 4101,
+          "labs": 25,
+          "labsBothYears": 22,
+          "fewLabs": false,
+          "excludesOne": false
+        },
+        {
+          "year": 2018,
+          "oddsRatio": 0.88,
+          "low": 0.67,
+          "high": 1.15,
+          "isolates": 4101,
+          "labs": 25,
+          "labsBothYears": 21,
+          "fewLabs": false,
+          "excludesOne": false
+        }
+      ]
+    },
+    {
+      "pairId": "kpneu-3gc",
+      "unadjusted": [
+        {
+          "year": 2017,
+          "oddsRatio": 1.06,
+          "low": 0.63,
+          "high": 1.76,
+          "isolates": 1235,
+          "labs": 16,
+          "labsBothYears": 10,
+          "fewLabs": false,
+          "excludesOne": false
+        },
+        {
+          "year": 2018,
+          "oddsRatio": 0.63,
+          "low": 0.3,
+          "high": 1.33,
+          "isolates": 1235,
+          "labs": 16,
+          "labsBothYears": 9,
+          "fewLabs": false,
+          "excludesOne": false
+        }
+      ],
+      "adjusted": [
+        {
+          "year": 2017,
+          "oddsRatio": 1.68,
+          "low": 1.03,
+          "high": 2.73,
+          "isolates": 1229,
+          "labs": 12,
+          "labsBothYears": 10,
+          "fewLabs": false,
+          "excludesOne": true
+        },
+        {
+          "year": 2018,
+          "oddsRatio": 0.99,
+          "low": 0.47,
+          "high": 2.08,
+          "isolates": 1229,
+          "labs": 12,
+          "labsBothYears": 9,
+          "fewLabs": false,
+          "excludesOne": false
+        }
+      ],
+      "adjustedNonsusceptible": [
+        {
+          "year": 2017,
+          "oddsRatio": 1.71,
+          "low": 1.06,
+          "high": 2.77,
+          "isolates": 1233,
+          "labs": 14,
+          "labsBothYears": 10,
+          "fewLabs": false,
+          "excludesOne": true
+        },
+        {
+          "year": 2018,
+          "oddsRatio": 1.1,
+          "low": 0.51,
+          "high": 2.36,
+          "isolates": 1233,
+          "labs": 14,
+          "labsBothYears": 9,
+          "fewLabs": false,
+          "excludesOne": false
+        }
+      ]
+    },
+    {
+      "pairId": "kpneu-carb",
+      "unadjusted": [
+        {
+          "year": 2017,
+          "oddsRatio": 1.2,
+          "low": 0.41,
+          "high": 3.56,
+          "isolates": 833,
+          "labs": 11,
+          "labsBothYears": 6,
+          "fewLabs": false,
+          "excludesOne": false
+        },
+        {
+          "year": 2018,
+          "oddsRatio": 0.51,
+          "low": 0.13,
+          "high": 1.96,
+          "isolates": 833,
+          "labs": 11,
+          "labsBothYears": 4,
+          "fewLabs": false,
+          "excludesOne": false
+        }
+      ],
+      "adjusted": [
+        {
+          "year": 2017,
+          "oddsRatio": 1.99,
+          "low": 0.41,
+          "high": 9.58,
+          "isolates": 831,
+          "labs": 9,
+          "labsBothYears": 6,
+          "fewLabs": true,
+          "excludesOne": false
+        },
+        {
+          "year": 2018,
+          "oddsRatio": 1.5,
+          "low": 0.27,
+          "high": 8.39,
+          "isolates": 831,
+          "labs": 9,
+          "labsBothYears": 4,
+          "fewLabs": true,
+          "excludesOne": false
+        }
+      ],
+      "adjustedNonsusceptible": [
+        {
+          "year": 2017,
+          "oddsRatio": 1.64,
+          "low": 0.36,
+          "high": 7.37,
+          "isolates": 831,
+          "labs": 9,
+          "labsBothYears": 6,
+          "fewLabs": true,
+          "excludesOne": false
+        },
+        {
+          "year": 2018,
+          "oddsRatio": 1.52,
+          "low": 0.26,
+          "high": 8.74,
+          "isolates": 831,
+          "labs": 9,
+          "labsBothYears": 4,
+          "fewLabs": true,
+          "excludesOne": false
+        }
+      ]
+    },
+    {
+      "pairId": "kpneu-fq",
+      "unadjusted": [
+        {
+          "year": 2017,
+          "oddsRatio": 1.22,
+          "low": 0.81,
+          "high": 1.85,
+          "isolates": 1123,
+          "labs": 16,
+          "labsBothYears": 9,
+          "fewLabs": false,
+          "excludesOne": false
+        },
+        {
+          "year": 2018,
+          "oddsRatio": 0.85,
+          "low": 0.5,
+          "high": 1.45,
+          "isolates": 1123,
+          "labs": 16,
+          "labsBothYears": 8,
+          "fewLabs": false,
+          "excludesOne": false
+        }
+      ],
+      "adjusted": [
+        {
+          "year": 2017,
+          "oddsRatio": 1.18,
+          "low": 0.72,
+          "high": 1.92,
+          "isolates": 1114,
+          "labs": 12,
+          "labsBothYears": 8,
+          "fewLabs": false,
+          "excludesOne": false
+        },
+        {
+          "year": 2018,
+          "oddsRatio": 1.0,
+          "low": 0.57,
+          "high": 1.75,
+          "isolates": 1114,
+          "labs": 12,
+          "labsBothYears": 7,
+          "fewLabs": false,
+          "excludesOne": false
+        }
+      ],
+      "adjustedNonsusceptible": [
+        {
+          "year": 2017,
+          "oddsRatio": 1.13,
+          "low": 0.7,
+          "high": 1.82,
+          "isolates": 1114,
+          "labs": 12,
+          "labsBothYears": 8,
+          "fewLabs": false,
+          "excludesOne": false
+        },
+        {
+          "year": 2018,
+          "oddsRatio": 1.15,
+          "low": 0.68,
+          "high": 1.95,
+          "isolates": 1114,
+          "labs": 12,
+          "labsBothYears": 7,
+          "fewLabs": false,
+          "excludesOne": false
+        }
+      ]
+    },
+    {
+      "pairId": "saureus-mrsa",
+      "unadjusted": [
+        {
+          "year": 2017,
+          "oddsRatio": 0.62,
+          "low": 0.15,
+          "high": 2.53,
+          "isolates": 1086,
+          "labs": 12,
+          "labsBothYears": 6,
+          "fewLabs": false,
+          "excludesOne": false
+        },
+        {
+          "year": 2018,
+          "oddsRatio": 0.76,
+          "low": 0.17,
+          "high": 3.36,
+          "isolates": 1086,
+          "labs": 12,
+          "labsBothYears": 4,
+          "fewLabs": false,
+          "excludesOne": false
+        }
+      ],
+      "adjusted": [
+        {
+          "year": 2017,
+          "oddsRatio": 0.77,
+          "low": 0.36,
+          "high": 1.67,
+          "isolates": 1078,
+          "labs": 9,
+          "labsBothYears": 6,
+          "fewLabs": true,
+          "excludesOne": false
+        },
+        {
+          "year": 2018,
+          "oddsRatio": 0.51,
+          "low": 0.17,
+          "high": 1.5,
+          "isolates": 1078,
+          "labs": 9,
+          "labsBothYears": 4,
+          "fewLabs": true,
+          "excludesOne": false
+        }
+      ],
+      "adjustedNonsusceptible": [
+        {
+          "year": 2017,
+          "oddsRatio": 0.76,
+          "low": 0.36,
+          "high": 1.62,
+          "isolates": 1084,
+          "labs": 10,
+          "labsBothYears": 6,
+          "fewLabs": false,
+          "excludesOne": false
+        },
+        {
+          "year": 2018,
+          "oddsRatio": 0.49,
+          "low": 0.17,
+          "high": 1.39,
+          "isolates": 1084,
+          "labs": 10,
+          "labsBothYears": 4,
+          "fewLabs": false,
+          "excludesOne": false
+        }
+      ]
+    },
+    {
+      "pairId": "paeru-carb",
+      "unadjusted": [
+        {
+          "year": 2017,
+          "oddsRatio": 0.39,
+          "low": 0.16,
+          "high": 0.95,
+          "isolates": 545,
+          "labs": 13,
+          "labsBothYears": 7,
+          "fewLabs": false,
+          "excludesOne": true
+        },
+        {
+          "year": 2018,
+          "oddsRatio": 0.47,
+          "low": 0.22,
+          "high": 1.0,
+          "isolates": 545,
+          "labs": 13,
+          "labsBothYears": 6,
+          "fewLabs": false,
+          "excludesOne": true
+        }
+      ],
+      "adjusted": [
+        {
+          "year": 2017,
+          "oddsRatio": 0.65,
+          "low": 0.26,
+          "high": 1.62,
+          "isolates": 531,
+          "labs": 9,
+          "labsBothYears": 6,
+          "fewLabs": true,
+          "excludesOne": false
+        },
+        {
+          "year": 2018,
+          "oddsRatio": 0.69,
+          "low": 0.28,
+          "high": 1.7,
+          "isolates": 531,
+          "labs": 9,
+          "labsBothYears": 5,
+          "fewLabs": true,
+          "excludesOne": false
+        }
+      ],
+      "adjustedNonsusceptible": [
+        {
+          "year": 2017,
+          "oddsRatio": 0.68,
+          "low": 0.29,
+          "high": 1.55,
+          "isolates": 540,
+          "labs": 10,
+          "labsBothYears": 7,
+          "fewLabs": false,
+          "excludesOne": false
+        },
+        {
+          "year": 2018,
+          "oddsRatio": 0.67,
+          "low": 0.28,
+          "high": 1.62,
+          "isolates": 540,
+          "labs": 10,
+          "labsBothYears": 6,
+          "fewLabs": false,
+          "excludesOne": false
+        }
+      ]
+    }
+  ]
+}

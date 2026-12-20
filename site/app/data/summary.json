@@ -1,0 +1,36 @@
+{
+  "countCheck": {
+    "cells": 481,
+    "exact": 468,
+    "nigeriaCells": 34,
+    "nigeriaExact": 34,
+    "largestDifference": 5
+  },
+  "trend": {
+    "comparisons": 16,
+    "excludingOne": 1
+  },
+  "europe": {
+    "pairs": 8,
+    "clearlyAbove": [
+      "ecoli-3gc",
+      "ecoli-carb",
+      "kpneu-3gc",
+      "kpneu-carb",
+      "kpneu-fq",
+      "saureus-mrsa",
+      "paeru-carb"
+    ],
+    "aboveEveryCountry": [
+      "ecoli-3gc",
+      "ecoli-carb",
+      "kpneu-3gc"
+    ]
+  },
+  "gaps": {
+    "pairs": 15,
+    "belowEveryYear": 9,
+    "neverTested": 3,
+    "enoughEveryYear": 5
+  }
+}
