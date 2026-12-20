@@ -32,6 +32,10 @@ export function SiteFooter() {
           <a className="link" href="https://github.com/kehindeyishawu/amr-nigeria">
             Code and data tables on GitHub
           </a>
+          .{" "}
+          <a className="link" href="https://kehinde.yishawu.workers.dev/projects/amr-nigeria">
+            How it was built
+          </a>
         </p>
       </div>
     </footer>
