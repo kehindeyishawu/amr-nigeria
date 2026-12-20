@@ -44,3 +44,43 @@ Decided to agree every milestone up front and then build start to finish (full p
 
 ### Repo reshaped
 - Python moved into `analysis/`; `site/` holds the website. Tests still pass after the move.
+
+## 2026-12-20: Building it (M1 to M9)
+
+### Counting: matching the published table
+- Tried six counting rules against table S8. One matched every Nigerian number: one row per patient, **laboratory**, species and year, resistant if **any** isolate that year was. Across all 14 countries, 468 of 481 cells match; the other 13 are off by at most 5 isolates and I didn't find the cause.
+- Two surprises. Patient codes repeat between laboratories, so without the laboratory in the key, strangers get merged. And the paper says "first isolate" but its numbers come from "any isolate resistant".
+- **Decision:** use the true first isolate, by collection date, as planned. The number tested is identical. Collection date was added to the loaded columns for this and is never reported.
+
+### Definitions checked against the EARS-Net protocol of 2018
+- **Ertapenem dropped** from the carbapenem group: the protocol lists only imipenem and meropenem. (Nigeria had 4 such results for *E. coli*.)
+- **MRSA kept as oxacillin or cefoxitin**, although the 2018 protocol and the paper also accept cloxacillin. The choice matters: cefoxitin tests gave 41% and cloxacillin tests 75%. The wider version (61%) is shown beside the main one.
+
+### Intervals
+- The clustered interval reproduces the paper's within 1.2 percentage points.
+- **Changed from the plan:** we show the wider of the clustered and Wilson intervals. With few laboratories the clustered one sometimes came out *narrower*, because they happened to agree. It also can't be computed for one laboratory, or at exactly 0%. The trend models follow the same rule for standard errors. Under it, the one unusual trend result went from 1.24–2.27 to 1.03–2.73.
+
+### What the sensitivity check caught
+- *E. coli* and fluoroquinolones: 35% resistant, or 60% counting "intermediate". Nigeria looks better than other African countries only under the first. Without the check this would have been written up as good news.
+
+### Smaller data problems
+- Age 101 appears 595 times in the Nigerian results. It looks like a code for "unknown", so ages above 100 are treated as missing.
+- One result held the number 18 instead of S, I or R. Dropped.
+- ECDC's service has a setting named "end time, exclusive" that actually includes the end year. The download now checks which years it received.
+- ECDC assigns new ids when it republishes, so measures are looked up by name.
+
+### Website
+- **Charts stretch without measuring the screen.** Each row is its own small SVG with positions in percent, and labels are ordinary HTML. They work in the pre-rendered page, before any JavaScript.
+- **"Show as table" is a `<details>` element,** so it works without JavaScript too.
+- **The bacterium buttons lagged.** Changing `?pair=` made the router fetch the page's data again. The data never changes, so `shouldRevalidate` now returns false, and the choice is also kept in local state.
+- **Browser tests found** two regions with the same name, skipped heading levels, and sideways scrolling on a 320px phone. The last came from hidden screen-reader text escaping a scrolling box; making the box `position: relative` fixed it.
+- The first notebook draft drew one dot per laboratory. Even unnamed, that breaks the "never report by laboratory" rule, so it became a one-line summary of the spread.
+- Lighthouse on the local build: 100 for accessibility, best practices and SEO on all six pages; performance 93 to 100.
+
+### Problems and fixes
+- **A failed write emptied a good file.** Writing the Parquet file to a folder shared between host and container failed once, after the old file had been cleared. It is now written to a temporary folder and moved into place only when complete.
+- **Local preview showed 404 everywhere** after a rebuild, because the server lost track of the replaced folder. Restarting it fixes that.
+
+### What I'd do differently
+- Check the sources' protocols before fixing definitions in the plan. Two of them had to be revisited once the 2018 protocol was read.
+- Decide the "narrower than Wilson" rule at the start. It came from noticing odd results, which is a weaker position than having set it in advance.

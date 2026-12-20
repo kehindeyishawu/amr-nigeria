@@ -36,7 +36,7 @@ Chosen because they are WHO priorities, are EARS-Net indicators (so Europe has t
 
 | Bacterium | Antibiotic group (agents counted) |
 |---|---|
-| *Escherichia coli* | 3rd-generation cephalosporins (cefotaxime, ceftriaxone, ceftazidime); carbapenems (imipenem, meropenem, ertapenem); fluoroquinolones (ciprofloxacin, levofloxacin, ofloxacin) |
+| *Escherichia coli* | 3rd-generation cephalosporins (cefotaxime, ceftriaxone, ceftazidime); carbapenems (imipenem, meropenem; ertapenem dropped, not in EARS-Net's 2018 group); fluoroquinolones (ciprofloxacin, levofloxacin, ofloxacin) |
 | *Klebsiella pneumoniae* | same three groups as *E. coli* |
 | *Staphylococcus aureus* | methicillin (MRSA: oxacillin or cefoxitin) |
 | *Pseudomonas aeruginosa* | carbapenems (imipenem, meropenem) |
@@ -68,6 +68,7 @@ Follow the paper's definitions so results are comparable with it, and say where 
 - **Confidence intervals:**
   - Main: **cluster-robust** 95% intervals, clustered by laboratory, as the paper does (results from one lab resemble each other, so treating them as independent makes intervals too narrow).
   - Also compute the simple **Wilson** interval and show both on the methods page, to explain why clustering widens them.
+  - **Shown to readers:** the wider of the two (decided during the build, see the journal). Same rule for the trend models' standard errors.
   - Check our Nigeria estimates against the paper's S8 intervals; small differences are fine if explained.
 - **Trend (Question 2):** per focus pair, logistic regression of resistant (yes/no) on year (as categories 2016/2017/2018), age group (<5, 5–17, 18–64, 65+, missing), sex, specimen type (blood/CSF, urine, other), with laboratory fixed effects and lab-clustered standard errors. Report odds ratios with 95% intervals, translated into plain words ("about 1.3 times the odds"). Also report the unadjusted change, to show what adjustment does. Labs that contributed only one year cannot inform a within-lab trend; say so.
 - **Comparison (Question 3):**
@@ -164,6 +165,8 @@ One plain-language note per concept, each ending with "How this project uses it"
 - **M8. CI, repo and deploy:** workflow; create the public `kehindeyishawu/amr-nigeria` repo with `gh repo create` (GitHub access works from the sandbox; approved in advance) after checking that no data files or secrets are staged, then push; Cloudflare Workers Builds; verify the live site.
 - **M9. Docs and handover:** README (what, screenshot, how to run, folder map, architecture diagram, debugging), concept notes, journal; a plain-language walkthrough of every result for the owner.
 - **M10. Portfolio entry:** case study and card in `portfolio/` (on its `redesign` branch, following `portfolio/docs/case-study-conventions.md`), status "Finished"; place it **second in the project list, straight after the accessibility-audit project** (cloud first, data second); add "React Router" to the stack badges; then merge `redesign` into `main` and push to put it live (approved in advance for this entry, overriding the portfolio's usual review-first rule); verify the live pages, and tell the owner the case study is ready to read.
+
+**Build status (2026-12-20):** M1 to M7 and M9 are done. Changes from the plan are in `docs/journal.md`.
 
 ## Working rules for this project
 

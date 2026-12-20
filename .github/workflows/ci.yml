@@ -1,0 +1,108 @@
+# Continuous integration: checks every change on a fresh GitHub machine.
+#
+# Two jobs run side by side:
+#   analysis   Python: lint, formatting, tests (on small made-up data)
+#   site       website: types, unit tests, build, then browser tests with
+#              accessibility checks on the built pages
+#
+# The full analysis is NOT run here: it needs a 118 MB download. Its results are
+# committed, and a test checks that the website's JSON matches them.
+#
+# Publishing is separate: Cloudflare watches the repository and deploys main.
+
+name: CI
+
+on:
+  # Every pull request...
+  pull_request:
+  # ...every push to main...
+  push:
+    branches: [main]
+  # ...and a "Run workflow" button in the Actions tab.
+  workflow_dispatch:
+
+# A newer commit on the same branch cancels the run in progress.
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+# Least privilege: the jobs only need to read the code.
+permissions:
+  contents: read
+
+jobs:
+  analysis:
+    name: Analysis (Python)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: analysis # every `run` below starts in this folder
+    steps:
+      - name: Check out the code
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          # The oldest version pyproject.toml promises to support.
+          python-version: "3.12"
+
+      - name: Install uv
+        run: pip install uv
+
+      - name: Install dependencies
+        # --locked: fail if uv.lock doesn't match pyproject.toml, so CI tests
+        # exactly the versions that were used for the results.
+        run: uv sync --locked
+
+      - name: Lint
+        run: uv run ruff check .
+
+      - name: Check formatting
+        run: uv run ruff format --check .
+
+      - name: Tests
+        run: uv run pytest
+
+  site:
+    name: Site (build, types, accessibility)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: site
+    steps:
+      - name: Check out the code
+        uses: actions/checkout@v7
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          # Keep downloaded packages between runs, as long as the lockfile is unchanged.
+          cache: npm
+          cache-dependency-path: site/package-lock.json
+
+      - name: Install dependencies
+        # `ci` installs exactly what the lockfile says, unlike `install`.
+        run: npm ci
+
+      - name: Check types
+        # Also proves that the JSON from Python still has the agreed shape.
+        run: npm run typecheck
+
+      - name: Unit tests
+        run: npm test
+
+      - name: Build
+        run: npm run build
+
+      - name: Install a browser
+        # --only-shell: the small headless Chromium; --with-deps: its system libraries.
+        run: npx playwright install --with-deps --only-shell chromium
+
+      - name: Browser and accessibility tests
+        run: npm run test:e2e
+        env:
+          WRANGLER_SEND_METRICS: "false" # no usage statistics from CI
