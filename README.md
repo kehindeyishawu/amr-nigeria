@@ -26,6 +26,7 @@ Raw data is **not** stored in this repository. The download script fetches it an
 Needs [uv](https://docs.astral.sh/uv/) (it installs the right Python packages automatically).
 
 ```bash
+cd analysis
 uv sync                                # install dependencies into .venv
 uv run python scripts/01_get_data.py   # download (118 MB), verify, build data/processed/maap_amr.parquet
 uv run pytest                          # tests
@@ -35,14 +36,16 @@ uv run ruff check .                    # lint
 ## Folder map
 
 ```
-scripts/            numbered steps, run in order (01_get_data.py, ...)
-src/amr_nigeria/    shared code: data.py (download, checksum, Excel -> Parquet)
-tests/              pytest tests for the shared code
-notebooks/          the analysis narrative (imports from src/)
-results/            small aggregate tables and figures used in the report
-data/               downloaded and processed data (git-ignored)
-docs/journal.md     dated decisions, problems and fixes
-docs/concepts/      plain-language notes on the methods used
+analysis/                Python + SQL (DuckDB): all the statistics
+  scripts/               numbered steps, run in order (01_get_data.py, ...)
+  src/amr_nigeria/       shared code: data.py (download, checksum, Excel -> Parquet)
+  tests/                 pytest tests for the shared code
+  notebooks/             the analysis narrative (imports from src/)
+  results/               small aggregate tables used by the report and site
+  data/                  downloaded and processed data (git-ignored)
+site/                    React Router 8 website that displays the results (coming)
+docs/journal.md          dated decisions, problems and fixes
+docs/concepts/           plain-language notes on the methods used
 ```
 
 ## How the parts connect
@@ -55,7 +58,7 @@ Zenodo (MAAP zip) --download + SHA-256 check--> data/raw/
 
 ## Debugging
 
-- **`Checksum mismatch`:** the download was cut short or the file on Zenodo changed. Delete `data/raw/MAAP_AMR_AMC_Data.zip` and run step 1 again; if it still differs, check the Zenodo record for a new version.
+- **`Checksum mismatch`:** the download was cut short or the file on Zenodo changed. Delete `analysis/data/raw/MAAP_AMR_AMC_Data.zip` and run step 1 again; if it still differs, check the Zenodo record for a new version.
 - **Process killed while reading the Excel file:** don't load the sheet with `pandas.read_excel` whole; it needs more than 4 GB of memory. Step 1 streams it instead.
 - **`maap_amr.parquet not found`:** run step 1 first.
 

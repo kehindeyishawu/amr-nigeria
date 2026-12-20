@@ -29,3 +29,18 @@ Dated notes written while working: what was decided and why, what went wrong and
 - **Excel file too big to read the normal way.** `pandas.read_excel` on the 50 MB sheet first took over ten minutes with the default reader, then was killed for running out of memory (4 GB machine) with a faster one. Fix: stream rows with `python-calamine` and write Parquet in chunks of 50,000 rows. Now about 10 seconds, ~10 MB output.
 - **The codebook lists a column that doesn't exist** (`specimen_source`). Requesting it made the load fail. The sheet has `spec_type` and `spec_source` instead. The loader now checks every expected column and names any missing ones.
 - **Two package installs overlapped** and the second overwrote the first's dependency list. Re-added the packages; lesson: run `uv add` commands one at a time.
+
+## 2026-12-20: Planning the whole build
+
+Decided to agree every milestone up front and then build start to finish (full plan in `CLAUDE.md`).
+
+### Stack
+- **Analysis in Python, counting in SQL (DuckDB).** DuckDB runs inside the Python process and queries the Parquet file directly. Considered a hosted PostgreSQL (Neon, as in the accessibility-audit project): rejected, because this data is written once and only read, a server would add an account, secrets and a network dependency, and anyone should be able to rerun the analysis with nothing but `uv sync`. It also keeps patient-level rows off third-party services.
+- **Website in React Router 8 framework mode, pre-rendered** (`ssr: false`, `prerender: true`), served as static files from Cloudflare Workers at `amr.yishawu.workers.dev`. The site only displays JSON that Python wrote; it calculates nothing. A notebook-to-HTML report (Quarto) was the simpler alternative; the site was chosen to present the results accessibly and interactively (every chart has a table view).
+- Netlify would also work (pre-rendered output is plain files and React Router documents Netlify), but Cloudflare keeps the same account and deploy pattern as the portfolio.
+
+### Statistical rules taken from the paper
+- Resistance = resistant ÷ all tested ("intermediate" counts as not resistant); first isolate per patient per year; no percentage under 30 isolates; confidence intervals clustered by laboratory. Following these makes our numbers comparable with the published ones. We add a Wilson interval for contrast, a sensitivity check counting "intermediate" as resistant, and adjusted trend models.
+
+### Repo reshaped
+- Python moved into `analysis/`; `site/` holds the website. Tests still pass after the move.

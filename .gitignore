@@ -1,9 +1,13 @@
 # Raw and row-level data are never committed: the MAAP file is de-identified
 # but patient-level. Scripts download it and check its SHA-256 instead.
-data/
+analysis/data/
 
 # Python environment and caches
 .venv/
+node_modules/
+site/build/
+.react-router/
+.wrangler/
 __pycache__/
 *.pyc
 .pytest_cache/
