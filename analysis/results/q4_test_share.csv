@@ -1,0 +1,10 @@
+pair_id,isolates,tested,share
+ecoli-3gc,5075,3561,0.701675
+ecoli-carb,5075,944,0.18601
+ecoli-fq,5075,4101,0.808079
+kpneu-3gc,1432,1235,0.86243
+kpneu-carb,1432,833,0.581704
+kpneu-fq,1432,1123,0.784218
+saureus-mrsa,5486,1086,0.197958
+paeru-carb,909,545,0.59956
+saureus-mrsa-broad,5486,2256,0.411229
