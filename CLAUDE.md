@@ -166,7 +166,7 @@ One plain-language note per concept, each ending with "How this project uses it"
 - **M9. Docs and handover:** README (what, screenshot, how to run, folder map, architecture diagram, debugging), concept notes, journal; a plain-language walkthrough of every result for the owner.
 - **M10. Portfolio entry:** case study and card in `portfolio/` (on its `redesign` branch, following `portfolio/docs/case-study-conventions.md`), status "Finished"; place it **second in the project list, straight after the accessibility-audit project** (cloud first, data second); add "React Router" to the stack badges; then merge `redesign` into `main` and push to put it live (approved in advance for this entry, overriding the portfolio's usual review-first rule); verify the live pages, and tell the owner the case study is ready to read.
 
-**Build status (2026-12-20):** M1 to M7 and M9 are done. Changes from the plan are in `docs/journal.md`.
+**Build status (2026-12-20):** all milestones (M0 to M10) are done. Changes from the plan are in `docs/journal.md`.
 
 ## Working rules for this project
 
