@@ -6,9 +6,8 @@ Project-specific instructions. When Claude Code is started from the workspace fo
 
 ## How to work on this project (agreed 2026-12-20)
 
-**Declarative build.** Every decision below was agreed up front. Build the whole project from start to finish in milestone order, without stopping for check-ins between milestones. Stop only for things that need the owner:
+**Declarative build.** Every decision below was agreed up front. Build the whole project from start to finish in milestone order, without stopping for check-ins between milestones. Stop only for things that need the owner (creating and pushing the public GitHub repo is approved in advance, see M8):
 - approving a new website in the sandbox firewall (send one request to it first, so it appears in `sbx policy approval ls`, then ask);
-- creating the GitHub repo and pushing;
 - putting the portfolio entry live.
 
 If a decision below turns out to be impossible or wrong once the data is in hand (for example a count check fails), choose the most defensible option, record why in `docs/journal.md`, and carry on; list such changes in the final summary.
@@ -162,7 +161,7 @@ One plain-language note per concept, each ending with "How this project uses it"
 - **M5. Question 4:** gaps table.
 - **M6. Export + notebook:** JSON files and types; `notebooks/analysis.ipynb` telling the story end to end; `docs/report.md`.
 - **M7. Site:** React Router 8 site, all pages and charts, tests, accessibility checks passing.
-- **M8. CI, repo and deploy:** workflow; ask the owner to create/push the public `amr-nigeria` repo; Cloudflare Workers Builds; verify the live site.
+- **M8. CI, repo and deploy:** workflow; create the public `kehindeyishawu/amr-nigeria` repo with `gh repo create` (GitHub access works from the sandbox; approved in advance) after checking that no data files or secrets are staged, then push; Cloudflare Workers Builds; verify the live site.
 - **M9. Docs and handover:** README (what, screenshot, how to run, folder map, architecture diagram, debugging), concept notes, journal; a plain-language walkthrough of every result for the owner.
 - **M10. Portfolio entry:** case study and card in `portfolio/` (on its `redesign` branch, following `portfolio/docs/case-study-conventions.md`), status "Finished"; place it **second in the project list, straight after the accessibility-audit project** (cloud first, data second); add "React Router" to the stack badges; the owner reviews on the dev server before it goes live.
 
