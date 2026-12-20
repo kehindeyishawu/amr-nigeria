@@ -164,7 +164,7 @@ One plain-language note per concept, each ending with "How this project uses it"
 - **M7. Site:** React Router 8 site, all pages and charts, tests, accessibility checks passing.
 - **M8. CI, repo and deploy:** workflow; ask the owner to create/push the public `amr-nigeria` repo; Cloudflare Workers Builds; verify the live site.
 - **M9. Docs and handover:** README (what, screenshot, how to run, folder map, architecture diagram, debugging), concept notes, journal; a plain-language walkthrough of every result for the owner.
-- **M10. Portfolio entry:** case study and card in `portfolio/` (on its `redesign` branch, following `portfolio/docs/case-study-conventions.md`), status "Finished"; add "React Router" to the stack badges; the owner reviews on the dev server before it goes live.
+- **M10. Portfolio entry:** case study and card in `portfolio/` (on its `redesign` branch, following `portfolio/docs/case-study-conventions.md`), status "Finished"; place it **second in the project list, straight after the accessibility-audit project** (cloud first, data second); add "React Router" to the stack badges; the owner reviews on the dev server before it goes live.
 
 ## Working rules for this project
 
@@ -172,3 +172,5 @@ One plain-language note per concept, each ending with "How this project uses it"
 - Every number on the site must be reproducible from a clean checkout with `scripts/run_all.py`.
 - Comments explain why, not what; configuration (Vite, React Router, Wrangler, GitHub Actions, pyproject) is commented heavily.
 - Free only. If any step could cost money, stop and ask.
+- Tooling defaults: npm for the site (as in the other projects), Tailwind CSS v4, TypeScript strict mode; Jupyter for the notebook. Python 3.12+ (local 3.14).
+- Optional finishing touch (M9): if the accessibility-audit app is running, scan the live site with it and mention the result in the case study.
