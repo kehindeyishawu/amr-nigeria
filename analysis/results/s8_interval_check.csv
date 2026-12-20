@@ -1,0 +1,16 @@
+pathogen,antibiotic,year,published_low,published_high,our_low,our_high
+Enterobacterales,Carbapenems,2016,7,34.6,6.7,35.5
+Enterobacterales,Carbapenems,2017,10.7,24,10.6,24.1
+Enterobacterales,Carbapenems,2018,7,16,7,16
+Enterobacterales,Cephalosporins (3rd generation),2016,47.8,70.3,47.7,70.4
+Enterobacterales,Cephalosporins (3rd generation),2017,47.7,65.4,47.7,65.4
+Enterobacterales,Cephalosporins (3rd generation),2018,34,65.8,33.7,66.1
+Pseudomonas aeruginosa,Carbapenems,2016,31.9,69.7,31.4,70.1
+Pseudomonas aeruginosa,Carbapenems,2017,19.6,40.2,19.5,40.3
+Pseudomonas aeruginosa,Carbapenems,2018,20.5,47.5,20.3,47.8
+Salmonella species,Fluoroquinolones,2016,24.5,47.2,24.4,47.4
+Salmonella species,Fluoroquinolones,2017,5.8,35.1,5.5,36.3
+Salmonella species,Fluoroquinolones,2018,20,40,19.9,40.2
+Staphylococcus aureus,Methicillin,2016,51.6,78.5,51.4,78.7
+Staphylococcus aureus,Methicillin,2017,34.3,70.1,33.9,70.4
+Staphylococcus aureus,Methicillin,2018,59.9,82.7,59.7,82.8

@@ -1,0 +1,482 @@
+country,pathogen,antibiotic,year,tested_published,resistant_published,tested_ours,resistant_ours,tested_diff,resistant_diff
+Burkina Faso,Acinetobacter baumannii,Carbapenems,2018,99,28,99,28,0,0
+Burkina Faso,Acinetobacter baumannii,Carbapenems,2019,13,1,13,1,0,0
+Burkina Faso,Enterobacterales,Carbapenems,2018,2526,223,2526,223,0,0
+Burkina Faso,Enterobacterales,Carbapenems,2019,173,19,173,19,0,0
+Burkina Faso,Enterobacterales,Cephalosporins (3rd generation),2018,4273,2032,4273,2032,0,0
+Burkina Faso,Enterobacterales,Cephalosporins (3rd generation),2019,185,112,185,112,0,0
+Burkina Faso,Pseudomonas aeruginosa,Carbapenems,2018,131,36,131,36,0,0
+Burkina Faso,Pseudomonas aeruginosa,Carbapenems,2019,11,0,11,0,0,0
+Burkina Faso,Salmonella species,Fluoroquinolones,2018,64,8,65,8,1,0
+Burkina Faso,Salmonella species,Fluoroquinolones,2019,6,2,6,2,0,0
+Burkina Faso,Shigella species,Fluoroquinolones,2018,74,23,74,23,0,0
+Burkina Faso,Staphylococcus aureus,Methicillin,2018,589,120,589,120,0,0
+Burkina Faso,Staphylococcus aureus,Methicillin,2019,53,4,53,4,0,0
+Burkina Faso,Streptococcus pneumoniae,Beta-lactam combinations,2018,3,1,3,1,0,0
+Burkina Faso,Streptococcus pneumoniae,Penicillins,2018,5,1,5,1,0,0
+Cameroon,Acinetobacter baumannii,Carbapenems,2017,22,10,22,10,0,0
+Cameroon,Acinetobacter baumannii,Carbapenems,2018,58,21,58,21,0,0
+Cameroon,Acinetobacter baumannii,Carbapenems,2019,92,27,92,27,0,0
+Cameroon,Campylobacter species,Fluoroquinolones,2017,1,1,1,1,0,0
+Cameroon,Enterobacterales,Carbapenems,2017,946,118,946,118,0,0
+Cameroon,Enterobacterales,Carbapenems,2018,1476,201,1476,201,0,0
+Cameroon,Enterobacterales,Carbapenems,2019,1654,185,1654,185,0,0
+Cameroon,Enterobacterales,Cephalosporins (3rd generation),2016,1,1,1,1,0,0
+Cameroon,Enterobacterales,Cephalosporins (3rd generation),2017,2386,1221,2386,1221,0,0
+Cameroon,Enterobacterales,Cephalosporins (3rd generation),2018,3384,1905,3384,1905,0,0
+Cameroon,Enterobacterales,Cephalosporins (3rd generation),2019,3066,1669,3066,1669,0,0
+Cameroon,Enterococcus faecium,Vancomycin,2017,2,0,2,0,0,0
+Cameroon,Enterococcus faecium,Vancomycin,2018,1,0,1,0,0,0
+Cameroon,Haemophilus influenzae,Ampicillin,2017,1,1,1,1,0,0
+Cameroon,Haemophilus influenzae,Ampicillin,2018,1,0,1,0,0,0
+Cameroon,Neisseria gonorrhoeae,Cephalosporins (3rd generation),2017,43,14,43,14,0,0
+Cameroon,Neisseria gonorrhoeae,Cephalosporins (3rd generation),2018,41,18,41,18,0,0
+Cameroon,Neisseria gonorrhoeae,Cephalosporins (3rd generation),2019,38,10,38,10,0,0
+Cameroon,Neisseria gonorrhoeae,Fluoroquinolones,2017,40,13,40,13,0,0
+Cameroon,Neisseria gonorrhoeae,Fluoroquinolones,2018,32,18,32,18,0,0
+Cameroon,Neisseria gonorrhoeae,Fluoroquinolones,2019,22,8,22,8,0,0
+Cameroon,Pseudomonas aeruginosa,Carbapenems,2017,66,18,66,18,0,0
+Cameroon,Pseudomonas aeruginosa,Carbapenems,2018,174,33,174,33,0,0
+Cameroon,Pseudomonas aeruginosa,Carbapenems,2019,159,40,159,40,0,0
+Cameroon,Salmonella species,Fluoroquinolones,2017,41,3,44,4,3,1
+Cameroon,Salmonella species,Fluoroquinolones,2018,61,14,63,15,2,1
+Cameroon,Salmonella species,Fluoroquinolones,2019,76,16,76,16,0,0
+Cameroon,Shigella species,Fluoroquinolones,2017,29,4,29,4,0,0
+Cameroon,Shigella species,Fluoroquinolones,2018,46,15,46,15,0,0
+Cameroon,Shigella species,Fluoroquinolones,2019,27,8,27,8,0,0
+Cameroon,Staphylococcus aureus,Methicillin,2017,325,168,325,168,0,0
+Cameroon,Staphylococcus aureus,Methicillin,2018,490,304,490,304,0,0
+Cameroon,Staphylococcus aureus,Methicillin,2019,497,310,497,310,0,0
+Cameroon,Streptococcus pneumoniae,Beta-lactam combinations,2017,13,4,13,4,0,0
+Cameroon,Streptococcus pneumoniae,Beta-lactam combinations,2018,3,2,3,2,0,0
+Cameroon,Streptococcus pneumoniae,Beta-lactam combinations,2019,2,0,2,0,0,0
+Cameroon,Streptococcus pneumoniae,Penicillins,2017,9,7,9,7,0,0
+Cameroon,Streptococcus pneumoniae,Penicillins,2018,4,2,4,2,0,0
+Cameroon,Streptococcus pneumoniae,Penicillins,2019,5,1,5,1,0,0
+Gabon,Acinetobacter baumannii,Carbapenems,2016,24,4,24,4,0,0
+Gabon,Acinetobacter baumannii,Carbapenems,2017,38,5,38,5,0,0
+Gabon,Acinetobacter baumannii,Carbapenems,2018,15,5,15,5,0,0
+Gabon,Acinetobacter baumannii,Carbapenems,2019,1,0,1,0,0,0
+Gabon,Campylobacter species,Fluoroquinolones,2017,1,1,1,1,0,0
+Gabon,Campylobacter species,Fluoroquinolones,2018,7,6,7,6,0,0
+Gabon,Campylobacter species,Fluoroquinolones,2019,1,1,1,1,0,0
+Gabon,Enterobacterales,Carbapenems,2016,582,77,582,77,0,0
+Gabon,Enterobacterales,Carbapenems,2017,922,70,922,70,0,0
+Gabon,Enterobacterales,Carbapenems,2018,801,91,801,91,0,0
+Gabon,Enterobacterales,Carbapenems,2019,147,34,147,34,0,0
+Gabon,Enterobacterales,Cephalosporins (3rd generation),2016,642,286,642,286,0,0
+Gabon,Enterobacterales,Cephalosporins (3rd generation),2017,949,349,949,349,0,0
+Gabon,Enterobacterales,Cephalosporins (3rd generation),2018,859,391,859,391,0,0
+Gabon,Enterobacterales,Cephalosporins (3rd generation),2019,254,97,254,97,0,0
+Gabon,Enterococcus faecium,Vancomycin,2016,1,1,1,1,0,0
+Gabon,Enterococcus faecium,Vancomycin,2018,2,2,2,2,0,0
+Gabon,Haemophilus influenzae,Ampicillin,2017,1,0,1,0,0,0
+Gabon,Haemophilus influenzae,Ampicillin,2018,2,0,2,0,0,0
+Gabon,Haemophilus influenzae,Ampicillin,2019,2,0,2,0,0,0
+Gabon,Neisseria gonorrhoeae,Cephalosporins (3rd generation),2016,2,0,2,0,0,0
+Gabon,Neisseria gonorrhoeae,Cephalosporins (3rd generation),2017,4,0,4,0,0,0
+Gabon,Neisseria gonorrhoeae,Cephalosporins (3rd generation),2018,5,2,5,2,0,0
+Gabon,Neisseria gonorrhoeae,Cephalosporins (3rd generation),2019,4,0,4,0,0,0
+Gabon,Neisseria gonorrhoeae,Fluoroquinolones,2016,2,0,2,0,0,0
+Gabon,Neisseria gonorrhoeae,Fluoroquinolones,2017,3,1,3,1,0,0
+Gabon,Neisseria gonorrhoeae,Fluoroquinolones,2018,5,2,5,2,0,0
+Gabon,Neisseria gonorrhoeae,Fluoroquinolones,2019,3,1,3,1,0,0
+Gabon,Pseudomonas aeruginosa,Carbapenems,2016,19,8,19,8,0,0
+Gabon,Pseudomonas aeruginosa,Carbapenems,2017,27,8,27,8,0,0
+Gabon,Pseudomonas aeruginosa,Carbapenems,2018,32,12,32,12,0,0
+Gabon,Pseudomonas aeruginosa,Carbapenems,2019,10,4,10,4,0,0
+Gabon,Salmonella species,Fluoroquinolones,2016,9,3,11,4,2,1
+Gabon,Salmonella species,Fluoroquinolones,2017,18,7,18,7,0,0
+Gabon,Salmonella species,Fluoroquinolones,2018,19,8,19,8,0,0
+Gabon,Salmonella species,Fluoroquinolones,2019,15,8,17,8,2,0
+Gabon,Shigella species,Fluoroquinolones,2016,3,0,3,0,0,0
+Gabon,Shigella species,Fluoroquinolones,2017,4,1,4,1,0,0
+Gabon,Shigella species,Fluoroquinolones,2018,4,1,4,1,0,0
+Gabon,Shigella species,Fluoroquinolones,2019,23,0,23,0,0,0
+Gabon,Staphylococcus aureus,Methicillin,2016,142,109,142,109,0,0
+Gabon,Staphylococcus aureus,Methicillin,2017,130,87,130,87,0,0
+Gabon,Staphylococcus aureus,Methicillin,2018,157,108,157,108,0,0
+Gabon,Staphylococcus aureus,Methicillin,2019,86,36,86,36,0,0
+Gabon,Streptococcus pneumoniae,Penicillins,2018,3,2,3,2,0,0
+Ghana,Acinetobacter baumannii,Carbapenems,2018,10,8,10,8,0,0
+Ghana,Acinetobacter baumannii,Carbapenems,2019,11,7,11,7,0,0
+Ghana,Enterobacterales,Carbapenems,2016,82,78,82,78,0,0
+Ghana,Enterobacterales,Carbapenems,2017,156,143,157,144,1,1
+Ghana,Enterobacterales,Carbapenems,2018,254,126,254,126,0,0
+Ghana,Enterobacterales,Carbapenems,2019,147,77,147,77,0,0
+Ghana,Enterobacterales,Cephalosporins (3rd generation),2016,410,294,410,294,0,0
+Ghana,Enterobacterales,Cephalosporins (3rd generation),2017,493,374,493,374,0,0
+Ghana,Enterobacterales,Cephalosporins (3rd generation),2018,529,389,529,389,0,0
+Ghana,Enterobacterales,Cephalosporins (3rd generation),2019,339,227,339,227,0,0
+Ghana,Enterococcus faecium,Vancomycin,2019,1,0,1,0,0,0
+Ghana,Neisseria gonorrhoeae,Cephalosporins (3rd generation),2016,2,1,2,1,0,0
+Ghana,Neisseria gonorrhoeae,Cephalosporins (3rd generation),2017,2,2,2,2,0,0
+Ghana,Neisseria gonorrhoeae,Cephalosporins (3rd generation),2019,1,1,1,1,0,0
+Ghana,Neisseria gonorrhoeae,Fluoroquinolones,2016,3,1,3,1,0,0
+Ghana,Neisseria gonorrhoeae,Fluoroquinolones,2017,3,2,3,2,0,0
+Ghana,Neisseria gonorrhoeae,Fluoroquinolones,2019,1,0,1,0,0,0
+Ghana,Pseudomonas aeruginosa,Carbapenems,2016,14,10,14,10,0,0
+Ghana,Pseudomonas aeruginosa,Carbapenems,2017,3,2,3,2,0,0
+Ghana,Pseudomonas aeruginosa,Carbapenems,2018,23,20,23,20,0,0
+Ghana,Pseudomonas aeruginosa,Carbapenems,2019,14,13,14,13,0,0
+Ghana,Salmonella species,Fluoroquinolones,2016,6,1,6,1,0,0
+Ghana,Salmonella species,Fluoroquinolones,2017,5,1,5,1,0,0
+Ghana,Salmonella species,Fluoroquinolones,2018,9,1,9,1,0,0
+Ghana,Salmonella species,Fluoroquinolones,2019,8,6,8,6,0,0
+Ghana,Shigella species,Fluoroquinolones,2016,1,0,1,0,0,0
+Ghana,Shigella species,Fluoroquinolones,2017,2,0,2,0,0,0
+Ghana,Shigella species,Fluoroquinolones,2018,3,2,3,2,0,0
+Ghana,Shigella species,Fluoroquinolones,2019,2,1,2,1,0,0
+Ghana,Staphylococcus aureus,Methicillin,2016,22,17,22,17,0,0
+Ghana,Staphylococcus aureus,Methicillin,2017,141,120,141,120,0,0
+Ghana,Staphylococcus aureus,Methicillin,2018,83,59,83,59,0,0
+Ghana,Staphylococcus aureus,Methicillin,2019,102,77,102,77,0,0
+Ghana,Streptococcus pneumoniae,Beta-lactam combinations,2017,2,1,2,1,0,0
+Ghana,Streptococcus pneumoniae,Beta-lactam combinations,2018,2,1,2,1,0,0
+Ghana,Streptococcus pneumoniae,Beta-lactam combinations,2019,4,0,4,0,0,0
+Ghana,Streptococcus pneumoniae,Penicillins,2016,5,4,5,4,0,0
+Ghana,Streptococcus pneumoniae,Penicillins,2017,11,8,11,8,0,0
+Ghana,Streptococcus pneumoniae,Penicillins,2018,14,14,14,14,0,0
+Ghana,Streptococcus pneumoniae,Penicillins,2019,19,8,19,8,0,0
+Kenya,Acinetobacter baumannii,Carbapenems,2016,8,7,8,7,0,0
+Kenya,Acinetobacter baumannii,Carbapenems,2017,9,9,9,9,0,0
+Kenya,Acinetobacter baumannii,Carbapenems,2018,11,11,11,11,0,0
+Kenya,Enterobacterales,Carbapenems,2016,609,117,609,117,0,0
+Kenya,Enterobacterales,Carbapenems,2017,655,128,655,128,0,0
+Kenya,Enterobacterales,Carbapenems,2018,612,164,612,164,0,0
+Kenya,Enterobacterales,Cephalosporins (3rd generation),2016,1307,866,1307,866,0,0
+Kenya,Enterobacterales,Cephalosporins (3rd generation),2017,1267,783,1267,783,0,0
+Kenya,Enterobacterales,Cephalosporins (3rd generation),2018,1332,891,1332,891,0,0
+Kenya,Enterococcus faecium,Vancomycin,2017,3,0,3,0,0,0
+Kenya,Enterococcus faecium,Vancomycin,2018,3,0,3,0,0,0
+Kenya,Neisseria gonorrhoeae,Cephalosporins (3rd generation),2016,5,0,5,0,0,0
+Kenya,Neisseria gonorrhoeae,Cephalosporins (3rd generation),2017,4,0,4,0,0,0
+Kenya,Neisseria gonorrhoeae,Cephalosporins (3rd generation),2018,6,0,6,0,0,0
+Kenya,Neisseria gonorrhoeae,Fluoroquinolones,2016,8,1,8,1,0,0
+Kenya,Neisseria gonorrhoeae,Fluoroquinolones,2017,4,1,4,1,0,0
+Kenya,Neisseria gonorrhoeae,Fluoroquinolones,2018,9,1,9,1,0,0
+Kenya,Pseudomonas aeruginosa,Carbapenems,2016,37,19,37,19,0,0
+Kenya,Pseudomonas aeruginosa,Carbapenems,2017,59,22,59,22,0,0
+Kenya,Pseudomonas aeruginosa,Carbapenems,2018,71,26,71,26,0,0
+Kenya,Salmonella species,Fluoroquinolones,2016,18,1,18,1,0,0
+Kenya,Salmonella species,Fluoroquinolones,2017,14,0,14,0,0,0
+Kenya,Salmonella species,Fluoroquinolones,2018,10,1,10,1,0,0
+Kenya,Shigella species,Fluoroquinolones,2016,11,1,11,1,0,0
+Kenya,Shigella species,Fluoroquinolones,2017,6,2,6,2,0,0
+Kenya,Shigella species,Fluoroquinolones,2018,10,1,10,1,0,0
+Kenya,Staphylococcus aureus,Methicillin,2016,75,32,75,32,0,0
+Kenya,Staphylococcus aureus,Methicillin,2017,75,37,75,37,0,0
+Kenya,Staphylococcus aureus,Methicillin,2018,58,23,58,23,0,0
+Kenya,Streptococcus pneumoniae,Beta-lactam combinations,2017,1,0,1,0,0,0
+Kenya,Streptococcus pneumoniae,Beta-lactam combinations,2018,1,1,1,1,0,0
+Kenya,Streptococcus pneumoniae,Penicillins,2016,10,4,10,4,0,0
+Kenya,Streptococcus pneumoniae,Penicillins,2017,4,1,4,1,0,0
+Kenya,Streptococcus pneumoniae,Penicillins,2018,7,4,7,4,0,0
+Malawi,Acinetobacter baumannii,Carbapenems,2017,1,0,1,0,0,0
+Malawi,Acinetobacter baumannii,Carbapenems,2018,57,5,57,5,0,0
+Malawi,Enterobacterales,Carbapenems,2016,81,0,81,0,0,0
+Malawi,Enterobacterales,Carbapenems,2017,325,176,325,176,0,0
+Malawi,Enterobacterales,Carbapenems,2018,299,3,299,3,0,0
+Malawi,Enterobacterales,Cephalosporins (3rd generation),2016,1063,260,1063,260,0,0
+Malawi,Enterobacterales,Cephalosporins (3rd generation),2017,1549,627,1549,627,0,0
+Malawi,Enterobacterales,Cephalosporins (3rd generation),2018,1521,651,1521,651,0,0
+Malawi,Enterobacterales,Cephalosporins (3rd generation),2019,7,4,7,4,0,0
+Malawi,Haemophilus influenzae,Ampicillin,2016,11,6,11,6,0,0
+Malawi,Haemophilus influenzae,Ampicillin,2017,5,3,5,3,0,0
+Malawi,Haemophilus influenzae,Ampicillin,2018,6,5,6,5,0,0
+Malawi,Neisseria gonorrhoeae,Cephalosporins (3rd generation),2016,4,1,4,1,0,0
+Malawi,Neisseria gonorrhoeae,Cephalosporins (3rd generation),2017,62,0,62,0,0,0
+Malawi,Neisseria gonorrhoeae,Cephalosporins (3rd generation),2018,68,0,68,0,0,0
+Malawi,Neisseria gonorrhoeae,Fluoroquinolones,2016,5,2,5,2,0,0
+Malawi,Neisseria gonorrhoeae,Fluoroquinolones,2017,40,23,40,23,0,0
+Malawi,Neisseria gonorrhoeae,Fluoroquinolones,2018,66,30,66,30,0,0
+Malawi,Pseudomonas aeruginosa,Carbapenems,2016,11,5,11,5,0,0
+Malawi,Pseudomonas aeruginosa,Carbapenems,2017,8,5,8,5,0,0
+Malawi,Pseudomonas aeruginosa,Carbapenems,2018,43,7,43,7,0,0
+Malawi,Salmonella species,Fluoroquinolones,2016,468,4,468,4,0,0
+Malawi,Salmonella species,Fluoroquinolones,2017,426,6,426,6,0,0
+Malawi,Salmonella species,Fluoroquinolones,2018,387,7,387,7,0,0
+Malawi,Salmonella species,Fluoroquinolones,2019,1,0,1,0,0,0
+Malawi,Shigella species,Fluoroquinolones,2016,6,0,6,0,0,0
+Malawi,Shigella species,Fluoroquinolones,2017,8,1,8,1,0,0
+Malawi,Shigella species,Fluoroquinolones,2018,6,1,6,1,0,0
+Malawi,Staphylococcus aureus,Methicillin,2016,129,23,129,23,0,0
+Malawi,Staphylococcus aureus,Methicillin,2017,132,24,132,24,0,0
+Malawi,Staphylococcus aureus,Methicillin,2018,194,66,194,66,0,0
+Malawi,Streptococcus pneumoniae,Beta-lactam combinations,2017,2,1,2,1,0,0
+Malawi,Streptococcus pneumoniae,Beta-lactam combinations,2018,2,0,2,0,0,0
+Malawi,Streptococcus pneumoniae,Penicillins,2016,2,1,2,1,0,0
+Malawi,Streptococcus pneumoniae,Penicillins,2017,4,2,4,2,0,0
+Malawi,Streptococcus pneumoniae,Penicillins,2018,5,2,5,2,0,0
+Nigeria,Acinetobacter baumannii,Carbapenems,2016,6,1,6,1,0,0
+Nigeria,Acinetobacter baumannii,Carbapenems,2017,19,11,19,11,0,0
+Nigeria,Acinetobacter baumannii,Carbapenems,2018,24,8,24,8,0,0
+Nigeria,Enterobacterales,Carbapenems,2016,458,76,458,76,0,0
+Nigeria,Enterobacterales,Carbapenems,2017,1342,218,1342,218,0,0
+Nigeria,Enterobacterales,Carbapenems,2018,927,99,927,99,0,0
+Nigeria,Enterobacterales,Cephalosporins (3rd generation),2016,2341,1395,2341,1395,0,0
+Nigeria,Enterobacterales,Cephalosporins (3rd generation),2017,3028,1719,3028,1719,0,0
+Nigeria,Enterobacterales,Cephalosporins (3rd generation),2018,2528,1261,2528,1261,0,0
+Nigeria,Haemophilus influenzae,Ampicillin,2018,1,1,1,1,0,0
+Nigeria,Neisseria gonorrhoeae,Cephalosporins (3rd generation),2016,3,1,3,1,0,0
+Nigeria,Neisseria gonorrhoeae,Cephalosporins (3rd generation),2017,2,1,2,1,0,0
+Nigeria,Neisseria gonorrhoeae,Cephalosporins (3rd generation),2018,1,0,1,0,0,0
+Nigeria,Neisseria gonorrhoeae,Fluoroquinolones,2016,3,1,3,1,0,0
+Nigeria,Neisseria gonorrhoeae,Fluoroquinolones,2017,2,0,2,0,0,0
+Nigeria,Neisseria gonorrhoeae,Fluoroquinolones,2018,1,0,1,0,0,0
+Nigeria,Pseudomonas aeruginosa,Carbapenems,2016,55,28,55,28,0,0
+Nigeria,Pseudomonas aeruginosa,Carbapenems,2017,361,104,361,104,0,0
+Nigeria,Pseudomonas aeruginosa,Carbapenems,2018,129,42,129,42,0,0
+Nigeria,Salmonella species,Fluoroquinolones,2016,100,35,100,35,0,0
+Nigeria,Salmonella species,Fluoroquinolones,2017,130,20,130,20,0,0
+Nigeria,Salmonella species,Fluoroquinolones,2018,100,29,100,29,0,0
+Nigeria,Shigella species,Fluoroquinolones,2016,14,5,14,5,0,0
+Nigeria,Shigella species,Fluoroquinolones,2017,5,1,5,1,0,0
+Nigeria,Shigella species,Fluoroquinolones,2018,5,1,5,1,0,0
+Nigeria,Staphylococcus aureus,Methicillin,2016,458,304,458,304,0,0
+Nigeria,Staphylococcus aureus,Methicillin,2017,1152,605,1152,605,0,0
+Nigeria,Staphylococcus aureus,Methicillin,2018,646,470,646,470,0,0
+Nigeria,Streptococcus pneumoniae,Beta-lactam combinations,2016,18,10,18,10,0,0
+Nigeria,Streptococcus pneumoniae,Beta-lactam combinations,2017,59,31,59,31,0,0
+Nigeria,Streptococcus pneumoniae,Beta-lactam combinations,2018,7,4,7,4,0,0
+Nigeria,Streptococcus pneumoniae,Penicillins,2016,3,2,3,2,0,0
+Nigeria,Streptococcus pneumoniae,Penicillins,2017,12,10,12,10,0,0
+Nigeria,Streptococcus pneumoniae,Penicillins,2018,1,1,1,1,0,0
+Senegal,Acinetobacter baumannii,Carbapenems,2017,6,0,6,0,0,0
+Senegal,Acinetobacter baumannii,Carbapenems,2018,11,1,11,1,0,0
+Senegal,Acinetobacter baumannii,Carbapenems,2019,32,6,32,6,0,0
+Senegal,Enterobacterales,Carbapenems,2016,168,2,168,2,0,0
+Senegal,Enterobacterales,Carbapenems,2017,2182,29,2182,29,0,0
+Senegal,Enterobacterales,Carbapenems,2018,2015,62,2020,62,5,0
+Senegal,Enterobacterales,Carbapenems,2019,2329,96,2331,96,2,0
+Senegal,Enterobacterales,Cephalosporins (3rd generation),2016,213,80,213,80,0,0
+Senegal,Enterobacterales,Cephalosporins (3rd generation),2017,2941,1125,2941,1125,0,0
+Senegal,Enterobacterales,Cephalosporins (3rd generation),2018,2807,1131,2812,1136,5,5
+Senegal,Enterobacterales,Cephalosporins (3rd generation),2019,3127,1265,3129,1265,2,0
+Senegal,Neisseria gonorrhoeae,Cephalosporins (3rd generation),2017,5,0,5,0,0,0
+Senegal,Neisseria gonorrhoeae,Cephalosporins (3rd generation),2018,4,2,4,2,0,0
+Senegal,Neisseria gonorrhoeae,Cephalosporins (3rd generation),2019,5,1,5,1,0,0
+Senegal,Neisseria gonorrhoeae,Fluoroquinolones,2017,2,0,2,0,0,0
+Senegal,Neisseria gonorrhoeae,Fluoroquinolones,2018,3,3,3,3,0,0
+Senegal,Neisseria gonorrhoeae,Fluoroquinolones,2019,4,1,4,1,0,0
+Senegal,Pseudomonas aeruginosa,Carbapenems,2016,7,0,7,0,0,0
+Senegal,Pseudomonas aeruginosa,Carbapenems,2017,157,5,157,5,0,0
+Senegal,Pseudomonas aeruginosa,Carbapenems,2018,114,5,114,5,0,0
+Senegal,Pseudomonas aeruginosa,Carbapenems,2019,193,10,193,10,0,0
+Senegal,Salmonella species,Fluoroquinolones,2017,17,1,17,1,0,0
+Senegal,Salmonella species,Fluoroquinolones,2018,10,1,10,1,0,0
+Senegal,Salmonella species,Fluoroquinolones,2019,12,3,12,3,0,0
+Senegal,Shigella species,Fluoroquinolones,2017,4,1,4,1,0,0
+Senegal,Shigella species,Fluoroquinolones,2018,4,1,4,1,0,0
+Senegal,Shigella species,Fluoroquinolones,2019,5,1,5,1,0,0
+Senegal,Staphylococcus aureus,Methicillin,2016,31,13,31,13,0,0
+Senegal,Staphylococcus aureus,Methicillin,2017,442,142,442,142,0,0
+Senegal,Staphylococcus aureus,Methicillin,2018,346,87,346,87,0,0
+Senegal,Staphylococcus aureus,Methicillin,2019,506,202,506,202,0,0
+Senegal,Streptococcus pneumoniae,Beta-lactam combinations,2017,5,1,5,1,0,0
+Senegal,Streptococcus pneumoniae,Penicillins,2016,2,2,2,2,0,0
+Senegal,Streptococcus pneumoniae,Penicillins,2017,8,4,8,4,0,0
+Senegal,Streptococcus pneumoniae,Penicillins,2019,2,1,2,1,0,0
+Sierra Leone,Enterobacterales,Carbapenems,2018,7,1,7,1,0,0
+Sierra Leone,Enterobacterales,Cephalosporins (3rd generation),2017,3,2,3,2,0,0
+Sierra Leone,Enterobacterales,Cephalosporins (3rd generation),2018,22,15,22,15,0,0
+Sierra Leone,Neisseria gonorrhoeae,Cephalosporins (3rd generation),2017,1,0,1,0,0,0
+Sierra Leone,Neisseria gonorrhoeae,Cephalosporins (3rd generation),2018,1,0,1,0,0,0
+Sierra Leone,Neisseria gonorrhoeae,Fluoroquinolones,2016,5,0,5,0,0,0
+Sierra Leone,Neisseria gonorrhoeae,Fluoroquinolones,2017,17,9,17,9,0,0
+Sierra Leone,Neisseria gonorrhoeae,Fluoroquinolones,2018,1,0,1,0,0,0
+Sierra Leone,Pseudomonas aeruginosa,Carbapenems,2018,1,0,1,0,0,0
+Sierra Leone,Salmonella species,Fluoroquinolones,2018,1,0,1,0,0,0
+Sierra Leone,Shigella species,Fluoroquinolones,2018,2,2,2,2,0,0
+Sierra Leone,Staphylococcus aureus,Methicillin,2016,26,20,26,20,0,0
+Sierra Leone,Staphylococcus aureus,Methicillin,2017,5,2,5,2,0,0
+Sierra Leone,Staphylococcus aureus,Methicillin,2018,8,7,8,7,0,0
+Sierra Leone,Streptococcus pneumoniae,Beta-lactam combinations,2017,1,1,1,1,0,0
+Sierra Leone,Streptococcus pneumoniae,Penicillins,2016,1,1,1,1,0,0
+Sierra Leone,Streptococcus pneumoniae,Penicillins,2017,5,3,5,3,0,0
+Sierra Leone,Streptococcus pneumoniae,Penicillins,2018,1,1,1,1,0,0
+Tanzania,Acinetobacter baumannii,Carbapenems,2017,1,0,1,0,0,0
+Tanzania,Acinetobacter baumannii,Carbapenems,2018,2,2,2,2,0,0
+Tanzania,Campylobacter species,Fluoroquinolones,2016,1,0,1,0,0,0
+Tanzania,Campylobacter species,Fluoroquinolones,2017,1,1,1,1,0,0
+Tanzania,Enterobacterales,Carbapenems,2016,74,18,74,18,0,0
+Tanzania,Enterobacterales,Carbapenems,2017,614,106,613,106,-1,0
+Tanzania,Enterobacterales,Carbapenems,2018,1052,155,1052,155,0,0
+Tanzania,Enterobacterales,Cephalosporins (3rd generation),2016,614,320,614,320,0,0
+Tanzania,Enterobacterales,Cephalosporins (3rd generation),2017,1374,754,1374,754,0,0
+Tanzania,Enterobacterales,Cephalosporins (3rd generation),2018,1530,897,1530,897,0,0
+Tanzania,Enterococcus faecium,Vancomycin,2018,1,0,1,0,0,0
+Tanzania,Haemophilus influenzae,Ampicillin,2018,23,1,23,1,0,0
+Tanzania,Neisseria gonorrhoeae,Cephalosporins (3rd generation),2016,1,0,1,0,0,0
+Tanzania,Neisseria gonorrhoeae,Cephalosporins (3rd generation),2017,8,3,8,3,0,0
+Tanzania,Neisseria gonorrhoeae,Cephalosporins (3rd generation),2018,11,2,11,2,0,0
+Tanzania,Neisseria gonorrhoeae,Fluoroquinolones,2016,2,1,2,1,0,0
+Tanzania,Neisseria gonorrhoeae,Fluoroquinolones,2017,10,4,10,4,0,0
+Tanzania,Neisseria gonorrhoeae,Fluoroquinolones,2018,9,7,9,7,0,0
+Tanzania,Pseudomonas aeruginosa,Carbapenems,2016,4,2,4,2,0,0
+Tanzania,Pseudomonas aeruginosa,Carbapenems,2017,83,19,83,19,0,0
+Tanzania,Pseudomonas aeruginosa,Carbapenems,2018,139,41,139,41,0,0
+Tanzania,Salmonella species,Fluoroquinolones,2016,13,2,13,2,0,0
+Tanzania,Salmonella species,Fluoroquinolones,2017,26,8,26,8,0,0
+Tanzania,Salmonella species,Fluoroquinolones,2018,25,1,25,1,0,0
+Tanzania,Shigella species,Fluoroquinolones,2016,37,3,37,3,0,0
+Tanzania,Shigella species,Fluoroquinolones,2017,33,7,33,7,0,0
+Tanzania,Shigella species,Fluoroquinolones,2018,44,5,44,5,0,0
+Tanzania,Staphylococcus aureus,Methicillin,2016,85,21,85,21,0,0
+Tanzania,Staphylococcus aureus,Methicillin,2017,189,62,189,62,0,0
+Tanzania,Staphylococcus aureus,Methicillin,2018,303,98,303,98,0,0
+Tanzania,Streptococcus pneumoniae,Beta-lactam combinations,2016,1,0,1,0,0,0
+Tanzania,Streptococcus pneumoniae,Beta-lactam combinations,2017,6,2,6,2,0,0
+Tanzania,Streptococcus pneumoniae,Beta-lactam combinations,2018,1,1,1,1,0,0
+Tanzania,Streptococcus pneumoniae,Penicillins,2016,2,2,2,2,0,0
+Tanzania,Streptococcus pneumoniae,Penicillins,2017,14,9,14,9,0,0
+Tanzania,Streptococcus pneumoniae,Penicillins,2018,25,10,25,10,0,0
+Uganda,Acinetobacter baumannii,Carbapenems,2016,50,27,50,27,0,0
+Uganda,Acinetobacter baumannii,Carbapenems,2017,66,20,66,20,0,0
+Uganda,Acinetobacter baumannii,Carbapenems,2018,60,26,60,26,0,0
+Uganda,Campylobacter species,Fluoroquinolones,2018,1,1,1,1,0,0
+Uganda,Enterobacterales,Carbapenems,2016,1953,64,1953,64,0,0
+Uganda,Enterobacterales,Carbapenems,2017,2545,64,2545,64,0,0
+Uganda,Enterobacterales,Carbapenems,2018,2698,66,2698,66,0,0
+Uganda,Enterobacterales,Cephalosporins (3rd generation),2016,2395,1136,2395,1136,0,0
+Uganda,Enterobacterales,Cephalosporins (3rd generation),2017,2903,1534,2903,1534,0,0
+Uganda,Enterobacterales,Cephalosporins (3rd generation),2018,3218,1587,3218,1587,0,0
+Uganda,Enterococcus faecium,Vancomycin,2016,15,0,15,0,0,0
+Uganda,Enterococcus faecium,Vancomycin,2017,3,0,3,0,0,0
+Uganda,Enterococcus faecium,Vancomycin,2018,8,0,8,0,0,0
+Uganda,Haemophilus influenzae,Ampicillin,2016,1,0,1,0,0,0
+Uganda,Haemophilus influenzae,Ampicillin,2017,1,1,1,1,0,0
+Uganda,Haemophilus influenzae,Ampicillin,2018,1,1,1,1,0,0
+Uganda,Neisseria gonorrhoeae,Cephalosporins (3rd generation),2016,21,2,21,2,0,0
+Uganda,Neisseria gonorrhoeae,Cephalosporins (3rd generation),2017,17,1,17,1,0,0
+Uganda,Neisseria gonorrhoeae,Cephalosporins (3rd generation),2018,36,3,36,3,0,0
+Uganda,Neisseria gonorrhoeae,Fluoroquinolones,2016,20,11,20,11,0,0
+Uganda,Neisseria gonorrhoeae,Fluoroquinolones,2017,23,9,23,9,0,0
+Uganda,Neisseria gonorrhoeae,Fluoroquinolones,2018,35,10,35,10,0,0
+Uganda,Pseudomonas aeruginosa,Carbapenems,2016,126,12,126,12,0,0
+Uganda,Pseudomonas aeruginosa,Carbapenems,2017,179,37,179,37,0,0
+Uganda,Pseudomonas aeruginosa,Carbapenems,2018,150,26,150,26,0,0
+Uganda,Salmonella species,Fluoroquinolones,2016,41,0,41,0,0,0
+Uganda,Salmonella species,Fluoroquinolones,2017,63,7,63,7,0,0
+Uganda,Salmonella species,Fluoroquinolones,2018,78,12,78,12,0,0
+Uganda,Shigella species,Fluoroquinolones,2016,3,0,3,0,0,0
+Uganda,Shigella species,Fluoroquinolones,2017,15,3,15,3,0,0
+Uganda,Shigella species,Fluoroquinolones,2018,27,5,27,5,0,0
+Uganda,Staphylococcus aureus,Methicillin,2016,727,236,727,236,0,0
+Uganda,Staphylococcus aureus,Methicillin,2017,622,217,622,217,0,0
+Uganda,Staphylococcus aureus,Methicillin,2018,676,232,676,232,0,0
+Uganda,Streptococcus pneumoniae,Beta-lactam combinations,2016,13,1,13,1,0,0
+Uganda,Streptococcus pneumoniae,Beta-lactam combinations,2017,11,1,11,1,0,0
+Uganda,Streptococcus pneumoniae,Beta-lactam combinations,2018,15,0,15,0,0,0
+Uganda,Streptococcus pneumoniae,Penicillins,2016,67,18,67,18,0,0
+Uganda,Streptococcus pneumoniae,Penicillins,2017,46,17,46,17,0,0
+Uganda,Streptococcus pneumoniae,Penicillins,2018,61,25,61,25,0,0
+Zambia,Acinetobacter baumannii,Carbapenems,2016,51,9,51,9,0,0
+Zambia,Acinetobacter baumannii,Carbapenems,2017,51,1,51,1,0,0
+Zambia,Acinetobacter baumannii,Carbapenems,2018,12,0,12,0,0,0
+Zambia,Acinetobacter baumannii,Carbapenems,2019,1,0,1,0,0,0
+Zambia,Enterobacterales,Carbapenems,2016,810,10,810,10,0,0
+Zambia,Enterobacterales,Carbapenems,2017,679,23,679,23,0,0
+Zambia,Enterobacterales,Carbapenems,2018,397,10,397,10,0,0
+Zambia,Enterobacterales,Carbapenems,2019,311,7,311,7,0,0
+Zambia,Enterobacterales,Cephalosporins (3rd generation),2016,1583,918,1583,918,0,0
+Zambia,Enterobacterales,Cephalosporins (3rd generation),2017,1763,1060,1763,1060,0,0
+Zambia,Enterobacterales,Cephalosporins (3rd generation),2018,1722,1009,1722,1009,0,0
+Zambia,Enterobacterales,Cephalosporins (3rd generation),2019,1315,947,1315,947,0,0
+Zambia,Enterococcus faecium,Vancomycin,2016,45,1,45,1,0,0
+Zambia,Enterococcus faecium,Vancomycin,2017,28,0,28,0,0,0
+Zambia,Enterococcus faecium,Vancomycin,2018,3,0,3,0,0,0
+Zambia,Haemophilus influenzae,Ampicillin,2016,15,3,15,3,0,0
+Zambia,Haemophilus influenzae,Ampicillin,2017,2,0,2,0,0,0
+Zambia,Haemophilus influenzae,Ampicillin,2018,8,2,8,2,0,0
+Zambia,Haemophilus influenzae,Ampicillin,2019,1,0,1,0,0,0
+Zambia,Neisseria gonorrhoeae,Cephalosporins (3rd generation),2016,1,1,1,1,0,0
+Zambia,Neisseria gonorrhoeae,Cephalosporins (3rd generation),2018,2,1,2,1,0,0
+Zambia,Neisseria gonorrhoeae,Fluoroquinolones,2017,1,1,1,1,0,0
+Zambia,Neisseria gonorrhoeae,Fluoroquinolones,2018,1,0,1,0,0,0
+Zambia,Neisseria gonorrhoeae,Fluoroquinolones,2019,1,1,1,1,0,0
+Zambia,Pseudomonas aeruginosa,Carbapenems,2016,70,3,70,3,0,0
+Zambia,Pseudomonas aeruginosa,Carbapenems,2017,67,8,67,8,0,0
+Zambia,Pseudomonas aeruginosa,Carbapenems,2018,62,3,62,3,0,0
+Zambia,Pseudomonas aeruginosa,Carbapenems,2019,53,1,53,1,0,0
+Zambia,Salmonella species,Fluoroquinolones,2016,70,46,70,46,0,0
+Zambia,Salmonella species,Fluoroquinolones,2017,68,42,68,42,0,0
+Zambia,Salmonella species,Fluoroquinolones,2018,80,32,80,32,0,0
+Zambia,Salmonella species,Fluoroquinolones,2019,59,7,59,7,0,0
+Zambia,Shigella species,Fluoroquinolones,2016,36,5,36,5,0,0
+Zambia,Shigella species,Fluoroquinolones,2017,18,3,18,3,0,0
+Zambia,Shigella species,Fluoroquinolones,2018,14,6,14,6,0,0
+Zambia,Shigella species,Fluoroquinolones,2019,2,1,2,1,0,0
+Zambia,Staphylococcus aureus,Methicillin,2016,495,146,495,146,0,0
+Zambia,Staphylococcus aureus,Methicillin,2017,417,173,417,173,0,0
+Zambia,Staphylococcus aureus,Methicillin,2018,376,233,376,233,0,0
+Zambia,Staphylococcus aureus,Methicillin,2019,696,392,696,392,0,0
+Zambia,Streptococcus pneumoniae,Beta-lactam combinations,2017,7,0,7,0,0,0
+Zambia,Streptococcus pneumoniae,Penicillins,2016,23,3,23,3,0,0
+Zambia,Streptococcus pneumoniae,Penicillins,2017,10,0,10,0,0,0
+Zambia,Streptococcus pneumoniae,Penicillins,2018,19,11,19,11,0,0
+Zambia,Streptococcus pneumoniae,Penicillins,2019,8,2,8,2,0,0
+Zimbabwe,Acinetobacter baumannii,Carbapenems,2016,4,1,4,1,0,0
+Zimbabwe,Acinetobacter baumannii,Carbapenems,2017,5,1,5,1,0,0
+Zimbabwe,Acinetobacter baumannii,Carbapenems,2018,10,4,10,4,0,0
+Zimbabwe,Enterobacterales,Carbapenems,2016,122,1,122,1,0,0
+Zimbabwe,Enterobacterales,Carbapenems,2017,238,13,238,13,0,0
+Zimbabwe,Enterobacterales,Carbapenems,2018,224,18,224,18,0,0
+Zimbabwe,Enterobacterales,Cephalosporins (3rd generation),2016,269,106,269,106,0,0
+Zimbabwe,Enterobacterales,Cephalosporins (3rd generation),2017,539,268,539,268,0,0
+Zimbabwe,Enterobacterales,Cephalosporins (3rd generation),2018,363,184,363,184,0,0
+Zimbabwe,Enterococcus faecium,Vancomycin,2016,1,0,1,0,0,0
+Zimbabwe,Enterococcus faecium,Vancomycin,2017,2,0,2,0,0,0
+Zimbabwe,Enterococcus faecium,Vancomycin,2018,3,0,3,0,0,0
+Zimbabwe,Pseudomonas aeruginosa,Carbapenems,2016,10,0,10,0,0,0
+Zimbabwe,Pseudomonas aeruginosa,Carbapenems,2017,25,14,25,14,0,0
+Zimbabwe,Pseudomonas aeruginosa,Carbapenems,2018,34,10,34,10,0,0
+Zimbabwe,Salmonella species,Fluoroquinolones,2016,64,11,64,11,0,0
+Zimbabwe,Salmonella species,Fluoroquinolones,2017,97,20,97,20,0,0
+Zimbabwe,Salmonella species,Fluoroquinolones,2018,11,3,11,3,0,0
+Zimbabwe,Shigella species,Fluoroquinolones,2016,10,0,10,0,0,0
+Zimbabwe,Shigella species,Fluoroquinolones,2017,25,5,25,5,0,0
+Zimbabwe,Shigella species,Fluoroquinolones,2018,12,3,12,3,0,0
+Zimbabwe,Staphylococcus aureus,Methicillin,2016,81,26,81,26,0,0
+Zimbabwe,Staphylococcus aureus,Methicillin,2017,103,45,103,45,0,0
+Zimbabwe,Staphylococcus aureus,Methicillin,2018,291,132,291,132,0,0
+Zimbabwe,Streptococcus pneumoniae,Penicillins,2016,2,0,2,0,0,0
+Zimbabwe,Streptococcus pneumoniae,Penicillins,2017,1,1,1,1,0,0
+Zimbabwe,Streptococcus pneumoniae,Penicillins,2018,2,1,2,1,0,0
+eSwatini,Acinetobacter baumannii,Carbapenems,2016,3,0,3,0,0,0
+eSwatini,Acinetobacter baumannii,Carbapenems,2017,1,0,1,0,0,0
+eSwatini,Acinetobacter baumannii,Carbapenems,2018,8,2,8,2,0,0
+eSwatini,Campylobacter species,Fluoroquinolones,2018,4,4,4,4,0,0
+eSwatini,Enterobacterales,Carbapenems,2016,435,5,435,5,0,0
+eSwatini,Enterobacterales,Carbapenems,2017,344,8,344,8,0,0
+eSwatini,Enterobacterales,Carbapenems,2018,366,15,365,15,-1,0
+eSwatini,Enterobacterales,Cephalosporins (3rd generation),2016,584,137,584,137,0,0
+eSwatini,Enterobacterales,Cephalosporins (3rd generation),2017,905,342,905,342,0,0
+eSwatini,Enterobacterales,Cephalosporins (3rd generation),2018,545,165,544,164,-1,-1
+eSwatini,Enterococcus faecium,Vancomycin,2016,5,1,5,1,0,0
+eSwatini,Enterococcus faecium,Vancomycin,2017,10,2,10,2,0,0
+eSwatini,Haemophilus influenzae,Ampicillin,2017,1,1,1,1,0,0
+eSwatini,Haemophilus influenzae,Ampicillin,2018,1,0,1,0,0,0
+eSwatini,Neisseria gonorrhoeae,Cephalosporins (3rd generation),2016,9,0,9,0,0,0
+eSwatini,Neisseria gonorrhoeae,Cephalosporins (3rd generation),2017,14,0,14,0,0,0
+eSwatini,Neisseria gonorrhoeae,Cephalosporins (3rd generation),2018,5,1,5,1,0,0
+eSwatini,Neisseria gonorrhoeae,Fluoroquinolones,2016,9,1,9,1,0,0
+eSwatini,Neisseria gonorrhoeae,Fluoroquinolones,2017,14,7,14,7,0,0
+eSwatini,Neisseria gonorrhoeae,Fluoroquinolones,2018,5,3,5,3,0,0
+eSwatini,Pseudomonas aeruginosa,Carbapenems,2016,18,1,18,1,0,0
+eSwatini,Pseudomonas aeruginosa,Carbapenems,2017,11,0,11,0,0,0
+eSwatini,Pseudomonas aeruginosa,Carbapenems,2018,25,1,25,1,0,0
+eSwatini,Salmonella species,Fluoroquinolones,2016,7,3,7,3,0,0
+eSwatini,Salmonella species,Fluoroquinolones,2017,5,1,5,1,0,0
+eSwatini,Salmonella species,Fluoroquinolones,2018,3,1,3,1,0,0
+eSwatini,Shigella species,Fluoroquinolones,2016,1,0,1,0,0,0
+eSwatini,Shigella species,Fluoroquinolones,2017,3,0,3,0,0,0
+eSwatini,Shigella species,Fluoroquinolones,2018,3,1,3,1,0,0
+eSwatini,Staphylococcus aureus,Methicillin,2016,147,29,147,29,0,0
+eSwatini,Staphylococcus aureus,Methicillin,2017,282,96,282,96,0,0
+eSwatini,Staphylococcus aureus,Methicillin,2018,174,94,174,94,0,0
+eSwatini,Streptococcus pneumoniae,Beta-lactam combinations,2016,1,0,1,0,0,0
+eSwatini,Streptococcus pneumoniae,Beta-lactam combinations,2017,3,0,3,0,0,0
+eSwatini,Streptococcus pneumoniae,Penicillins,2016,2,0,2,0,0,0
+eSwatini,Streptococcus pneumoniae,Penicillins,2017,6,3,6,3,0,0
+eSwatini,Streptococcus pneumoniae,Penicillins,2018,2,2,2,2,0,0

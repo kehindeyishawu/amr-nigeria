@@ -9,6 +9,8 @@ analysis uses. The result is a ~10 MB Parquet file that loads in about a second.
 from __future__ import annotations
 
 import hashlib
+import shutil
+import tempfile
 import urllib.request
 import zipfile
 from pathlib import Path
@@ -40,6 +42,9 @@ AMR_COLUMNS = [
     "age",
     "sex",
     "culture_code",
+    # Collection date is used for one thing only: deciding which isolate came
+    # first when a patient has several in a year. It is never reported.
+    "collectdate",
     "year",
     "organism_name",
     "gram_type",
@@ -122,14 +127,20 @@ def build_parquet(chunk_rows: int = 50_000) -> Path:
 
     total = 0
     buffer: list[list[str | None]] = []
-    with pq.ParquetWriter(MAAP_AMR_PARQUET, schema) as writer:
+    # Write to the system's temp folder first and move the finished file into
+    # place. If writing fails halfway (it did once, on a folder shared between a
+    # host and a container), the previous good file is still there.
+    tmp = Path(tempfile.mkdtemp()) / "maap_amr.parquet"
+    with pq.ParquetWriter(tmp, schema) as writer:
 
         def flush() -> None:
             columns = list(zip(*buffer))
-            writer.write_table(pa.table(
-                {name: pa.array(col, pa.string()) for name, col in zip(AMR_COLUMNS, columns)},
-                schema=schema,
-            ))
+            writer.write_table(
+                pa.table(
+                    {name: pa.array(col, pa.string()) for name, col in zip(AMR_COLUMNS, columns)},
+                    schema=schema,
+                )
+            )
             buffer.clear()
 
         for row in rows:
@@ -140,6 +151,8 @@ def build_parquet(chunk_rows: int = 50_000) -> Path:
         if buffer:
             flush()
 
+    shutil.move(tmp, MAAP_AMR_PARQUET)
+    tmp.parent.rmdir()
     print(f"Wrote {total:,} rows to {MAAP_AMR_PARQUET}")
     return MAAP_AMR_PARQUET
 
