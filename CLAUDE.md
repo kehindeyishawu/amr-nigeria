@@ -6,9 +6,9 @@ Project-specific instructions. When Claude Code is started from the workspace fo
 
 ## How to work on this project (agreed 2026-12-20)
 
-**Declarative build.** Every decision below was agreed up front. Build the whole project from start to finish in milestone order, without stopping for check-ins between milestones. Stop only for things that need the owner (creating and pushing the public GitHub repo is approved in advance, see M8):
+**Declarative build.** Every decision below was agreed up front. Build the whole project from start to finish in milestone order, without stopping for check-ins between milestones. Stop only for things that need the owner. Creating and pushing the public GitHub repo, deploying the site, and putting the portfolio entry live are all **approved in advance** (2026-12-20); the owner reads the case study afterwards and asks for changes if needed. The only stops:
 - approving a new website in the sandbox firewall (send one request to it first, so it appears in `sbx policy approval ls`, then ask);
-- putting the portfolio entry live.
+- the one-time Cloudflare connection (M8): the sandbox has no Cloudflare login, so the owner connects the repo in the Cloudflare dashboard once. Keep building other milestones while waiting.
 
 If a decision below turns out to be impossible or wrong once the data is in hand (for example a count check fails), choose the most defensible option, record why in `docs/journal.md`, and carry on; list such changes in the final summary.
 
@@ -133,7 +133,7 @@ health-data/                    (GitHub repo name: amr-nigeria, public)
 
 ### CI/CD
 - `.github/workflows/ci.yml` (comment every setting): an **analysis** job (uv sync, ruff, pytest on fixtures) and a **site** job (npm ci, typecheck, build, Vitest, Playwright + axe against the built site). Both must pass on pull requests.
-- **Deploy:** Cloudflare Workers Builds connected to the GitHub repo, root directory `site/`, building `main` only, Worker `amr` → `amr.yishawu.workers.dev`. Work on a branch; merge to `main` to deploy (owner approves going live). Confirm Workers Builds supports a subdirectory root; if not, deploy with a GitHub Actions step instead and record it.
+- **Deploy:** Cloudflare Workers Builds connected to the GitHub repo, root directory `site/`, building `main` only, Worker `amr` → `amr.yishawu.workers.dev`. Work on a branch; merge to `main` to deploy (approved in advance). The owner connects the repo once in the Cloudflare dashboard (Workers & Pages → Create → Import a repository → `amr-nigeria`, root directory `site`); give exact click-by-click steps, including the Worker name `amr` and the build and deploy commands. Confirm Workers Builds supports a subdirectory root; if not, deploy with a GitHub Actions step instead and record it.
 - The full analysis (118 MB download) is not run in CI. A local command, `uv run python scripts/run_all.py`, regenerates every result; the JSON is committed.
 
 ## Concept notes (`docs/concepts/`)
@@ -163,7 +163,7 @@ One plain-language note per concept, each ending with "How this project uses it"
 - **M7. Site:** React Router 8 site, all pages and charts, tests, accessibility checks passing.
 - **M8. CI, repo and deploy:** workflow; create the public `kehindeyishawu/amr-nigeria` repo with `gh repo create` (GitHub access works from the sandbox; approved in advance) after checking that no data files or secrets are staged, then push; Cloudflare Workers Builds; verify the live site.
 - **M9. Docs and handover:** README (what, screenshot, how to run, folder map, architecture diagram, debugging), concept notes, journal; a plain-language walkthrough of every result for the owner.
-- **M10. Portfolio entry:** case study and card in `portfolio/` (on its `redesign` branch, following `portfolio/docs/case-study-conventions.md`), status "Finished"; place it **second in the project list, straight after the accessibility-audit project** (cloud first, data second); add "React Router" to the stack badges; the owner reviews on the dev server before it goes live.
+- **M10. Portfolio entry:** case study and card in `portfolio/` (on its `redesign` branch, following `portfolio/docs/case-study-conventions.md`), status "Finished"; place it **second in the project list, straight after the accessibility-audit project** (cloud first, data second); add "React Router" to the stack badges; then merge `redesign` into `main` and push to put it live (approved in advance for this entry, overriding the portfolio's usual review-first rule); verify the live pages, and tell the owner the case study is ready to read.
 
 ## Working rules for this project
 
