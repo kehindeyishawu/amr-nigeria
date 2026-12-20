@@ -27,6 +27,17 @@
       "kpneu-3gc"
     ]
   },
+  "africa": {
+    "overlapping": [
+      "ecoli-3gc",
+      "ecoli-carb",
+      "kpneu-3gc",
+      "kpneu-carb",
+      "kpneu-fq",
+      "saureus-mrsa",
+      "paeru-carb"
+    ]
+  },
   "gaps": {
     "pairs": 15,
     "belowEveryYear": 9,

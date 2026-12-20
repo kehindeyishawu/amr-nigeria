@@ -1,0 +1,11 @@
+# Response headers Cloudflare adds to every file.
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: DENY
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+# File names in /assets contain a hash of their content, so a changed file gets
+# a new name and browsers can keep the old one forever.
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable

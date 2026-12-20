@@ -1,0 +1,96 @@
+@import "tailwindcss";
+@import "@fontsource-variable/bricolage-grotesque/wght.css";
+@import "@fontsource-variable/public-sans/wght.css";
+@import "@fontsource-variable/public-sans/wght-italic.css";
+
+/* Colours come from the laboratory: crystal violet, the first stain in a Gram
+   test, marks Nigeria; a green-teal marks Europe. Both were checked for contrast
+   and colour-blind separation on each theme's surface. */
+:root {
+  color-scheme: light;
+  --page: #f5f4fa;
+  --surface: #ffffff;
+  --ink: #1b1530;
+  --muted: #5a5470;
+  --line: #dcd8e8;
+  --nigeria: #6a3fd0;
+  --europe: #00977f;
+  --other: #77718c;
+  --tint: #ece6fb;
+  --link: #5427bd;
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --page: #110e1b;
+  --surface: #1a1626;
+  --ink: #f1eefa;
+  --muted: #b3acc8;
+  --line: #373049;
+  --nigeria: #9d82f2;
+  --europe: #00a888;
+  --other: #918aa8;
+  --tint: #2b2344;
+  --link: #bda9fb;
+}
+
+/* Turns the variables above into Tailwind classes (bg-page, text-muted, ...). */
+@theme inline {
+  --color-page: var(--page);
+  --color-surface: var(--surface);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-nigeria: var(--nigeria);
+  --color-europe: var(--europe);
+  --color-other: var(--other);
+  --color-tint: var(--tint);
+  --color-link: var(--link);
+  --font-sans: "Public Sans Variable", system-ui, sans-serif;
+  --font-display: "Bricolage Grotesque Variable", "Public Sans Variable", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-page font-sans text-ink antialiased;
+  }
+  h1,
+  h2,
+  h3 {
+    @apply font-display text-balance;
+  }
+  :focus-visible {
+    outline: 3px solid var(--link);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    ::before,
+    ::after {
+      animation: none !important;
+      transition: none !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+@layer components {
+  .link {
+    @apply text-link underline decoration-1 underline-offset-4 hover:decoration-2;
+  }
+  .prose-text {
+    @apply max-w-[68ch] leading-relaxed;
+  }
+}
+
+/* Colonies on the home page appear once, from the centre outwards. */
+@keyframes grow {
+  from {
+    transform: scale(0);
+  }
+}
+.colony {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: grow 420ms cubic-bezier(0.22, 1, 0.36, 1) backwards;
+}

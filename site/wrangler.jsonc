@@ -1,0 +1,18 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // The Worker's name decides the address: amr.<account subdomain>.workers.dev
+  "name": "amr",
+  "compatibility_date": "2026-12-01",
+  // No "main" entry: there is no Worker code, only files. Requests for static
+  // files are free and unlimited on Cloudflare's free plan.
+  "assets": {
+    "directory": "./build/client",
+    // Serve /trends/index.html at /trends, and redirect /trends/ to it.
+    "html_handling": "drop-trailing-slash",
+    // Unknown addresses get 404.html with a real 404 status.
+    "not_found_handling": "404-page"
+  },
+  // Keep the public workers.dev address on; no separate preview addresses.
+  "workers_dev": true,
+  "preview_urls": false
+}

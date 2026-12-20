@@ -217,6 +217,12 @@ def build_summary(resistance: dict, trends: dict, comparison: dict, gaps: dict) 
     pooled = [
         (p["pairId"], e) for p in comparison["pairs"] for e in p["europe"] if e["period"] == POOLED
     ]
+
+    def overlaps_rest_of_africa(areas: list[dict]) -> bool:
+        by_name = {a["area"]: a for a in areas}
+        nigeria, rest = by_name["Nigeria"], by_name["All other MAAP countries"]
+        return nigeria["low"] <= rest["high"] and rest["low"] <= nigeria["high"]
+
     return {
         "countCheck": {
             "cells": len(check),
@@ -236,6 +242,12 @@ def build_summary(resistance: dict, trends: dict, comparison: dict, gaps: dict) 
             # "clearly above" = the whole Nigerian interval is above the EU/EEA figure
             "clearlyAbove": [i for i, e in pooled if e["nigeria"]["low"] > e["eu"]["pct"]],
             "aboveEveryCountry": [i for i, e in pooled if e["nigeria"]["pct"] > e["eu"]["max"]],
+        },
+        "africa": {
+            # Nigeria's interval and that of all other MAAP countries together overlap
+            "overlapping": [
+                p["pairId"] for p in comparison["pairs"] if overlaps_rest_of_africa(p["africa"])
+            ],
         },
         "gaps": {
             "pairs": len(gaps["pairs"]),
