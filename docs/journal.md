@@ -89,3 +89,4 @@ Decided to agree every milestone up front and then build start to finish (full p
 - Repository made public; both CI jobs passed on the first run.
 - `site/.node-version` pins Node 24, the version CI uses, because React Router 8 needs at least 22.22 and a hosting service's default may be older.
 - Site live at amr.yishawu.workers.dev through Cloudflare Workers Builds (root directory `site`). All 27 browser and accessibility tests also pass against the live address.
+- **Pushes weren't deploying.** The first deploy worked, but later pushes to `main` started no build. Cloudflare's GitHub app had not been given access to this repository; granting it in GitHub's settings fixed that. Check with a real push, not only the first deploy.
