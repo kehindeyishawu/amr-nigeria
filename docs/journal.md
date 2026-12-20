@@ -84,3 +84,7 @@ Decided to agree every milestone up front and then build start to finish (full p
 ### What I'd do differently
 - Check the sources' protocols before fixing definitions in the plan. Two of them had to be revisited once the 2018 protocol was read.
 - Decide the "narrower than Wilson" rule at the start. It came from noticing odd results, which is a weaker position than having set it in advance.
+
+### Publishing
+- Repository made public; both CI jobs passed on the first run.
+- `site/.node-version` pins Node 24, the version CI uses, because React Router 8 needs at least 22.22 and a hosting service's default may be older.
