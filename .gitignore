@@ -1,0 +1,11 @@
+# Raw and row-level data are never committed: the MAAP file is de-identified
+# but patient-level. Scripts download it and check its SHA-256 instead.
+data/
+
+# Python environment and caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
